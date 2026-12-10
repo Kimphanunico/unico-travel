@@ -37,7 +37,7 @@ export default function Home() {
       </section>
 
       {/* Featured tours */}
-      <section className="bg-sand/40 py-24">
+      <section className="bg-white py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
             <div>
@@ -86,7 +86,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="bg-forest py-24 text-cream">
+      <section className="bg-ink py-24 text-cream">
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <p className="text-center text-xs uppercase tracking-[0.3em] text-cream/60">
             {t("home.testimonialsTag")}

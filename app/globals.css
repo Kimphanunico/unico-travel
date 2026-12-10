@@ -2,10 +2,10 @@
 
 :root {
   --background: #faf7f1;
-  --foreground: #1b1b18;
+  --foreground: #141312;
   --color-cream: #faf7f1;
   --color-sand: #e9dfc9;
-  --color-ink: #1b1b18;
+  --color-ink: #141312;
   --color-terracotta: #c1622d;
   --color-terracotta-dark: #9c4d21;
   --color-forest: #2f3b2a;
@@ -24,7 +24,7 @@
   --color-forest-light: var(--color-forest-light);
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Helvetica, Arial, sans-serif;
-  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-serif: var(--font-inter-tight), "Inter Tight", Inter, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
 * {
@@ -142,4 +142,25 @@ body {
 
 .animate-kenburns {
   animation: kenburns 16s ease-in-out infinite alternate;
+}
+
+/* ypresets-inspired headings: bold, tight, large */
+.font-serif {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+/* Scroll reveal (see ScrollReveal.tsx) */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
 }

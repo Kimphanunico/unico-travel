@@ -161,7 +161,7 @@ export default function DestinationDetail({
       )}
 
       {/* Region locator */}
-      <section className="bg-sand/40 py-16">
+      <section className="bg-white py-16">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-10">
           <p className="text-xs uppercase tracking-[0.3em] text-terracotta">
             {t("destinationDetail.whereItSits")}
@@ -241,7 +241,7 @@ export default function DestinationDetail({
       </section>
 
       {/* CTA */}
-      <section className="gradient-forest">
+      <section className="bg-ink">
         <div className="mx-auto max-w-3xl px-6 py-20 text-center text-white lg:px-10">
           <h2 className="font-serif text-balance text-3xl sm:text-4xl">
             {t("destinationDetail.ctaHeading")}

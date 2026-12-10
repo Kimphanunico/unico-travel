@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import { Poppins, Inter_Tight } from "next/font/google";
+import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -15,6 +16,12 @@ const poppins = Poppins({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-poppins",
+});
+
+const interTight = Inter_Tight({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  weight: ["500", "600", "700"],
+  variable: "--font-inter-tight",
 });
 
 export const metadata: Metadata = {
@@ -70,13 +77,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-locale="en" className={`h-full antialiased ${poppins.variable}`}>
+    <html lang="en" data-locale="en" className={`h-full antialiased ${poppins.variable} ${interTight.variable}`}>
       <body className="min-h-full flex flex-col bg-cream text-ink font-sans">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
         <LanguageProvider>
+          <ScrollReveal />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />

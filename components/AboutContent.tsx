@@ -68,7 +68,7 @@ export default function AboutContent() {
       </section>
 
       {/* Team */}
-      <section className="bg-sand/40 py-24">
+      <section className="bg-white py-24">
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <p className="text-center text-xs uppercase tracking-[0.3em] text-terracotta">
             {t("about.teamTag")}

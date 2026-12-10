@@ -479,7 +479,7 @@ export default function TourDetail({ tour }: { tour: Tour }) {
 
       {/* Similar tours */}
       {hasSimilar && (
-        <section id="similar" className="scroll-mt-32 bg-sand/30 py-20">
+        <section id="similar" className="scroll-mt-32 bg-white py-20">
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
             <h2 className="font-serif text-2xl text-ink">{t("tour.similarToursHeading")}</h2>
             <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">

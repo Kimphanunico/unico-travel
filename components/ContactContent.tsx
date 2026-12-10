@@ -29,7 +29,7 @@ export default function ContactContent() {
         </div>
 
         <aside className="lg:col-span-2">
-          <div className="rounded-2xl bg-forest p-8 text-cream">
+          <div className="rounded-2xl bg-ink p-8 text-cream">
             <h2 className="font-serif text-xl">{t("contact.detailsHeading")}</h2>
             <dl className="mt-6 space-y-4 text-sm text-cream/85">
               <div>
