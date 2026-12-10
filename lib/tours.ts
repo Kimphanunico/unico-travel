@@ -2186,7 +2186,7 @@ export const tours: Tour[] = [
     highlights: [
       loc("Village trek through the Muong Hoa Valley", "Trekking qua các bản làng thung lũng Mường Hoa"),
       loc("Sapa's rice terraces", "Ruộng bậc thang Sa Pa"),
-      loc("Sunset climb to Mua Cave", "Leo hang Múa ngắm hoàng hôn"),
+      loc("Village cycling beneath the cliffs of Ninh Binh", "Đạp xe giữa làng dưới chân vách đá Ninh Bình"),
       loc("Overnight cruise on Ha Long Bay", "Du thuyền qua đêm trên Vịnh Hạ Long"),
       loc("Trang An boat trip", "Chèo thuyền Tràng An"),
     ],
@@ -2217,14 +2217,14 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 5", "Ngày 5"),
-        title: loc("Hanoi – Ninh Binh (Breakfast, Lunch)", "Hà Nội – Ninh Bình (Bữa sáng, Bữa trưa)"),
-        description: loc("Visit the Temple of Literature, then drive to Ninh Binh (about 2 hours). After lunch, visit Hoa Lu and cycle through the village lanes beneath the limestone cliffs. At 16:30, climb to Mua Cave for views over the rice fields at sunset. Overnight in Ninh Binh.", "Visit the Temple of Literature, then drive to Ninh Binh (about 2 hours). After lunch, visit Hoa Lu and cycle through the village lanes beneath the limestone cliffs. At 16:30, climb to Mua Cave for views over the rice fields at sunset. Overnight in Ninh Binh."),
+        title: loc("Hanoi – Ninh Binh – Trang An (Breakfast, Lunch)", "Hà Nội – Ninh Bình – Tràng An (Bữa sáng, Bữa trưa)"),
+        description: loc("Visit the Temple of Literature, then drive to Ninh Binh (about 2 hours). After lunch, board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Late afternoon is free for a short cycle through the village lanes beneath the limestone cliffs. Overnight in Ninh Binh.", "Visit the Temple of Literature, then drive to Ninh Binh (about 2 hours). After lunch, board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Late afternoon is free for a short cycle through the village lanes beneath the limestone cliffs. Overnight in Ninh Binh."),
         activityLine: loc("Overnight: Ninh Binh", "Nghỉ đêm: Ninh Bình"),
       },
       {
         day: loc("Day 6", "Ngày 6"),
-        title: loc("Ninh Binh – Trang An – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Tràng An – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
-        description: loc("Take a sampan boat through the caves of Trang An in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise in the afternoon, kayak among the islands and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise.", "Take a sampan boat through the caves of Trang An in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise in the afternoon, kayak among the islands and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise."),
+        title: loc("Ninh Binh – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
+        description: loc("After a relaxed breakfast, leave at 07:30 and drive to Ha Long (about 3.5 hours, with a rest stop). Check in at the harbor around 12:00, enjoy a welcome drink, and have lunch on board as the boat sets sail. In the afternoon, kayak into a quiet cove and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise.", "After a relaxed breakfast, leave at 07:30 and drive to Ha Long (about 3.5 hours, with a rest stop). Check in at the harbor around 12:00, enjoy a welcome drink, and have lunch on board as the boat sets sail. In the afternoon, kayak into a quiet cove and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise."),
         activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
@@ -2297,7 +2297,7 @@ export const tours: Tour[] = [
         accent: "#c1622d",
         transport: "car",
         travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
-        description: loc("A boat through Trang An, then on to your overnight cruise.", "Chèo thuyền qua Tràng An rồi đến du thuyền nghỉ đêm."),
+        description: loc("Leave after breakfast to board your cruise by midday.", "Rời đi sau bữa sáng để lên du thuyền vào buổi trưa."),
       },
       {
         title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
@@ -2352,7 +2352,7 @@ export const tours: Tour[] = [
         details: [
           loc("Village trek in the Muong Hoa Valley", "Trekking thung lũng Mường Hoa"),
           loc("Trang An boat trip", "Chèo thuyền Tràng An"),
-          loc("Mua Cave sunset climb", "Leo hang Múa ngắm hoàng hôn"),
+          loc("Village cycling in Ninh Binh", "Đạp xe qua làng ở Ninh Bình"),
           loc("Ha Long Bay overnight cruise", "Du thuyền qua đêm Vịnh Hạ Long"),
         ],
       },
@@ -2448,7 +2448,7 @@ export const tours: Tour[] = [
       loc("Cu Chi Tunnels and Saigon's landmarks", "Địa đạo Củ Chi và các danh thắng Sài Gòn"),
       loc("Hoi An Old Town and a cooking class", "Phố cổ Hội An và lớp học nấu ăn"),
       loc("Hanoi's Temple of Literature and Old Quarter", "Văn Miếu và Phố Cổ Hà Nội"),
-      loc("Cycling and Mua Cave in Ninh Binh", "Đạp xe và hang Múa ở Ninh Bình"),
+      loc("Hoa Lu, Trang An boat trip and village cycling", "Cố đô Hoa Lư, chèo thuyền Tràng An và đạp xe qua làng"),
       loc("Overnight cruise on Ha Long Bay", "Du thuyền qua đêm trên Vịnh Hạ Long"),
     ],
     itinerary: [
@@ -2490,14 +2490,14 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 7", "Ngày 7"),
-        title: loc("Hanoi – Ninh Binh (Breakfast, Lunch)", "Hà Nội – Ninh Bình (Bữa sáng, Bữa trưa)"),
-        description: loc("Drive south to Ninh Binh (about 2 hours). Visit Hoa Lu, the ancient capital, and cycle through the villages beneath the limestone cliffs. At 16:30, climb Mua Cave for views over the valley at sunset. Overnight in Ninh Binh.", "Drive south to Ninh Binh (about 2 hours). Visit Hoa Lu, the ancient capital, and cycle through the villages beneath the limestone cliffs. At 16:30, climb Mua Cave for views over the valley at sunset. Overnight in Ninh Binh."),
+        title: loc("Hanoi – Ninh Binh – Trang An (Breakfast, Lunch)", "Hà Nội – Ninh Bình – Tràng An (Bữa sáng, Bữa trưa)"),
+        description: loc("Drive south to Ninh Binh (about 2 hours) and visit Hoa Lu, the ancient capital of Vietnam. After lunch, board a sampan for a boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Late afternoon is free for a cycle through the villages beneath the limestone cliffs, or a climb up Mua Cave for the sunset view. Overnight in Ninh Binh.", "Drive south to Ninh Binh (about 2 hours) and visit Hoa Lu, the ancient capital of Vietnam. After lunch, board a sampan for a boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Late afternoon is free for a cycle through the villages beneath the limestone cliffs, or a climb up Mua Cave for the sunset view. Overnight in Ninh Binh."),
         activityLine: loc("Overnight: Ninh Binh", "Nghỉ đêm: Ninh Bình"),
       },
       {
         day: loc("Day 8", "Ngày 8"),
-        title: loc("Ninh Binh – Trang An – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Tràng An – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
-        description: loc("Take a sampan boat through the Trang An caves in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise, kayak among the islands and watch the sunset from the top deck. Dinner is on board. Overnight on the cruise.", "Take a sampan boat through the Trang An caves in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise, kayak among the islands and watch the sunset from the top deck. Dinner is on board. Overnight on the cruise."),
+        title: loc("Ninh Binh – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
+        description: loc("After a relaxed breakfast, leave at 07:30 and drive to Ha Long (about 3.5 hours, with a rest stop). Check in at the harbor around 12:00, enjoy a welcome drink, and have lunch on board as the boat sets sail. In the afternoon, kayak into a quiet cove and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise.", "After a relaxed breakfast, leave at 07:30 and drive to Ha Long (about 3.5 hours, with a rest stop). Check in at the harbor around 12:00, enjoy a welcome drink, and have lunch on board as the boat sets sail. In the afternoon, kayak into a quiet cove and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise."),
         activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
@@ -2571,7 +2571,7 @@ export const tours: Tour[] = [
         accent: "#c1622d",
         transport: "car",
         travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
-        description: loc("A boat through Trang An, then on to your cruise.", "Chèo thuyền qua Tràng An rồi lên du thuyền."),
+        description: loc("Leave after breakfast to board your cruise by midday.", "Rời đi sau bữa sáng để lên du thuyền vào buổi trưa."),
       },
       {
         title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
