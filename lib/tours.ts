@@ -1154,13 +1154,13 @@ export const tours: Tour[] = [
       {
         day: loc("Day 1", "Ngày 1"),
         title: loc("Hanoi – Ha Long Bay (Lunch, Dinner)", "Hà Nội – Vịnh Hạ Long (Bữa trưa, Bữa tối)"),
-        description: loc("Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 2.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise.", "Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 2.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise."),
+        description: loc("Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 3.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and the safety briefing, and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise.", "Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 3.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and the safety briefing, and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise."),
         activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
         day: loc("Day 2", "Ngày 2"),
         title: loc("Ha Long Bay – Hanoi (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội (Bữa sáng, Brunch)"),
-        description: loc("Join the optional tai chi session on the sundeck at sunrise, then have breakfast as the boat passes the floating villages. Check out around 09:30 and enjoy brunch on the way back to the harbor. Disembark around 11:30 and drive to Hanoi (about 2.5 hours). Drop-off at your hotel or Noi Bai Airport. End of services.", "Join the optional tai chi session on the sundeck at sunrise, then have breakfast as the boat passes the floating villages. Check out around 09:30 and enjoy brunch on the way back to the harbor. Disembark around 11:30 and drive to Hanoi (about 2.5 hours). Drop-off at your hotel or Noi Bai Airport. End of services."),
+        description: loc("Join the optional tai chi session on the sundeck at sunrise, then have breakfast as the boat passes the floating villages. Check out around 09:30 and enjoy brunch on the way back to the harbor. Disembark around 11:30-12:00 and drive to Hanoi (about 3.5 hours). You arrive at your hotel in the Old Quarter around 16:00, or continue to Noi Bai Airport if your flight is later. End of services.", "Join the optional tai chi session on the sundeck at sunrise, then have breakfast as the boat passes the floating villages. Check out around 09:30 and enjoy brunch on the way back to the harbor. Disembark around 11:30-12:00 and drive to Hanoi (about 3.5 hours). You arrive at your hotel in the Old Quarter around 16:00, or continue to Noi Bai Airport if your flight is later. End of services."),
         activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
@@ -1190,7 +1190,7 @@ export const tours: Tour[] = [
         gradient: "gradient-sunset",
         accent: "#c1622d",
         transport: "car",
-        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
         description: loc("Leave the Old Quarter behind and drive east to Tuan Chau Harbor to board your cruise.", "Rời Phố Cổ và đi về phía đông đến cảng Tuần Châu để lên du thuyền."),
       },
       {
@@ -1199,7 +1199,7 @@ export const tours: Tour[] = [
         gradient: "gradient-ocean",
         accent: "#3f7c82",
         transport: "car",
-        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
         description: loc("After a quiet morning among the islands, drive back to Hanoi.", "Sau buổi sáng yên tĩnh giữa các đảo đá, xe đưa bạn về Hà Nội."),
       },
     ],
@@ -1327,7 +1327,7 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc("The classic north in four days: Hanoi's Old Quarter, the limestone valleys of Ninh Binh and a day on Ha Long Bay.", "Miền Bắc kinh điển trong bốn ngày: Phố Cổ Hà Nội, thung lũng đá vôi Ninh Bình và một ngày trên Vịnh Hạ Long."),
+    summary: loc("The classic north in four days: Hanoi's Old Quarter, the limestone valleys of Ninh Binh and a night on Ha Long Bay.", "Miền Bắc kinh điển trong bốn ngày: Phố Cổ Hà Nội, thung lũng đá vôi Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
       loc("Four days are enough to see why northern Vietnam draws so many travelers. You begin in Hanoi, head south to the rice fields and karsts of Ninh Binh, and finish on the water at Ha Long Bay.", "Bốn ngày đủ để hiểu vì sao miền Bắc Việt Nam cuốn hút nhiều du khách. Bạn bắt đầu ở Hà Nội, xuống phía nam đến những cánh đồng lúa và núi đá vôi Ninh Bình, rồi kết thúc trên vịnh Hạ Long."),
       loc("A private vehicle and an English-speaking guide stay with you throughout, and every stop can be adjusted to your pace.", "Xe riêng và hướng dẫn viên tiếng Anh đồng hành suốt hành trình, mọi điểm dừng đều có thể điều chỉnh theo nhịp của bạn."),
@@ -1335,33 +1335,33 @@ export const tours: Tour[] = [
     highlights: [
       loc("Hanoi's Old Quarter and Hoan Kiem Lake", "Phố Cổ và Hồ Hoàn Kiếm Hà Nội"),
       loc("Cycling beneath the cliffs of Ninh Binh", "Đạp xe dưới chân vách đá Ninh Bình"),
-      loc("Sunset climb to Mua Cave", "Leo hang Múa ngắm hoàng hôn"),
+      loc("Hoa Lu, the ancient capital", "Cố đô Hoa Lư"),
       loc("Boat trip through the caves of Trang An", "Chèo thuyền qua các hang động Tràng An"),
-      loc("Half-day cruise on Ha Long Bay", "Du thuyền nửa ngày trên Vịnh Hạ Long"),
+      loc("Overnight cruise on Ha Long Bay", "Du thuyền qua đêm trên Vịnh Hạ Long"),
     ],
     itinerary: [
       {
         day: loc("Day 1", "Ngày 1"),
         title: loc("Arrival in Hanoi", "Đến Hà Nội"),
-        description: loc("Welcome to Vietnam! Your guide and driver meet you at Noi Bai International Airport and transfer you to your hotel in Hanoi (about 45 minutes). After check-in, take a gentle afternoon walk around Hoan Kiem Lake and Ngoc Son Temple, then wander the narrow streets of the Old Quarter. Dinner is at your own arrangement; we recommend a bowl of bun cha. An evening water puppet show can be added (own cost). Overnight in Hanoi.", "Welcome to Vietnam! Your guide and driver meet you at Noi Bai International Airport and transfer you to your hotel in Hanoi (about 45 minutes). After check-in, take a gentle afternoon walk around Hoan Kiem Lake and Ngoc Son Temple, then wander the narrow streets of the Old Quarter. Dinner is at your own arrangement; we recommend a bowl of bun cha. An evening water puppet show can be added (own cost). Overnight in Hanoi."),
+        description: loc("Welcome to Vietnam! Your guide and driver meet you at Noi Bai International Airport and transfer you to your hotel in Hanoi (about 45 minutes). After check-in, take a gentle afternoon walk around Hoan Kiem Lake and Ngoc Son Temple, then wander the narrow streets of the Old Quarter. If you arrive early, add a visit to the Temple of Literature, Vietnam's first university. Dinner is at your own arrangement; we recommend a bowl of bun cha. An evening water puppet show can be added (own cost). Overnight in Hanoi.", "Welcome to Vietnam! Your guide and driver meet you at Noi Bai International Airport and transfer you to your hotel in Hanoi (about 45 minutes). After check-in, take a gentle afternoon walk around Hoan Kiem Lake and Ngoc Son Temple, then wander the narrow streets of the Old Quarter. If you arrive early, add a visit to the Temple of Literature, Vietnam's first university. Dinner is at your own arrangement; we recommend a bowl of bun cha. An evening water puppet show can be added (own cost). Overnight in Hanoi."),
         activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Hanoi – Ninh Binh (Breakfast, Lunch)", "Hà Nội – Ninh Bình (Bữa sáng, Bữa trưa)"),
-        description: loc("After breakfast, visit the Temple of Literature, Vietnam's first university, and the One Pillar Pagoda. Drive south to Ninh Binh (about 2 hours) and enjoy lunch with local specialties. In the afternoon, visit Hoa Lu, the ancient capital of the Dinh and Le dynasties, and cycle through village lanes beneath the limestone cliffs. At 16:30, climb the 500 steps of Mua Cave for sweeping views over the valley at sunset. Overnight in Ninh Binh.", "After breakfast, visit the Temple of Literature, Vietnam's first university, and the One Pillar Pagoda. Drive south to Ninh Binh (about 2 hours) and enjoy lunch with local specialties. In the afternoon, visit Hoa Lu, the ancient capital of the Dinh and Le dynasties, and cycle through village lanes beneath the limestone cliffs. At 16:30, climb the 500 steps of Mua Cave for sweeping views over the valley at sunset. Overnight in Ninh Binh."),
+        title: loc("Hanoi – Ninh Binh – Trang An (Breakfast, Lunch)", "Hà Nội – Ninh Bình – Tràng An (Bữa sáng, Bữa trưa)"),
+        description: loc("After breakfast, leave Hanoi at 08:00 and drive south to Ninh Binh (about 2 hours). Visit Hoa Lu, the ancient capital of the Dinh and Le dynasties, then enjoy lunch with local specialties. In the afternoon, board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Late afternoon is free for a cycle through the village lanes beneath the limestone cliffs. Overnight in Ninh Binh.", "After breakfast, leave Hanoi at 08:00 and drive south to Ninh Binh (about 2 hours). Visit Hoa Lu, the ancient capital of the Dinh and Le dynasties, then enjoy lunch with local specialties. In the afternoon, board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Late afternoon is free for a cycle through the village lanes beneath the limestone cliffs. Overnight in Ninh Binh."),
         activityLine: loc("Overnight: Ninh Binh", "Nghỉ đêm: Ninh Bình"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Ninh Binh – Trang An – Ha Long (Breakfast, Lunch)", "Ninh Bình – Tràng An – Hạ Long (Bữa sáng, Bữa trưa)"),
-        description: loc("Board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Enjoy lunch before driving to Ha Long City (about 3.5 hours). Check in and enjoy a free evening, with a walk along the Bai Chay waterfront if you wish. Overnight in Ha Long.", "Board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Enjoy lunch before driving to Ha Long City (about 3.5 hours). Check in and enjoy a free evening, with a walk along the Bai Chay waterfront if you wish. Overnight in Ha Long."),
-        activityLine: loc("Overnight: Ha Long", "Nghỉ đêm: Hạ Long"),
+        title: loc("Ninh Binh – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
+        description: loc("After a relaxed breakfast, leave at 07:30 and drive to Ha Long (about 3.5 hours, with a rest stop). Check in at the harbor around 12:00, enjoy a welcome drink, and have lunch on board as the boat sets sail. In the afternoon, kayak into a quiet cove and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise.", "After a relaxed breakfast, leave at 07:30 and drive to Ha Long (about 3.5 hours, with a rest stop). Check in at the harbor around 12:00, enjoy a welcome drink, and have lunch on board as the boat sets sail. In the afternoon, kayak into a quiet cove and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise."),
+        activityLine: loc("Overnight: Ha Long Bay · Cruise", "Nghỉ đêm: Vịnh Hạ Long · Du thuyền"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Ha Long Bay – Hanoi – Departure (Breakfast, Lunch)", "Vịnh Hạ Long – Hà Nội – Tiễn khách (Bữa sáng, Bữa trưa)"),
-        description: loc("After breakfast, board a half-day cruise (about 4 hours) among the limestone islands of Ha Long Bay, with a cave visit and lunch on board. Return to the harbor and drive to Hanoi (about 2.5 hours). Your guide and driver take you to Noi Bai Airport or your hotel. End of services.", "After breakfast, board a half-day cruise (about 4 hours) among the limestone islands of Ha Long Bay, with a cave visit and lunch on board. Return to the harbor and drive to Hanoi (about 2.5 hours). Your guide and driver take you to Noi Bai Airport or your hotel. End of services."),
+        title: loc("Ha Long Bay – Hanoi – Departure (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội – Tiễn khách (Bữa sáng, Brunch)"),
+        description: loc("Join the optional tai chi session on the sundeck at sunrise, then have breakfast and visit a cave before brunch on the way back to the harbor. Disembark around 11:30-12:00 and drive to Hanoi (about 3.5 hours). You arrive around 16:00; your guide and driver take you to your hotel or Noi Bai Airport. End of services.", "Join the optional tai chi session on the sundeck at sunrise, then have breakfast and visit a cave before brunch on the way back to the harbor. Disembark around 11:30-12:00 and drive to Hanoi (about 3.5 hours). You arrive around 16:00; your guide and driver take you to your hotel or Noi Bai Airport. End of services."),
         activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
@@ -1384,7 +1384,7 @@ export const tours: Tour[] = [
     routeStops: [
       loc("Hanoi", "Hà Nội"),
       loc("Ninh Binh", "Ninh Bình"),
-      loc("Ha Long", "Hạ Long"),
+      loc("Ha Long Bay · Cruise", "Vịnh Hạ Long · Du thuyền"),
     ],
     gallerySegments: [
       {
@@ -1403,7 +1403,7 @@ export const tours: Tour[] = [
         accent: "#3f7c82",
         transport: "car",
         travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
-        description: loc("A boat ride through Trang An, then on to the coast.", "Chèo thuyền qua Tràng An, rồi tiếp tục ra bờ biển."),
+        description: loc("Leave after breakfast to board your cruise by midday.", "Rời đi sau bữa sáng để lên du thuyền vào buổi trưa."),
       },
       {
         title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
@@ -1411,17 +1411,18 @@ export const tours: Tour[] = [
         gradient: "gradient-forest",
         accent: "#445340",
         transport: "car",
-        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
-        description: loc("A half-day cruise, then back to the capital for your flight.", "Du thuyền nửa ngày, sau đó về thủ đô để kịp chuyến bay của bạn."),
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
+        description: loc("Disembark around noon and drive back to the capital.", "Lên bờ vào buổi trưa và lái xe về thủ đô."),
       },
     ],
     inclusionsGrid: [
       {
         icon: "bed",
         category: loc("Accommodation", "Chỗ nghỉ"),
-        summary: loc("Hotel (3 nights)", "Khách sạn (3 đêm)"),
+        summary: loc("Hotel (2 nights) + cruise cabin", "Khách sạn (2 đêm) + cabin du thuyền"),
         details: [
           loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+          loc("Overnight cabin on a Ha Long Bay cruise", "Cabin nghỉ đêm trên du thuyền Vịnh Hạ Long"),
         ],
       },
       {
@@ -1445,7 +1446,7 @@ export const tours: Tour[] = [
       {
         icon: "utensils",
         category: loc("Meals", "Bữa ăn"),
-        summary: loc("3 breakfasts, 3 lunches", "3 bữa sáng, 3 bữa trưa"),
+        summary: loc("3 breakfasts, 2 lunches, 1 dinner, 1 brunch", "3 bữa sáng, 2 bữa trưa, 1 bữa tối, 1 brunch"),
         details: [
           loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
         ],
@@ -1457,9 +1458,9 @@ export const tours: Tour[] = [
         details: [
           loc("Hanoi Old Quarter walk", "Dạo Phố Cổ Hà Nội"),
           loc("Cycling in Ninh Binh", "Đạp xe ở Ninh Bình"),
-          loc("Mua Cave sunset climb", "Leo hang Múa ngắm hoàng hôn"),
+          loc("Hoa Lu ancient capital", "Cố đô Hoa Lư"),
           loc("Trang An boat trip", "Chèo thuyền Tràng An"),
-          loc("Half-day Ha Long cruise", "Du thuyền nửa ngày Hạ Long"),
+          loc("Overnight Ha Long cruise", "Du thuyền qua đêm Hạ Long"),
         ],
       },
       {
@@ -1479,7 +1480,7 @@ export const tours: Tour[] = [
         hotels: [
           { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
           { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
-          { city: loc("Ha Long", "Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
         ],
       },
       {
@@ -1487,7 +1488,7 @@ export const tours: Tour[] = [
         hotels: [
           { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
           { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
-          { city: loc("Ha Long", "Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
         ],
       },
     ],
@@ -2230,7 +2231,7 @@ export const tours: Tour[] = [
       {
         day: loc("Day 7", "Ngày 7"),
         title: loc("Ha Long Bay – Hanoi (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội (Bữa sáng, Brunch)"),
-        description: loc("Join the optional tai chi at sunrise, have breakfast, then enjoy brunch as the boat returns to harbor. Drive to Hanoi (about 2.5 hours) and spend a last evening in the Old Quarter. Overnight in Hanoi.", "Join the optional tai chi at sunrise, have breakfast, then enjoy brunch as the boat returns to harbor. Drive to Hanoi (about 2.5 hours) and spend a last evening in the Old Quarter. Overnight in Hanoi."),
+        description: loc("Join the optional tai chi at sunrise, have breakfast, then enjoy brunch as the boat returns to harbor. Drive to Hanoi (about 3.5 hours) and spend a last evening in the Old Quarter. Overnight in Hanoi.", "Join the optional tai chi at sunrise, have breakfast, then enjoy brunch as the boat returns to harbor. Drive to Hanoi (about 3.5 hours) and spend a last evening in the Old Quarter. Overnight in Hanoi."),
         activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
@@ -2305,7 +2306,7 @@ export const tours: Tour[] = [
         gradient: "gradient-ocean",
         accent: "#3f7c82",
         transport: "car",
-        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
         description: loc("Sunrise on the bay, then back to Hanoi for a last evening.", "Bình minh trên vịnh, rồi về Hà Nội cho buổi tối cuối cùng."),
       },
     ],
@@ -2479,7 +2480,7 @@ export const tours: Tour[] = [
       {
         day: loc("Day 5", "Ngày 5"),
         title: loc("Hoi An – Da Nang – Hanoi (Breakfast)", "Hội An – Đà Nẵng – Hà Nội (Bữa sáng)"),
-        description: loc("If you wish, start the day at Ba Na Hills and the Golden Bridge held up by two giant stone hands (own cost). Then transfer to Da Nang Airport for your flight to Hanoi (flight not included). Check in at your hotel; the evening is free. Overnight in Hanoi.", "If you wish, start the day at Ba Na Hills and the Golden Bridge held up by two giant stone hands (own cost). Then transfer to Da Nang Airport for your flight to Hanoi (flight not included). Check in at your hotel; the evening is free. Overnight in Hanoi."),
+        description: loc("Enjoy a relaxed morning in Hoi An for last-minute tailoring or a stroll through the Old Town. Around midday, transfer to Da Nang Airport (about 45 minutes) for your flight to Hanoi (flight not included). Check in at your hotel; the evening is free. Overnight in Hanoi.", "Enjoy a relaxed morning in Hoi An for last-minute tailoring or a stroll through the Old Town. Around midday, transfer to Da Nang Airport (about 45 minutes) for your flight to Hanoi (flight not included). Check in at your hotel; the evening is free. Overnight in Hanoi."),
         activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
@@ -2503,7 +2504,7 @@ export const tours: Tour[] = [
       {
         day: loc("Day 9", "Ngày 9"),
         title: loc("Ha Long Bay – Hanoi (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội (Bữa sáng, Brunch)"),
-        description: loc("After breakfast and brunch, the boat returns to harbor. Drive to Hanoi (about 2.5 hours) for a farewell evening in the Old Quarter. Overnight in Hanoi.", "After breakfast and brunch, the boat returns to harbor. Drive to Hanoi (about 2.5 hours) for a farewell evening in the Old Quarter. Overnight in Hanoi."),
+        description: loc("After breakfast and brunch, the boat returns to harbor. Drive to Hanoi (about 3.5 hours) for a farewell evening in the Old Quarter. Overnight in Hanoi.", "After breakfast and brunch, the boat returns to harbor. Drive to Hanoi (about 3.5 hours) for a farewell evening in the Old Quarter. Overnight in Hanoi."),
         activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
@@ -2579,7 +2580,7 @@ export const tours: Tour[] = [
         gradient: "gradient-ocean",
         accent: "#3f7c82",
         transport: "car",
-        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
         description: loc("Close the trip in the Old Quarter.", "Khép lại hành trình giữa Phố Cổ."),
       },
     ],
@@ -2744,13 +2745,13 @@ export const tours: Tour[] = [
       {
         day: loc("Day 3", "Ngày 3"),
         title: loc("Hanoi – Ha Long Bay Cruise (Breakfast, Lunch, Dinner)", "Hà Nội – Vịnh Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
-        description: loc("Drive to the harbor (about 2.5 hours) and board an overnight cruise. After lunch, kayak into a quiet cove, then watch the sunset from the top deck. Dinner is on board. Overnight on the cruise.", "Drive to the harbor (about 2.5 hours) and board an overnight cruise. After lunch, kayak into a quiet cove, then watch the sunset from the top deck. Dinner is on board. Overnight on the cruise."),
+        description: loc("Drive to the harbor (about 3.5 hours) and board an overnight cruise. After lunch, kayak into a quiet cove, then watch the sunset from the top deck. Dinner is on board. Overnight on the cruise.", "Drive to the harbor (about 3.5 hours) and board an overnight cruise. After lunch, kayak into a quiet cove, then watch the sunset from the top deck. Dinner is on board. Overnight on the cruise."),
         activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
         title: loc("Ha Long Bay – Hanoi – Phong Nha (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội – Phong Nha (Bữa sáng, Brunch)"),
-        description: loc("Enjoy breakfast and brunch as the boat returns to harbor, then drive to Hanoi. Take a short flight to Dong Hoi (about 1 hour 10 minutes; flight not included) and transfer to Phong Nha (about 45 minutes). Overnight in Phong Nha.", "Enjoy breakfast and brunch as the boat returns to harbor, then drive to Hanoi. Take a short flight to Dong Hoi (about 1 hour 10 minutes; flight not included) and transfer to Phong Nha (about 45 minutes). Overnight in Phong Nha."),
+        description: loc("Join the optional tai chi at sunrise, have breakfast and brunch as the boat returns to harbor, and disembark around 12:00. Drive to Hanoi (about 3.5 hours) and continue to Noi Bai Airport for an evening flight to Dong Hoi (about 1 hour 10 minutes; flight not included). On arrival, transfer to Phong Nha (about 45 minutes). Expect a late check-in; this is a long day. Overnight in Phong Nha.", "Join the optional tai chi at sunrise, have breakfast and brunch as the boat returns to harbor, and disembark around 12:00. Drive to Hanoi (about 3.5 hours) and continue to Noi Bai Airport for an evening flight to Dong Hoi (about 1 hour 10 minutes; flight not included). On arrival, transfer to Phong Nha (about 45 minutes). Expect a late check-in; this is a long day. Overnight in Phong Nha."),
         activityLine: loc("Overnight: Phong Nha", "Nghỉ đêm: Phong Nha"),
       },
       {
@@ -2846,7 +2847,7 @@ export const tours: Tour[] = [
         gradient: "gradient-sunset",
         accent: "#c1622d",
         transport: "car",
-        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
         description: loc("East to the bay for a night on the water.", "Về phía đông đến vịnh cho một đêm trên mặt nước."),
       },
       {
