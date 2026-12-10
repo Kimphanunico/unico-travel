@@ -82,6 +82,8 @@ export interface Tour {
   gallerySegments?: GallerySegment[];
   inclusionsGrid?: InclusionItem[];
   hotels?: HotelTier[];
+  // Overrides the default "illustrative hotels" note under the hotel list.
+  hotelsNote?: Localized;
   faqs?: FAQItem[];
 }
 
@@ -1151,15 +1153,15 @@ export const tours: Tour[] = [
     itinerary: [
       {
         day: loc("Day 1", "Ngày 1"),
-        title: loc("Hanoi – Ha Long Bay", "Hà Nội – Vịnh Hạ Long"),
+        title: loc("Hanoi – Ha Long Bay (Lunch, Dinner)", "Hà Nội – Vịnh Hạ Long (Bữa trưa, Bữa tối)"),
         description: loc("Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 2.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise.", "Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 2.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise."),
-        activityLine: loc("Meals: Lunch, Dinner · Overnight: On the cruise", "Bữa ăn: Bữa trưa, Bữa tối · Nghỉ đêm: Trên du thuyền"),
+        activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Ha Long Bay – Hanoi", "Vịnh Hạ Long – Hà Nội"),
+        title: loc("Ha Long Bay – Hanoi (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội (Bữa sáng, Brunch)"),
         description: loc("Join the optional tai chi session on the sundeck at sunrise, then have breakfast as the boat passes the floating villages. Check out around 09:30 and enjoy brunch on the way back to the harbor. Disembark around 11:30 and drive to Hanoi (about 2.5 hours). Drop-off at your hotel or Noi Bai Airport. End of services.", "Join the optional tai chi session on the sundeck at sunrise, then have breakfast as the boat passes the floating villages. Check out around 09:30 and enjoy brunch on the way back to the harbor. Disembark around 11:30 and drive to Hanoi (about 2.5 hours). Drop-off at your hotel or Noi Bai Airport. End of services."),
-        activityLine: loc("Meals: Breakfast, Brunch", "Bữa ăn: Bữa sáng, Brunch"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1177,6 +1179,139 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Ha Long Bay · Cruise", "Vịnh Hạ Long · Du thuyền"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Hanoi to Ha Long Bay", "Hà Nội đến Vịnh Hạ Long"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Ha Long Bay", "Vịnh Hạ Long")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        description: loc("Leave the Old Quarter behind and drive east to Tuan Chau Harbor to board your cruise.", "Rời Phố Cổ và đi về phía đông đến cảng Tuần Châu để lên du thuyền."),
+      },
+      {
+        title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
+        stops: [loc("Ha Long Bay", "Vịnh Hạ Long"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        description: loc("After a quiet morning among the islands, drive back to Hanoi.", "Sau buổi sáng yên tĩnh giữa các đảo đá, xe đưa bạn về Hà Nội."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Cruise cabin (1 night)", "Cabin du thuyền (1 đêm)"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+          loc("Overnight cabin on a Ha Long Bay cruise", "Cabin nghỉ đêm trên du thuyền Vịnh Hạ Long"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("1 breakfast, 1 lunch, 1 dinner, 1 brunch", "1 bữa sáng, 1 bữa trưa, 1 bữa tối, 1 brunch"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Surprise Cave visit", "Tham quan hang Sửng Sốt"),
+          loc("Kayaking into a quiet cove", "Chèo kayak vào vùng nước yên tĩnh"),
+          loc("Sunset on the top deck", "Ngắm hoàng hôn trên boong"),
+          loc("Optional sunrise tai chi", "Tập thái cực quyền lúc bình minh (tùy chọn)"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1213,21 +1348,21 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Hanoi – Ninh Binh", "Hà Nội – Ninh Bình"),
+        title: loc("Hanoi – Ninh Binh (Breakfast, Lunch)", "Hà Nội – Ninh Bình (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, visit the Temple of Literature, Vietnam's first university, and the One Pillar Pagoda. Drive south to Ninh Binh (about 2 hours) and enjoy lunch with local specialties. In the afternoon, visit Hoa Lu, the ancient capital of the Dinh and Le dynasties, and cycle through village lanes beneath the limestone cliffs. At 16:30, climb the 500 steps of Mua Cave for sweeping views over the valley at sunset. Overnight in Ninh Binh.", "After breakfast, visit the Temple of Literature, Vietnam's first university, and the One Pillar Pagoda. Drive south to Ninh Binh (about 2 hours) and enjoy lunch with local specialties. In the afternoon, visit Hoa Lu, the ancient capital of the Dinh and Le dynasties, and cycle through village lanes beneath the limestone cliffs. At 16:30, climb the 500 steps of Mua Cave for sweeping views over the valley at sunset. Overnight in Ninh Binh."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Ninh Binh", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Ninh Bình"),
+        activityLine: loc("Overnight: Ninh Binh", "Nghỉ đêm: Ninh Bình"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Ninh Binh – Trang An – Ha Long", "Ninh Bình – Tràng An – Hạ Long"),
+        title: loc("Ninh Binh – Trang An – Ha Long (Breakfast, Lunch)", "Ninh Bình – Tràng An – Hạ Long (Bữa sáng, Bữa trưa)"),
         description: loc("Board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Enjoy lunch before driving to Ha Long City (about 3.5 hours). Check in and enjoy a free evening, with a walk along the Bai Chay waterfront if you wish. Overnight in Ha Long.", "Board a sampan for a peaceful boat trip through the caves and flooded valleys of Trang An, a UNESCO World Heritage Site (about 2.5 hours). Enjoy lunch before driving to Ha Long City (about 3.5 hours). Check in and enjoy a free evening, with a walk along the Bai Chay waterfront if you wish. Overnight in Ha Long."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Ha Long", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Hạ Long"),
+        activityLine: loc("Overnight: Ha Long", "Nghỉ đêm: Hạ Long"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Ha Long Bay – Hanoi – Departure", "Vịnh Hạ Long – Hà Nội – Tiễn khách"),
+        title: loc("Ha Long Bay – Hanoi – Departure (Breakfast, Lunch)", "Vịnh Hạ Long – Hà Nội – Tiễn khách (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, board a half-day cruise (about 4 hours) among the limestone islands of Ha Long Bay, with a cave visit and lunch on board. Return to the harbor and drive to Hanoi (about 2.5 hours). Your guide and driver take you to Noi Bai Airport or your hotel. End of services.", "After breakfast, board a half-day cruise (about 4 hours) among the limestone islands of Ha Long Bay, with a cave visit and lunch on board. Return to the harbor and drive to Hanoi (about 2.5 hours). Your guide and driver take you to Noi Bai Airport or your hotel. End of services."),
-        activityLine: loc("Meals: Breakfast, Lunch", "Bữa ăn: Bữa sáng, Bữa trưa"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1245,6 +1380,154 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Hanoi", "Hà Nội"),
+      loc("Ninh Binh", "Ninh Bình"),
+      loc("Ha Long", "Hạ Long"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Hanoi to Ninh Binh", "Hà Nội đến Ninh Bình"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Ninh Binh", "Ninh Bình")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("2 hr drive", "2 giờ lái xe"),
+        description: loc("South to the rice fields and limestone cliffs of Ninh Binh.", "Xuôi nam đến những cánh đồng lúa và vách đá vôi Ninh Bình."),
+      },
+      {
+        title: loc("Ninh Binh to Ha Long", "Ninh Bình đến Hạ Long"),
+        stops: [loc("Ninh Binh", "Ninh Bình"), loc("Ha Long", "Hạ Long")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
+        description: loc("A boat ride through Trang An, then on to the coast.", "Chèo thuyền qua Tràng An, rồi tiếp tục ra bờ biển."),
+      },
+      {
+        title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
+        stops: [loc("Ha Long Bay", "Vịnh Hạ Long"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        description: loc("A half-day cruise, then back to the capital for your flight.", "Du thuyền nửa ngày, sau đó về thủ đô để kịp chuyến bay của bạn."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (3 nights)", "Khách sạn (3 đêm)"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("3 breakfasts, 3 lunches", "3 bữa sáng, 3 bữa trưa"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Hanoi Old Quarter walk", "Dạo Phố Cổ Hà Nội"),
+          loc("Cycling in Ninh Binh", "Đạp xe ở Ninh Bình"),
+          loc("Mua Cave sunset climb", "Leo hang Múa ngắm hoàng hôn"),
+          loc("Trang An boat trip", "Chèo thuyền Tràng An"),
+          loc("Half-day Ha Long cruise", "Du thuyền nửa ngày Hạ Long"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long", "Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long", "Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1274,27 +1557,27 @@ export const tours: Tour[] = [
     itinerary: [
       {
         day: loc("Day 1", "Ngày 1"),
-        title: loc("Hanoi – Quan Ba", "Hà Nội – Quản Bạ"),
+        title: loc("Hanoi – Quan Ba (Lunch, Dinner)", "Hà Nội – Quản Bạ (Bữa trưa, Bữa tối)"),
         description: loc("Welcome to Ha Giang! Depart Hanoi at 07:00 and drive north (about 6 hours with rest stops), with lunch in Ha Giang City. Continue up to Quan Ba and stop at the Heaven's Gate viewpoint, where the valley opens out below you, then see the Twin Mountains along the road. Check in and have dinner at a local guesthouse. Overnight in Quan Ba.", "Welcome to Ha Giang! Depart Hanoi at 07:00 and drive north (about 6 hours with rest stops), with lunch in Ha Giang City. Continue up to Quan Ba and stop at the Heaven's Gate viewpoint, where the valley opens out below you, then see the Twin Mountains along the road. Check in and have dinner at a local guesthouse. Overnight in Quan Ba."),
-        activityLine: loc("Meals: Lunch, Dinner · Overnight: Quan Ba", "Bữa ăn: Bữa trưa, Bữa tối · Nghỉ đêm: Quản Bạ"),
+        activityLine: loc("Overnight: Quan Ba", "Nghỉ đêm: Quản Bạ"),
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Quan Ba – Yen Minh – Dong Van", "Quản Bạ – Yên Minh – Đồng Văn"),
+        title: loc("Quan Ba – Yen Minh – Dong Van (Breakfast, Lunch, Dinner)", "Quản Bạ – Yên Minh – Đồng Văn (Bữa sáng, Bữa trưa, Bữa tối)"),
         description: loc("After breakfast, drive through the pine forests of Yen Minh to the Lung Cu Flag Tower, Vietnam's northernmost point, and climb the 140 steps for the view across the border. Walk through Lo Lo Chai, a village of stone and earth houses. In the afternoon, visit the Vuong family mansion in Sung La valley, then arrive in Dong Van and stroll through its old quarter. Overnight in Dong Van.", "After breakfast, drive through the pine forests of Yen Minh to the Lung Cu Flag Tower, Vietnam's northernmost point, and climb the 140 steps for the view across the border. Walk through Lo Lo Chai, a village of stone and earth houses. In the afternoon, visit the Vuong family mansion in Sung La valley, then arrive in Dong Van and stroll through its old quarter. Overnight in Dong Van."),
-        activityLine: loc("Meals: Breakfast, Lunch, Dinner · Overnight: Dong Van", "Bữa ăn: Bữa sáng, Bữa trưa, Bữa tối · Nghỉ đêm: Đồng Văn"),
+        activityLine: loc("Overnight: Dong Van", "Nghỉ đêm: Đồng Văn"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Dong Van – Ma Pi Leng – Ha Giang", "Đồng Văn – Mã Pí Lèng – Hà Giang"),
+        title: loc("Dong Van – Ma Pi Leng – Ha Giang (Breakfast, Lunch, Dinner)", "Đồng Văn – Mã Pí Lèng – Hà Giang (Bữa sáng, Bữa trưa, Bữa tối)"),
         description: loc("Cross the Ma Pi Leng Pass, one of Vietnam's most spectacular mountain roads, and stop at the viewpoint above the Nho Que River. If the water level allows, take a boat trip through the Tu San Canyon. Continue via Meo Vac to Ha Giang City (about 4.5 hours of driving in total). If you travel on a Sunday, we stop at the local market in Dong Van or Meo Vac. Overnight in Ha Giang City.", "Cross the Ma Pi Leng Pass, one of Vietnam's most spectacular mountain roads, and stop at the viewpoint above the Nho Que River. If the water level allows, take a boat trip through the Tu San Canyon. Continue via Meo Vac to Ha Giang City (about 4.5 hours of driving in total). If you travel on a Sunday, we stop at the local market in Dong Van or Meo Vac. Overnight in Ha Giang City."),
-        activityLine: loc("Meals: Breakfast, Lunch, Dinner · Overnight: Ha Giang City", "Bữa ăn: Bữa sáng, Bữa trưa, Bữa tối · Nghỉ đêm: TP. Hà Giang"),
+        activityLine: loc("Overnight: Ha Giang City", "Nghỉ đêm: TP. Hà Giang"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Ha Giang – Hanoi", "Hà Giang – Hà Nội"),
+        title: loc("Ha Giang – Hanoi (Breakfast)", "Hà Giang – Hà Nội (Bữa sáng)"),
         description: loc("After breakfast, drive back to Hanoi (about 6 hours; lunch on the way at your own arrangement). Arrive in the early evening and transfer to your hotel. End of services.", "After breakfast, drive back to Hanoi (about 6 hours; lunch on the way at your own arrangement). Arrive in the early evening and transfer to your hotel. End of services."),
-        activityLine: loc("Meals: Breakfast", "Bữa ăn: Bữa sáng"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1312,6 +1595,162 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Quan Ba", "Quản Bạ"),
+      loc("Dong Van", "Đồng Văn"),
+      loc("Ha Giang City", "TP. Hà Giang"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Hanoi to Quan Ba", "Hà Nội đến Quản Bạ"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Quan Ba", "Quản Bạ")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("6 hr drive", "6 giờ lái xe"),
+        description: loc("North to the mountains, with Heaven's Gate and the Twin Mountains at the end of the day.", "Lên phía bắc vào vùng núi, kết thúc ngày với Cổng Trời và núi đôi Quản Bạ."),
+      },
+      {
+        title: loc("Quan Ba to Dong Van", "Quản Bạ đến Đồng Văn"),
+        stops: [loc("Quan Ba", "Quản Bạ"), loc("Dong Van", "Đồng Văn")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("Full-day drive", "Cả ngày di chuyển"),
+        description: loc("Pine forests, the Lung Cu Flag Tower and stone villages along the way.", "Rừng thông, cột cờ Lũng Cú và những bản làng đá dọc đường."),
+      },
+      {
+        title: loc("Dong Van to Ha Giang City", "Đồng Văn đến TP. Hà Giang"),
+        stops: [loc("Dong Van", "Đồng Văn"), loc("Ha Giang City", "TP. Hà Giang")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("4.5 hr drive", "4,5 giờ lái xe"),
+        description: loc("Over the Ma Pi Leng Pass, with a river view far below.", "Qua đèo Mã Pí Lèng, với dòng sông nằm sâu bên dưới."),
+      },
+      {
+        title: loc("Ha Giang to Hanoi", "Hà Giang đến Hà Nội"),
+        stops: [loc("Ha Giang", "Hà Giang"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("6 hr drive", "6 giờ lái xe"),
+        description: loc("The long drive back to the capital.", "Quãng đường dài trở về thủ đô."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (3 nights)", "Khách sạn (3 đêm)"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("3 breakfasts, 3 lunches, 3 dinners", "3 bữa sáng, 3 bữa trưa, 3 bữa tối"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Heaven's Gate viewpoint", "Cổng Trời"),
+          loc("Lung Cu Flag Tower", "Cột cờ Lũng Cú"),
+          loc("Ma Pi Leng Pass", "Đèo Mã Pí Lèng"),
+          loc("Vuong family mansion", "Dinh thự họ Vương"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Quan Ba", "Quản Bạ"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Dong Van", "Đồng Văn"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Giang City", "TP. Hà Giang"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Quan Ba", "Quản Bạ"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Dong Van", "Đồng Văn"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Giang City", "TP. Hà Giang"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1347,21 +1786,21 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Ho Chi Minh City – Mekong Delta – Can Tho", "TP. Hồ Chí Minh – Đồng bằng sông Cửu Long – Cần Thơ"),
+        title: loc("Ho Chi Minh City – Mekong Delta – Can Tho (Breakfast, Lunch)", "TP. Hồ Chí Minh – Đồng bằng sông Cửu Long – Cần Thơ (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, drive to the Mekong Delta (about 2 hours) and board a small boat through the canals around Ben Tre or Cai Be. Visit a coconut candy workshop and taste tropical fruit in a family orchard. Enjoy a home-style lunch, then continue to Can Tho (about 2 hours). Overnight in Can Tho.", "After breakfast, drive to the Mekong Delta (about 2 hours) and board a small boat through the canals around Ben Tre or Cai Be. Visit a coconut candy workshop and taste tropical fruit in a family orchard. Enjoy a home-style lunch, then continue to Can Tho (about 2 hours). Overnight in Can Tho."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Can Tho", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Cần Thơ"),
+        activityLine: loc("Overnight: Can Tho", "Nghỉ đêm: Cần Thơ"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Can Tho – Cai Rang – Ho Chi Minh City", "Cần Thơ – Cái Răng – TP. Hồ Chí Minh"),
+        title: loc("Can Tho – Cai Rang – Ho Chi Minh City (Breakfast)", "Cần Thơ – Cái Răng – TP. Hồ Chí Minh (Bữa sáng)"),
         description: loc("Take an early boat to the Cai Rang floating market, where traders sell fruit and vegetables from their boats at dawn. Visit a rice noodle workshop, then drive back to Ho Chi Minh City (about 3.5 hours). The evening is free. A Vespa food tour can be added (own cost). Overnight in Ho Chi Minh City.", "Take an early boat to the Cai Rang floating market, where traders sell fruit and vegetables from their boats at dawn. Visit a rice noodle workshop, then drive back to Ho Chi Minh City (about 3.5 hours). The evening is free. A Vespa food tour can be added (own cost). Overnight in Ho Chi Minh City."),
-        activityLine: loc("Meals: Breakfast · Overnight: Ho Chi Minh City", "Bữa ăn: Bữa sáng · Nghỉ đêm: TP. Hồ Chí Minh"),
+        activityLine: loc("Overnight: Ho Chi Minh City", "Nghỉ đêm: TP. Hồ Chí Minh"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Ho Chi Minh City – Departure", "TP. Hồ Chí Minh – Tiễn khách"),
+        title: loc("Ho Chi Minh City – Departure (Breakfast)", "TP. Hồ Chí Minh – Tiễn khách (Bữa sáng)"),
         description: loc("Free morning. If your flight is in the afternoon, you can visit the Cu Chi Tunnels (about 4 hours round trip; own cost). Your guide and driver then take you to Tan Son Nhat Airport. End of services.", "Free morning. If your flight is in the afternoon, you can visit the Cu Chi Tunnels (about 4 hours round trip; own cost). Your guide and driver then take you to Tan Son Nhat Airport. End of services."),
-        activityLine: loc("Meals: Breakfast", "Bữa ăn: Bữa sáng"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1379,6 +1818,141 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Ho Chi Minh City", "TP. Hồ Chí Minh"),
+      loc("Can Tho", "Cần Thơ"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Ho Chi Minh City to Can Tho", "TP. Hồ Chí Minh đến Cần Thơ"),
+        stops: [loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), loc("Can Tho", "Cần Thơ")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "boat",
+        travelTime: loc("Drive + canal boat", "Xe + thuyền kênh"),
+        description: loc("Out of the city and into the delta by road, then by small boat through the canals.", "Rời thành phố vào miền Tây bằng xe, rồi đi thuyền nhỏ qua các kênh rạch."),
+      },
+      {
+        title: loc("Can Tho to Ho Chi Minh City", "Cần Thơ đến TP. Hồ Chí Minh"),
+        stops: [loc("Can Tho", "Cần Thơ"), loc("Ho Chi Minh City", "TP. Hồ Chí Minh")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
+        description: loc("An early start at the floating market, then back to Saigon.", "Dậy sớm đến chợ nổi, rồi trở về Sài Gòn."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (3 nights)", "Khách sạn (3 đêm)"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("3 breakfasts, 1 lunch", "3 bữa sáng, 1 bữa trưa"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Canal boat in the Mekong Delta", "Đi thuyền trên kênh rạch miền Tây"),
+          loc("Coconut candy workshop", "Xưởng kẹo dừa"),
+          loc("Fruit orchard tasting", "Thưởng thức trái cây trong vườn"),
+          loc("Cai Rang floating market", "Chợ nổi Cái Răng"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Can Tho", "Cần Thơ"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Can Tho", "Cần Thơ"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1415,27 +1989,27 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Hoi An – My Son", "Hội An – Mỹ Sơn"),
+        title: loc("Hoi An – My Son (Breakfast)", "Hội An – Mỹ Sơn (Bữa sáng)"),
         description: loc("After breakfast, drive to My Son (about 1 hour), the Cham sanctuary of red-brick towers set in the forest. Arrive early to enjoy the site before the heat and the crowds. Return to Hoi An and visit the Japanese Covered Bridge, an old merchant house and the assembly halls. Lunch and dinner are at your own arrangement; a lantern boat on the Thu Bon River can be added (own cost). Overnight in Hoi An.", "After breakfast, drive to My Son (about 1 hour), the Cham sanctuary of red-brick towers set in the forest. Arrive early to enjoy the site before the heat and the crowds. Return to Hoi An and visit the Japanese Covered Bridge, an old merchant house and the assembly halls. Lunch and dinner are at your own arrangement; a lantern boat on the Thu Bon River can be added (own cost). Overnight in Hoi An."),
-        activityLine: loc("Meals: Breakfast · Overnight: Hoi An", "Bữa ăn: Bữa sáng · Nghỉ đêm: Hội An"),
+        activityLine: loc("Overnight: Hoi An", "Nghỉ đêm: Hội An"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Hoi An – Hai Van Pass – Hue", "Hội An – Đèo Hải Vân – Huế"),
+        title: loc("Hoi An – Hai Van Pass – Hue (Breakfast, Lunch)", "Hội An – Đèo Hải Vân – Huế (Bữa sáng, Bữa trưa)"),
         description: loc("Drive north to Hue (about 4 hours with stops) over the Hai Van Pass, with the sea far below and a photo stop at Lang Co Bay. Lunch is on the way. In the afternoon, visit Thien Mu Pagoda and take a dragon boat along the Perfume River. Overnight in Hue.", "Drive north to Hue (about 4 hours with stops) over the Hai Van Pass, with the sea far below and a photo stop at Lang Co Bay. Lunch is on the way. In the afternoon, visit Thien Mu Pagoda and take a dragon boat along the Perfume River. Overnight in Hue."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hue", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Huế"),
+        activityLine: loc("Overnight: Hue", "Nghỉ đêm: Huế"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Hue Imperial City", "Cố đô Huế"),
+        title: loc("Hue Imperial City (Breakfast, Lunch)", "Cố đô Huế (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, visit the Imperial Citadel, home of Vietnam's last dynasty, then drive out to the royal tomb of Khai Dinh or Tu Duc, set among pine trees. Enjoy a Hue royal-style lunch. The afternoon is free to explore at your own pace. Overnight in Hue.", "After breakfast, visit the Imperial Citadel, home of Vietnam's last dynasty, then drive out to the royal tomb of Khai Dinh or Tu Duc, set among pine trees. Enjoy a Hue royal-style lunch. The afternoon is free to explore at your own pace. Overnight in Hue."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hue", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Huế"),
+        activityLine: loc("Overnight: Hue", "Nghỉ đêm: Huế"),
       },
       {
         day: loc("Day 5", "Ngày 5"),
-        title: loc("Hue – Departure", "Huế – Tiễn khách"),
+        title: loc("Hue – Departure (Breakfast)", "Huế – Tiễn khách (Bữa sáng)"),
         description: loc("Enjoy a leisurely breakfast. Your guide and driver take you to Phu Bai Airport in Hue (about 30 minutes), or to Da Nang if your flight leaves from there (about 2.5 hours). End of services.", "Enjoy a leisurely breakfast. Your guide and driver take you to Phu Bai Airport in Hue (about 30 minutes), or to Da Nang if your flight leaves from there (about 2.5 hours). End of services."),
-        activityLine: loc("Meals: Breakfast", "Bữa ăn: Bữa sáng"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1453,6 +2027,142 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Hoi An", "Hội An"),
+      loc("Hue", "Huế"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Da Nang to Hoi An", "Đà Nẵng đến Hội An"),
+        stops: [loc("Da Nang", "Đà Nẵng"), loc("Hoi An", "Hội An")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("45 min drive", "45 phút lái xe"),
+        description: loc("A short coastal drive, with a stop at the Marble Mountains.", "Quãng đường ven biển ngắn, dừng tại Ngũ Hành Sơn."),
+      },
+      {
+        title: loc("Hoi An to Hue", "Hội An đến Huế"),
+        stops: [loc("Hoi An", "Hội An"), loc("Hue", "Huế")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("4 hr drive", "4 giờ lái xe"),
+        description: loc("Over the Hai Van Pass, with the sea far below.", "Qua đèo Hải Vân với biển xa bên dưới."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (4 nights)", "Khách sạn (4 đêm)"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("4 breakfasts, 2 lunches", "4 bữa sáng, 2 bữa trưa"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Marble Mountains", "Ngũ Hành Sơn"),
+          loc("My Son sanctuary", "Thánh địa Mỹ Sơn"),
+          loc("Hai Van Pass", "Đèo Hải Vân"),
+          loc("Imperial Citadel in Hue", "Hoàng thành Huế"),
+          loc("Dragon boat on the Perfume River", "Thuyền rồng trên sông Hương"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Hoi An", "Hội An"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hue", "Huế"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Hoi An", "Hội An"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hue", "Huế"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1489,45 +2199,45 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Hanoi – Sapa", "Hà Nội – Sa Pa"),
+        title: loc("Hanoi – Sapa (Breakfast, Lunch)", "Hà Nội – Sa Pa (Bữa sáng, Bữa trưa)"),
         description: loc("Drive on the expressway to Sapa (about 5.5 hours), with a lunch stop on the way. Check in and take a short walk through Sapa town, with the mist moving across the valley. Overnight in Sapa.", "Drive on the expressway to Sapa (about 5.5 hours), with a lunch stop on the way. Check in and take a short walk through Sapa town, with the mist moving across the valley. Overnight in Sapa."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Sapa", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Sa Pa"),
+        activityLine: loc("Overnight: Sapa", "Nghỉ đêm: Sa Pa"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Sapa – Lao Chai – Ta Van Village Trek", "Sa Pa – Lao Chải – Trekking bản Tả Van"),
+        title: loc("Sapa – Lao Chai – Ta Van Village Trek (Breakfast, Lunch)", "Sa Pa – Lao Chải – Trekking bản Tả Van (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, meet your local Hmong or Red Dao guide for a walk (about 10 km, mostly downhill) through the rice terraces of the Muong Hoa Valley, passing Lao Chai and Ta Van villages. Lunch is in a village home. A car brings you back to Sapa in the afternoon. The Fansipan cable car can be added (own cost). Overnight in Sapa.", "After breakfast, meet your local Hmong or Red Dao guide for a walk (about 10 km, mostly downhill) through the rice terraces of the Muong Hoa Valley, passing Lao Chai and Ta Van villages. Lunch is in a village home. A car brings you back to Sapa in the afternoon. The Fansipan cable car can be added (own cost). Overnight in Sapa."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Sapa", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Sa Pa"),
+        activityLine: loc("Overnight: Sapa", "Nghỉ đêm: Sa Pa"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Sapa – Hanoi", "Sa Pa – Hà Nội"),
+        title: loc("Sapa – Hanoi (Breakfast)", "Sa Pa – Hà Nội (Bữa sáng)"),
         description: loc("After breakfast, drive back to Hanoi (about 5.5 hours) and arrive in the late afternoon. An evening water puppet show can be added (own cost). Overnight in Hanoi.", "After breakfast, drive back to Hanoi (about 5.5 hours) and arrive in the late afternoon. An evening water puppet show can be added (own cost). Overnight in Hanoi."),
-        activityLine: loc("Meals: Breakfast · Overnight: Hanoi", "Bữa ăn: Bữa sáng · Nghỉ đêm: Hà Nội"),
+        activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 5", "Ngày 5"),
-        title: loc("Hanoi – Ninh Binh", "Hà Nội – Ninh Bình"),
+        title: loc("Hanoi – Ninh Binh (Breakfast, Lunch)", "Hà Nội – Ninh Bình (Bữa sáng, Bữa trưa)"),
         description: loc("Visit the Temple of Literature, then drive to Ninh Binh (about 2 hours). After lunch, visit Hoa Lu and cycle through the village lanes beneath the limestone cliffs. At 16:30, climb to Mua Cave for views over the rice fields at sunset. Overnight in Ninh Binh.", "Visit the Temple of Literature, then drive to Ninh Binh (about 2 hours). After lunch, visit Hoa Lu and cycle through the village lanes beneath the limestone cliffs. At 16:30, climb to Mua Cave for views over the rice fields at sunset. Overnight in Ninh Binh."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Ninh Binh", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Ninh Bình"),
+        activityLine: loc("Overnight: Ninh Binh", "Nghỉ đêm: Ninh Bình"),
       },
       {
         day: loc("Day 6", "Ngày 6"),
-        title: loc("Ninh Binh – Trang An – Ha Long Cruise", "Ninh Bình – Tràng An – Du thuyền Hạ Long"),
+        title: loc("Ninh Binh – Trang An – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Tràng An – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
         description: loc("Take a sampan boat through the caves of Trang An in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise in the afternoon, kayak among the islands and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise.", "Take a sampan boat through the caves of Trang An in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise in the afternoon, kayak among the islands and watch the sunset from the top deck. Dinner is served on board. Overnight on the cruise."),
-        activityLine: loc("Meals: Breakfast, Lunch, Dinner · Overnight: On the cruise", "Bữa ăn: Bữa sáng, Bữa trưa, Bữa tối · Nghỉ đêm: Trên du thuyền"),
+        activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
         day: loc("Day 7", "Ngày 7"),
-        title: loc("Ha Long Bay – Hanoi", "Vịnh Hạ Long – Hà Nội"),
+        title: loc("Ha Long Bay – Hanoi (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội (Bữa sáng, Brunch)"),
         description: loc("Join the optional tai chi at sunrise, have breakfast, then enjoy brunch as the boat returns to harbor. Drive to Hanoi (about 2.5 hours) and spend a last evening in the Old Quarter. Overnight in Hanoi.", "Join the optional tai chi at sunrise, have breakfast, then enjoy brunch as the boat returns to harbor. Drive to Hanoi (about 2.5 hours) and spend a last evening in the Old Quarter. Overnight in Hanoi."),
-        activityLine: loc("Meals: Breakfast, Brunch · Overnight: Hanoi", "Bữa ăn: Bữa sáng, Brunch · Nghỉ đêm: Hà Nội"),
+        activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 8", "Ngày 8"),
-        title: loc("Hanoi – Departure", "Hà Nội – Tiễn khách"),
+        title: loc("Hanoi – Departure (Breakfast)", "Hà Nội – Tiễn khách (Bữa sáng)"),
         description: loc("Time for one last egg coffee before your guide and driver take you to Noi Bai Airport. End of services.", "Time for one last egg coffee before your guide and driver take you to Noi Bai Airport. End of services."),
-        activityLine: loc("Meals: Breakfast", "Bữa ăn: Bữa sáng"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1545,6 +2255,175 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Hanoi", "Hà Nội"),
+      loc("Sapa", "Sa Pa"),
+      loc("Ninh Binh", "Ninh Bình"),
+      loc("Ha Long Bay · Cruise", "Vịnh Hạ Long · Du thuyền"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Hanoi to Sapa", "Hà Nội đến Sa Pa"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Sapa", "Sa Pa")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("5.5 hr drive", "5,5 giờ lái xe"),
+        description: loc("Up the expressway to the mountains and the rice terraces.", "Theo đường cao tốc lên vùng núi và ruộng bậc thang."),
+      },
+      {
+        title: loc("Sapa to Hanoi", "Sa Pa đến Hà Nội"),
+        stops: [loc("Sapa", "Sa Pa"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("5.5 hr drive", "5,5 giờ lái xe"),
+        description: loc("Back down to the capital after your village trek.", "Trở về thủ đô sau chuyến trekking bản làng."),
+      },
+      {
+        title: loc("Hanoi to Ninh Binh", "Hà Nội đến Ninh Bình"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Ninh Binh", "Ninh Bình")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("2 hr drive", "2 giờ lái xe"),
+        description: loc("South to the limestone valleys of Ninh Binh.", "Xuôi nam đến thung lũng đá vôi Ninh Bình."),
+      },
+      {
+        title: loc("Ninh Binh to Ha Long", "Ninh Bình đến Hạ Long"),
+        stops: [loc("Ninh Binh", "Ninh Bình"), loc("Ha Long", "Hạ Long")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
+        description: loc("A boat through Trang An, then on to your overnight cruise.", "Chèo thuyền qua Tràng An rồi đến du thuyền nghỉ đêm."),
+      },
+      {
+        title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
+        stops: [loc("Ha Long Bay", "Vịnh Hạ Long"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        description: loc("Sunrise on the bay, then back to Hanoi for a last evening.", "Bình minh trên vịnh, rồi về Hà Nội cho buổi tối cuối cùng."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (6 nights) + cruise cabin", "Khách sạn (6 đêm) + cabin du thuyền"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+          loc("Overnight cabin on a Ha Long Bay cruise", "Cabin nghỉ đêm trên du thuyền Vịnh Hạ Long"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("7 breakfasts, 4 lunches, 1 dinner, 1 brunch", "7 bữa sáng, 4 bữa trưa, 1 bữa tối, 1 brunch"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Village trek in the Muong Hoa Valley", "Trekking thung lũng Mường Hoa"),
+          loc("Trang An boat trip", "Chèo thuyền Tràng An"),
+          loc("Mua Cave sunset climb", "Leo hang Múa ngắm hoàng hôn"),
+          loc("Ha Long Bay overnight cruise", "Du thuyền qua đêm Vịnh Hạ Long"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Sapa", "Sa Pa"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Sapa", "Sa Pa"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1581,57 +2460,57 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Ho Chi Minh City – Cu Chi", "TP. Hồ Chí Minh – Củ Chi"),
+        title: loc("Ho Chi Minh City – Cu Chi (Breakfast, Lunch)", "TP. Hồ Chí Minh – Củ Chi (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, drive to the Cu Chi Tunnels (about 1.5 hours each way) and explore the underground network used during the war. Lunch is served. In the afternoon, visit the Reunification Palace, the red-brick Notre-Dame Cathedral and the Central Post Office. Overnight in Ho Chi Minh City.", "After breakfast, drive to the Cu Chi Tunnels (about 1.5 hours each way) and explore the underground network used during the war. Lunch is served. In the afternoon, visit the Reunification Palace, the red-brick Notre-Dame Cathedral and the Central Post Office. Overnight in Ho Chi Minh City."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Ho Chi Minh City", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: TP. Hồ Chí Minh"),
+        activityLine: loc("Overnight: Ho Chi Minh City", "Nghỉ đêm: TP. Hồ Chí Minh"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Ho Chi Minh City – Da Nang – Hoi An", "TP. Hồ Chí Minh – Đà Nẵng – Hội An"),
+        title: loc("Ho Chi Minh City – Da Nang – Hoi An (Breakfast)", "TP. Hồ Chí Minh – Đà Nẵng – Hội An (Bữa sáng)"),
         description: loc("Transfer to the airport for your flight to Da Nang (flight not included). Your guide meets you on arrival and stops at the Marble Mountains on the way to Hoi An (about 45 minutes). In the evening, stroll through the Old Town as the lanterns come on along the river. Overnight in Hoi An.", "Transfer to the airport for your flight to Da Nang (flight not included). Your guide meets you on arrival and stops at the Marble Mountains on the way to Hoi An (about 45 minutes). In the evening, stroll through the Old Town as the lanterns come on along the river. Overnight in Hoi An."),
-        activityLine: loc("Meals: Breakfast · Overnight: Hoi An", "Bữa ăn: Bữa sáng · Nghỉ đêm: Hội An"),
+        activityLine: loc("Overnight: Hoi An", "Nghỉ đêm: Hội An"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Hoi An", "Hội An"),
+        title: loc("Hoi An (Breakfast, Lunch)", "Hội An (Bữa sáng, Bữa trưa)"),
         description: loc("Spend the morning on a basket boat among the coconut palms or cycling through the rice paddies. Then join a cooking class, learn three local dishes and enjoy them for lunch. The afternoon is free for the tailors, the beach or the Old Town. Overnight in Hoi An.", "Spend the morning on a basket boat among the coconut palms or cycling through the rice paddies. Then join a cooking class, learn three local dishes and enjoy them for lunch. The afternoon is free for the tailors, the beach or the Old Town. Overnight in Hoi An."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hoi An", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Hội An"),
+        activityLine: loc("Overnight: Hoi An", "Nghỉ đêm: Hội An"),
       },
       {
         day: loc("Day 5", "Ngày 5"),
-        title: loc("Hoi An – Da Nang – Hanoi", "Hội An – Đà Nẵng – Hà Nội"),
+        title: loc("Hoi An – Da Nang – Hanoi (Breakfast)", "Hội An – Đà Nẵng – Hà Nội (Bữa sáng)"),
         description: loc("If you wish, start the day at Ba Na Hills and the Golden Bridge held up by two giant stone hands (own cost). Then transfer to Da Nang Airport for your flight to Hanoi (flight not included). Check in at your hotel; the evening is free. Overnight in Hanoi.", "If you wish, start the day at Ba Na Hills and the Golden Bridge held up by two giant stone hands (own cost). Then transfer to Da Nang Airport for your flight to Hanoi (flight not included). Check in at your hotel; the evening is free. Overnight in Hanoi."),
-        activityLine: loc("Meals: Breakfast · Overnight: Hanoi", "Bữa ăn: Bữa sáng · Nghỉ đêm: Hà Nội"),
+        activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 6", "Ngày 6"),
-        title: loc("Hanoi City Tour", "Tham quan Hà Nội"),
+        title: loc("Hanoi City Tour (Breakfast, Lunch)", "Tham quan Hà Nội (Bữa sáng, Bữa trưa)"),
         description: loc("After breakfast, visit the Ho Chi Minh Mausoleum area and the One Pillar Pagoda, then the Temple of Literature. After lunch, explore the Old Quarter on foot or by cyclo. An evening water puppet show can be added (own cost). Overnight in Hanoi.", "After breakfast, visit the Ho Chi Minh Mausoleum area and the One Pillar Pagoda, then the Temple of Literature. After lunch, explore the Old Quarter on foot or by cyclo. An evening water puppet show can be added (own cost). Overnight in Hanoi."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hanoi", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Hà Nội"),
+        activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 7", "Ngày 7"),
-        title: loc("Hanoi – Ninh Binh", "Hà Nội – Ninh Bình"),
+        title: loc("Hanoi – Ninh Binh (Breakfast, Lunch)", "Hà Nội – Ninh Bình (Bữa sáng, Bữa trưa)"),
         description: loc("Drive south to Ninh Binh (about 2 hours). Visit Hoa Lu, the ancient capital, and cycle through the villages beneath the limestone cliffs. At 16:30, climb Mua Cave for views over the valley at sunset. Overnight in Ninh Binh.", "Drive south to Ninh Binh (about 2 hours). Visit Hoa Lu, the ancient capital, and cycle through the villages beneath the limestone cliffs. At 16:30, climb Mua Cave for views over the valley at sunset. Overnight in Ninh Binh."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Ninh Binh", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Ninh Bình"),
+        activityLine: loc("Overnight: Ninh Binh", "Nghỉ đêm: Ninh Bình"),
       },
       {
         day: loc("Day 8", "Ngày 8"),
-        title: loc("Ninh Binh – Trang An – Ha Long Cruise", "Ninh Bình – Tràng An – Du thuyền Hạ Long"),
+        title: loc("Ninh Binh – Trang An – Ha Long Cruise (Breakfast, Lunch, Dinner)", "Ninh Bình – Tràng An – Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
         description: loc("Take a sampan boat through the Trang An caves in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise, kayak among the islands and watch the sunset from the top deck. Dinner is on board. Overnight on the cruise.", "Take a sampan boat through the Trang An caves in the morning, then drive to Ha Long (about 3.5 hours). Board your cruise, kayak among the islands and watch the sunset from the top deck. Dinner is on board. Overnight on the cruise."),
-        activityLine: loc("Meals: Breakfast, Lunch, Dinner · Overnight: On the cruise", "Bữa ăn: Bữa sáng, Bữa trưa, Bữa tối · Nghỉ đêm: Trên du thuyền"),
+        activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
         day: loc("Day 9", "Ngày 9"),
-        title: loc("Ha Long Bay – Hanoi", "Vịnh Hạ Long – Hà Nội"),
+        title: loc("Ha Long Bay – Hanoi (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội (Bữa sáng, Brunch)"),
         description: loc("After breakfast and brunch, the boat returns to harbor. Drive to Hanoi (about 2.5 hours) for a farewell evening in the Old Quarter. Overnight in Hanoi.", "After breakfast and brunch, the boat returns to harbor. Drive to Hanoi (about 2.5 hours) for a farewell evening in the Old Quarter. Overnight in Hanoi."),
-        activityLine: loc("Meals: Breakfast, Brunch · Overnight: Hanoi", "Bữa ăn: Bữa sáng, Brunch · Nghỉ đêm: Hà Nội"),
+        activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 10", "Ngày 10"),
-        title: loc("Hanoi – Departure", "Hà Nội – Tiễn khách"),
+        title: loc("Hanoi – Departure (Breakfast)", "Hà Nội – Tiễn khách (Bữa sáng)"),
         description: loc("Enjoy a last coffee in the Old Quarter before your transfer to Noi Bai Airport. End of services.", "Enjoy a last coffee in the Old Quarter before your transfer to Noi Bai Airport. End of services."),
-        activityLine: loc("Meals: Breakfast", "Bữa ăn: Bữa sáng"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1649,6 +2528,179 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Ho Chi Minh City", "TP. Hồ Chí Minh"),
+      loc("Hoi An", "Hội An"),
+      loc("Hanoi", "Hà Nội"),
+      loc("Ninh Binh", "Ninh Bình"),
+      loc("Ha Long Bay · Cruise", "Vịnh Hạ Long · Du thuyền"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Ho Chi Minh City to Hoi An", "TP. Hồ Chí Minh đến Hội An"),
+        stops: [loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), loc("Hoi An", "Hội An")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "flight",
+        travelTime: loc("Domestic flight + transfer", "Bay nội địa + di chuyển"),
+        description: loc("Fly north to Da Nang and on to the lantern-lit lanes of Hoi An.", "Bay ra Đà Nẵng rồi đến những con phố đèn lồng Hội An."),
+      },
+      {
+        title: loc("Hoi An to Hanoi", "Hội An đến Hà Nội"),
+        stops: [loc("Hoi An", "Hội An"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "flight",
+        travelTime: loc("Domestic flight + transfer", "Bay nội địa + di chuyển"),
+        description: loc("From the coast to the capital.", "Từ miền biển ra thủ đô."),
+      },
+      {
+        title: loc("Hanoi to Ninh Binh", "Hà Nội đến Ninh Bình"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Ninh Binh", "Ninh Bình")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("2 hr drive", "2 giờ lái xe"),
+        description: loc("South to the rice fields and limestone cliffs.", "Xuôi nam đến cánh đồng lúa và vách đá vôi."),
+      },
+      {
+        title: loc("Ninh Binh to Ha Long", "Ninh Bình đến Hạ Long"),
+        stops: [loc("Ninh Binh", "Ninh Bình"), loc("Ha Long", "Hạ Long")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("3.5 hr drive", "3,5 giờ lái xe"),
+        description: loc("A boat through Trang An, then on to your cruise.", "Chèo thuyền qua Tràng An rồi lên du thuyền."),
+      },
+      {
+        title: loc("Ha Long Bay to Hanoi", "Vịnh Hạ Long đến Hà Nội"),
+        stops: [loc("Ha Long Bay", "Vịnh Hạ Long"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "car",
+        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        description: loc("Close the trip in the Old Quarter.", "Khép lại hành trình giữa Phố Cổ."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (8 nights) + cruise cabin", "Khách sạn (8 đêm) + cabin du thuyền"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+          loc("Overnight cabin on a Ha Long Bay cruise", "Cabin nghỉ đêm trên du thuyền Vịnh Hạ Long"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("9 breakfasts, 5 lunches, 1 dinner, 1 brunch", "9 bữa sáng, 5 bữa trưa, 1 bữa tối, 1 brunch"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Cu Chi Tunnels", "Địa đạo Củ Chi"),
+          loc("Hoi An cooking class", "Lớp học nấu ăn Hội An"),
+          loc("Hanoi Temple of Literature", "Văn Miếu Hà Nội"),
+          loc("Trang An boat trip", "Chèo thuyền Tràng An"),
+          loc("Ha Long Bay overnight cruise", "Du thuyền qua đêm Vịnh Hạ Long"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hoi An", "Hội An"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hoi An", "Hội An"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ninh Binh", "Ninh Bình"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
   {
@@ -1685,81 +2737,81 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Day 2", "Ngày 2"),
-        title: loc("Hanoi City Tour", "Tham quan Hà Nội"),
+        title: loc("Hanoi City Tour (Breakfast, Lunch)", "Tham quan Hà Nội (Bữa sáng, Bữa trưa)"),
         description: loc("Visit the Ho Chi Minh Mausoleum area, the One Pillar Pagoda and the Temple of Literature, then explore the Old Quarter after lunch. An evening water puppet show can be added (own cost). Overnight in Hanoi.", "Visit the Ho Chi Minh Mausoleum area, the One Pillar Pagoda and the Temple of Literature, then explore the Old Quarter after lunch. An evening water puppet show can be added (own cost). Overnight in Hanoi."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hanoi", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Hà Nội"),
+        activityLine: loc("Overnight: Hanoi", "Nghỉ đêm: Hà Nội"),
       },
       {
         day: loc("Day 3", "Ngày 3"),
-        title: loc("Hanoi – Ha Long Bay Cruise", "Hà Nội – Vịnh Du thuyền Hạ Long"),
+        title: loc("Hanoi – Ha Long Bay Cruise (Breakfast, Lunch, Dinner)", "Hà Nội – Vịnh Du thuyền Hạ Long (Bữa sáng, Bữa trưa, Bữa tối)"),
         description: loc("Drive to the harbor (about 2.5 hours) and board an overnight cruise. After lunch, kayak into a quiet cove, then watch the sunset from the top deck. Dinner is on board. Overnight on the cruise.", "Drive to the harbor (about 2.5 hours) and board an overnight cruise. After lunch, kayak into a quiet cove, then watch the sunset from the top deck. Dinner is on board. Overnight on the cruise."),
-        activityLine: loc("Meals: Breakfast, Lunch, Dinner · Overnight: On the cruise", "Bữa ăn: Bữa sáng, Bữa trưa, Bữa tối · Nghỉ đêm: Trên du thuyền"),
+        activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
       },
       {
         day: loc("Day 4", "Ngày 4"),
-        title: loc("Ha Long Bay – Hanoi – Phong Nha", "Vịnh Hạ Long – Hà Nội – Phong Nha"),
+        title: loc("Ha Long Bay – Hanoi – Phong Nha (Breakfast, Brunch)", "Vịnh Hạ Long – Hà Nội – Phong Nha (Bữa sáng, Brunch)"),
         description: loc("Enjoy breakfast and brunch as the boat returns to harbor, then drive to Hanoi. Take a short flight to Dong Hoi (about 1 hour 10 minutes; flight not included) and transfer to Phong Nha (about 45 minutes). Overnight in Phong Nha.", "Enjoy breakfast and brunch as the boat returns to harbor, then drive to Hanoi. Take a short flight to Dong Hoi (about 1 hour 10 minutes; flight not included) and transfer to Phong Nha (about 45 minutes). Overnight in Phong Nha."),
-        activityLine: loc("Meals: Breakfast, Brunch · Overnight: Phong Nha", "Bữa ăn: Bữa sáng, Brunch · Nghỉ đêm: Phong Nha"),
+        activityLine: loc("Overnight: Phong Nha", "Nghỉ đêm: Phong Nha"),
       },
       {
         day: loc("Day 5", "Ngày 5"),
-        title: loc("Phong Nha Caves", "Hang động Phong Nha"),
+        title: loc("Phong Nha Caves (Breakfast, Lunch)", "Hang động Phong Nha (Bữa sáng, Bữa trưa)"),
         description: loc("Take a boat into Phong Nha Cave, then walk through the long, lit hall of Paradise Cave. After lunch, cycle through the countryside, or join the more active Dark Cave trip (own cost). Overnight in Phong Nha.", "Take a boat into Phong Nha Cave, then walk through the long, lit hall of Paradise Cave. After lunch, cycle through the countryside, or join the more active Dark Cave trip (own cost). Overnight in Phong Nha."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Phong Nha", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Phong Nha"),
+        activityLine: loc("Overnight: Phong Nha", "Nghỉ đêm: Phong Nha"),
       },
       {
         day: loc("Day 6", "Ngày 6"),
-        title: loc("Phong Nha – Hue", "Phong Nha – Huế"),
+        title: loc("Phong Nha – Hue (Breakfast, Lunch)", "Phong Nha – Huế (Bữa sáng, Bữa trưa)"),
         description: loc("Drive south to Hue (about 4 hours), passing the sites of the former demilitarized zone. Arrive in the late afternoon and take an evening walk along the Perfume River. Overnight in Hue.", "Drive south to Hue (about 4 hours), passing the sites of the former demilitarized zone. Arrive in the late afternoon and take an evening walk along the Perfume River. Overnight in Hue."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hue", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Huế"),
+        activityLine: loc("Overnight: Hue", "Nghỉ đêm: Huế"),
       },
       {
         day: loc("Day 7", "Ngày 7"),
-        title: loc("Hue Imperial City", "Cố đô Huế"),
+        title: loc("Hue Imperial City (Breakfast, Lunch)", "Cố đô Huế (Bữa sáng, Bữa trưa)"),
         description: loc("Visit the Imperial Citadel and a royal tomb set in the pines, then Thien Mu Pagoda. Finish with a dragon boat ride on the Perfume River. Overnight in Hue.", "Visit the Imperial Citadel and a royal tomb set in the pines, then Thien Mu Pagoda. Finish with a dragon boat ride on the Perfume River. Overnight in Hue."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hue", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Huế"),
+        activityLine: loc("Overnight: Hue", "Nghỉ đêm: Huế"),
       },
       {
         day: loc("Day 8", "Ngày 8"),
-        title: loc("Hue – Hai Van Pass – Hoi An", "Huế – Đèo Hải Vân – Hội An"),
+        title: loc("Hue – Hai Van Pass – Hoi An (Breakfast)", "Huế – Đèo Hải Vân – Hội An (Bữa sáng)"),
         description: loc("Drive south over the Hai Van Pass (about 4 hours with stops) with photo stops at Lang Co Bay. Arrive in Hoi An and spend the evening in the Old Town among the lanterns. Overnight in Hoi An.", "Drive south over the Hai Van Pass (about 4 hours with stops) with photo stops at Lang Co Bay. Arrive in Hoi An and spend the evening in the Old Town among the lanterns. Overnight in Hoi An."),
-        activityLine: loc("Meals: Breakfast · Overnight: Hoi An", "Bữa ăn: Bữa sáng · Nghỉ đêm: Hội An"),
+        activityLine: loc("Overnight: Hoi An", "Nghỉ đêm: Hội An"),
       },
       {
         day: loc("Day 9", "Ngày 9"),
-        title: loc("Hoi An", "Hội An"),
+        title: loc("Hoi An (Breakfast, Lunch)", "Hội An (Bữa sáng, Bữa trưa)"),
         description: loc("Cycle through the rice paddies in the morning, then cook your own lunch in a local class. The rest of the day is free. A sunrise visit to My Son can be added (own cost). Overnight in Hoi An.", "Cycle through the rice paddies in the morning, then cook your own lunch in a local class. The rest of the day is free. A sunrise visit to My Son can be added (own cost). Overnight in Hoi An."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Hoi An", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Hội An"),
+        activityLine: loc("Overnight: Hoi An", "Nghỉ đêm: Hội An"),
       },
       {
         day: loc("Day 10", "Ngày 10"),
-        title: loc("Hoi An – Da Nang – Ho Chi Minh City", "Hội An – Đà Nẵng – TP. Hồ Chí Minh"),
+        title: loc("Hoi An – Da Nang – Ho Chi Minh City (Breakfast)", "Hội An – Đà Nẵng – TP. Hồ Chí Minh (Bữa sáng)"),
         description: loc("Stop at the Marble Mountains and the Lady Buddha on the Da Nang coast, then fly to Ho Chi Minh City (flight not included). Transfer to your hotel; the evening is free. Overnight in Ho Chi Minh City.", "Stop at the Marble Mountains and the Lady Buddha on the Da Nang coast, then fly to Ho Chi Minh City (flight not included). Transfer to your hotel; the evening is free. Overnight in Ho Chi Minh City."),
-        activityLine: loc("Meals: Breakfast · Overnight: Ho Chi Minh City", "Bữa ăn: Bữa sáng · Nghỉ đêm: TP. Hồ Chí Minh"),
+        activityLine: loc("Overnight: Ho Chi Minh City", "Nghỉ đêm: TP. Hồ Chí Minh"),
       },
       {
         day: loc("Day 11", "Ngày 11"),
-        title: loc("Ho Chi Minh City – Cu Chi", "TP. Hồ Chí Minh – Củ Chi"),
+        title: loc("Ho Chi Minh City – Cu Chi (Breakfast, Lunch)", "TP. Hồ Chí Minh – Củ Chi (Bữa sáng, Bữa trưa)"),
         description: loc("Visit the Cu Chi Tunnels in the morning, then return to the city for the Reunification Palace, the Notre-Dame Cathedral and the Central Post Office. Overnight in Ho Chi Minh City.", "Visit the Cu Chi Tunnels in the morning, then return to the city for the Reunification Palace, the Notre-Dame Cathedral and the Central Post Office. Overnight in Ho Chi Minh City."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Ho Chi Minh City", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: TP. Hồ Chí Minh"),
+        activityLine: loc("Overnight: Ho Chi Minh City", "Nghỉ đêm: TP. Hồ Chí Minh"),
       },
       {
         day: loc("Day 12", "Ngày 12"),
-        title: loc("Ho Chi Minh City – Mekong Delta – Can Tho", "TP. Hồ Chí Minh – Đồng bằng sông Cửu Long – Cần Thơ"),
+        title: loc("Ho Chi Minh City – Mekong Delta – Can Tho (Breakfast, Lunch)", "TP. Hồ Chí Minh – Đồng bằng sông Cửu Long – Cần Thơ (Bữa sáng, Bữa trưa)"),
         description: loc("Drive to the Mekong Delta and board a small boat through the canals. Visit a coconut candy workshop and taste fruit in an orchard, then continue to Can Tho. Overnight in Can Tho.", "Drive to the Mekong Delta and board a small boat through the canals. Visit a coconut candy workshop and taste fruit in an orchard, then continue to Can Tho. Overnight in Can Tho."),
-        activityLine: loc("Meals: Breakfast, Lunch · Overnight: Can Tho", "Bữa ăn: Bữa sáng, Bữa trưa · Nghỉ đêm: Cần Thơ"),
+        activityLine: loc("Overnight: Can Tho", "Nghỉ đêm: Cần Thơ"),
       },
       {
         day: loc("Day 13", "Ngày 13"),
-        title: loc("Can Tho – Cai Rang – Ho Chi Minh City", "Cần Thơ – Cái Răng – TP. Hồ Chí Minh"),
+        title: loc("Can Tho – Cai Rang – Ho Chi Minh City (Breakfast)", "Cần Thơ – Cái Răng – TP. Hồ Chí Minh (Bữa sáng)"),
         description: loc("Take an early boat to the Cai Rang floating market, then drive back to Ho Chi Minh City (about 3.5 hours). Farewell dinner at your own arrangement. Overnight in Ho Chi Minh City.", "Take an early boat to the Cai Rang floating market, then drive back to Ho Chi Minh City (about 3.5 hours). Farewell dinner at your own arrangement. Overnight in Ho Chi Minh City."),
-        activityLine: loc("Meals: Breakfast · Overnight: Ho Chi Minh City", "Bữa ăn: Bữa sáng · Nghỉ đêm: TP. Hồ Chí Minh"),
+        activityLine: loc("Overnight: Ho Chi Minh City", "Nghỉ đêm: TP. Hồ Chí Minh"),
       },
       {
         day: loc("Day 14", "Ngày 14"),
-        title: loc("Ho Chi Minh City – Departure", "TP. Hồ Chí Minh – Tiễn khách"),
+        title: loc("Ho Chi Minh City – Departure (Breakfast)", "TP. Hồ Chí Minh – Tiễn khách (Bữa sáng)"),
         description: loc("Enjoy a last morning in Saigon before your transfer to Tan Son Nhat Airport. End of services.", "Enjoy a last morning in Saigon before your transfer to Tan Son Nhat Airport. End of services."),
-        activityLine: loc("Meals: Breakfast", "Bữa ăn: Bữa sáng"),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
       },
     ],
     includes: [
@@ -1777,6 +2829,194 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không có trong lịch trình"),
       loc("Optional activities, single supplement and tips", "Hoạt động tùy chọn, phụ thu phòng đơn và tiền tip"),
+    ],
+    routeStops: [
+      loc("Hanoi", "Hà Nội"),
+      loc("Ha Long Bay · Cruise", "Vịnh Hạ Long · Du thuyền"),
+      loc("Phong Nha", "Phong Nha"),
+      loc("Hue", "Huế"),
+      loc("Hoi An", "Hội An"),
+      loc("Ho Chi Minh City", "TP. Hồ Chí Minh"),
+      loc("Can Tho", "Cần Thơ"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Hanoi to Ha Long Bay", "Hà Nội đến Vịnh Hạ Long"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Ha Long Bay", "Vịnh Hạ Long")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("2.5 hr drive", "2,5 giờ lái xe"),
+        description: loc("East to the bay for a night on the water.", "Về phía đông đến vịnh cho một đêm trên mặt nước."),
+      },
+      {
+        title: loc("Ha Long Bay to Phong Nha", "Vịnh Hạ Long đến Phong Nha"),
+        stops: [loc("Ha Long Bay", "Vịnh Hạ Long"), loc("Phong Nha", "Phong Nha")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "flight",
+        travelTime: loc("Drive + 1h10 flight", "Xe + bay 1 giờ 10"),
+        description: loc("Back to Hanoi, then a short flight south to the caves.", "Về Hà Nội, rồi bay ngắn vào Nam đến vùng hang động."),
+      },
+      {
+        title: loc("Phong Nha to Hue", "Phong Nha đến Huế"),
+        stops: [loc("Phong Nha", "Phong Nha"), loc("Hue", "Huế")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("4 hr drive", "4 giờ lái xe"),
+        description: loc("South past the sites of the former DMZ.", "Xuôi nam qua các di tích của vùng phi quân sự cũ."),
+      },
+      {
+        title: loc("Hue to Hoi An", "Huế đến Hội An"),
+        stops: [loc("Hue", "Huế"), loc("Hoi An", "Hội An")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("4 hr drive", "4 giờ lái xe"),
+        description: loc("Over the Hai Van Pass to Hoi An.", "Qua đèo Hải Vân đến Hội An."),
+      },
+      {
+        title: loc("Hoi An to Ho Chi Minh City", "Hội An đến TP. Hồ Chí Minh"),
+        stops: [loc("Hoi An", "Hội An"), loc("Ho Chi Minh City", "TP. Hồ Chí Minh")],
+        gradient: "gradient-ocean",
+        accent: "#3f7c82",
+        transport: "flight",
+        travelTime: loc("Domestic flight", "Bay nội địa"),
+        description: loc("Fly south to Saigon.", "Bay vào Sài Gòn."),
+      },
+      {
+        title: loc("Ho Chi Minh City to Can Tho", "TP. Hồ Chí Minh đến Cần Thơ"),
+        stops: [loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), loc("Can Tho", "Cần Thơ")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "boat",
+        travelTime: loc("Drive + canal boat", "Xe + thuyền kênh"),
+        description: loc("Into the Mekong Delta by road and canal.", "Vào miền Tây bằng đường bộ và kênh rạch."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (12 nights) + cruise cabin", "Khách sạn (12 đêm) + cabin du thuyền"),
+        details: [
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+          loc("Overnight cabin on a Ha Long Bay cruise", "Cabin nghỉ đêm trên du thuyền Vịnh Hạ Long"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Domestic flights are quoted separately", "Vé bay nội địa được báo giá riêng"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking local guide", "Hướng dẫn viên địa phương nói tiếng Anh"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("13 breakfasts, 8 lunches, 1 dinner, 1 brunch", "13 bữa sáng, 8 bữa trưa, 1 bữa tối, 1 brunch"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Ha Long Bay overnight cruise", "Du thuyền qua đêm Vịnh Hạ Long"),
+          loc("Phong Nha and Paradise caves", "Hang động Phong Nha và Thiên Đường"),
+          loc("Imperial Citadel in Hue", "Hoàng thành Huế"),
+          loc("Hoi An cooking class", "Lớp học nấu ăn Hội An"),
+          loc("Cai Rang floating market", "Chợ nổi Cái Răng"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for sights in the itinerary", "Vé tham quan các điểm trong lịch trình"),
+          loc("Bottled water during sightseeing", "Nước suối khi tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Phong Nha", "Phong Nha"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hue", "Huế"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hoi An", "Hội An"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Can Tho", "Cần Thơ"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Hanoi", "Hà Nội"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Phong Nha", "Phong Nha"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hue", "Huế"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Hoi An", "Hội An"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ho Chi Minh City", "TP. Hồ Chí Minh"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Can Tho", "Cần Thơ"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
     ],
   },
 ];

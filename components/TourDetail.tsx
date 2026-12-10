@@ -352,7 +352,7 @@ export default function TourDetail({ tour }: { tour: Tour }) {
                 ))}
               </div>
               <p className="mt-4 text-xs leading-relaxed text-ink/45">
-                {t("tour.hotelListNote")}
+                {tour.hotelsNote ? pick(tour.hotelsNote, locale) : t("tour.hotelListNote")}
               </p>
             </div>
           )}
