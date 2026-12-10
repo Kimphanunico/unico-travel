@@ -24,7 +24,7 @@
   --color-forest-light: var(--color-forest-light);
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Helvetica, Arial, sans-serif;
-  --font-serif: var(--font-inter-tight), "Inter Tight", Inter, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Inter Tight Variable", "Inter Tight", Inter, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
 * {
@@ -41,11 +41,11 @@
    <body class="font-sans">. The rule below targets body's font-family
    directly instead, which does take effect. */
 html[data-locale="en"] {
-  --font-sans: var(--font-poppins), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Helvetica, Arial, sans-serif;
 }
 html[data-locale="en"] body {
-  font-family: var(--font-poppins), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Helvetica, Arial, sans-serif;
 }
 

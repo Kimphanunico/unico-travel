@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import { Poppins, Inter_Tight } from "next/font/google";
+import "@fontsource-variable/inter-tight";
+import "@fontsource/poppins/latin-400.css";
+import "@fontsource/poppins/latin-500.css";
+import "@fontsource/poppins/latin-600.css";
+import "@fontsource/poppins/latin-700.css";
 import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -8,21 +12,9 @@ import FloatingContactBar from "@/components/FloatingContactBar";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { SITE_URL } from "@/lib/site";
 
-// Trial font for the English site only (Poppins has no Vietnamese glyph
-// coverage on Google Fonts, so the Vietnamese version keeps the original
-// serif headings). Toggled on via the html[data-locale="en"] rule in
-// globals.css, switched at runtime by LanguageProvider.
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-poppins",
-});
-
-const interTight = Inter_Tight({
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  weight: ["500", "600", "700"],
-  variable: "--font-inter-tight",
-});
+// Fonts are self-hosted from npm (@fontsource) instead of next/font/google,
+// so builds never depend on fetching from Google. Poppins is applied to the
+// English site only (no Vietnamese glyphs); Inter Tight covers Vietnamese.
 
 export const metadata: Metadata = {
   title: {
@@ -77,7 +69,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-locale="en" className={`h-full antialiased ${poppins.variable} ${interTight.variable}`}>
+    <html lang="en" data-locale="en" className={`h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-cream text-ink font-sans">
         <script
           type="application/ld+json"
