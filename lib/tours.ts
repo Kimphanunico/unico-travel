@@ -737,9 +737,68 @@ export const tours: Tour[] = [
     ],
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
     summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
+      "A full day on the water: cruise among the limestone islands of Ha Long Bay, lunch on board, and a walk through one of the bay's best-known caves, all from a hotel pick-up in Hanoi.",
+      "Một ngày trọn vẹn trên vịnh: du thuyền giữa những đảo đá vôi Hạ Long, ăn trưa trên tàu và khám phá một trong những hang động nổi tiếng nhất vịnh, có xe đón tại khách sạn ở Hà Nội."
     ),
+    description: [
+      loc(
+        "Ha Long Bay is close enough to Hanoi to see in a single day, and this program is built to make that day feel unhurried. You travel by comfortable air-conditioned vehicle, board your cruise at Tuan Chau Harbour, and spend the middle of the day sailing between the bay's limestone islands while lunch is served on deck.",
+        "Vịnh Hạ Long đủ gần Hà Nội để đi và về trong ngày, và chương trình được sắp xếp để một ngày không bị vội. Bạn di chuyển bằng xe máy lạnh êm ái, lên du thuyền tại cảng Tuần Châu, rồi dành phần giữa ngày lướt qua các đảo đá vôi trong khi bữa trưa được phục vụ trên tàu."
+      ),
+      loc(
+        "The afternoon is for exploring: a stop at Dong Thien Cung (Heavenly Palace Grotto), where lit stalactites and stalagmites fill the chambers, and time on deck to take in the scenery before the return drive to Hanoi.",
+        "Buổi chiều dành cho khám phá: ghé động Thiên Cung, nơi những khối thạch nhũ được chiếu sáng lấp đầy các khoang hang, cùng thời gian ngắm cảnh trên boong trước khi xe đưa bạn về lại Hà Nội."
+      ),
+    ],
+    highlights: [
+      loc("Hotel pick-up and drop-off in Hanoi Old Quarter", "Đón và trả tận khách sạn tại khu phố cổ Hà Nội"),
+      loc("Cruise among the limestone islands of Ha Long Bay", "Du thuyền giữa các đảo đá vôi của vịnh Hạ Long"),
+      loc("Lunch prepared by the crew and served on board", "Bữa trưa do thủy thủ đoàn chuẩn bị, phục vụ ngay trên tàu"),
+      loc("Visit to Dong Thien Cung (Heavenly Palace Grotto)", "Tham quan động Thiên Cung"),
+      loc("English-speaking guide throughout", "Hướng dẫn viên nói tiếng Anh suốt hành trình"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Hanoi to Tuan Chau Harbour", "Hà Nội đến cảng Tuần Châu"),
+        description: loc(
+          "Your guide meets you at your hotel in the Old Quarter between 8:00 and 8:30 AM. The drive to Ha Long takes around three hours, with a 30-minute rest stop along the way and views of rice fields and working farmland from the window.",
+          "Hướng dẫn viên đón bạn tại khách sạn khu phố cổ trong khoảng 8:00 - 8:30 sáng. Chặng đường đến Hạ Long mất khoảng ba giờ, có một điểm dừng nghỉ 30 phút và bạn có thể ngắm những cánh đồng lúa, ruộng đồng qua cửa sổ xe."
+        ),
+        activityLine: loc("Pick-up 8:00 - 8:30 AM · Rest stop en route", "Đón khách 8:00 - 8:30 · Dừng nghỉ dọc đường"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Board the cruise and lunch on the bay", "Lên tàu và ăn trưa trên vịnh"),
+        description: loc(
+          "Check in and board at Tuan Chau Harbour around noon. Lunch is served while the captain takes the boat out through the bay, past islands rising straight from the water, with a stop at one or two grottoes on the route.",
+          "Làm thủ tục và lên tàu tại cảng Tuần Châu vào khoảng trưa. Bữa trưa được phục vụ trong lúc thuyền trưởng đưa tàu qua vịnh, đi giữa những đảo đá nhô thẳng lên từ mặt nước, và ghé một hoặc hai hang động trên đường."
+        ),
+        activityLine: loc("Lunch on board · Cruising", "Ăn trưa trên tàu · Du ngoạn vịnh"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Dong Thien Cung and the return to Hanoi", "Động Thiên Cung và hành trình về Hà Nội"),
+        description: loc(
+          "The main stop is Dong Thien Cung (Heavenly Palace Grotto) on a quiet island in the bay, known for its stalactites and stalagmites lit in colored light. You are back at the harbor around 4:00 PM and drive to Hanoi with a short break on the way, reaching your hotel in the early evening.",
+          "Điểm dừng chính là động Thiên Cung trên một hòn đảo yên tĩnh, nổi tiếng với thạch nhũ được chiếu sáng nhiều màu. Khoảng 4:00 chiều bạn trở lại cảng và lên xe về Hà Nội, nghỉ một lần giữa đường, về đến khách sạn vào đầu giờ tối."
+        ),
+        activityLine: loc("Heavenly Palace Grotto · Return drive", "Động Thiên Cung · Xe về Hà Nội"),
+      },
+    ],
+    includes: [
+      loc("Round-trip transfer by air-conditioned vehicle, hotel pick-up and drop-off", "Xe máy lạnh đưa đón hai chiều tại khách sạn"),
+      loc("Boat cruise on Ha Long Bay including cave visit", "Du thuyền trên vịnh Hạ Long, bao gồm tham quan hang động"),
+      loc("Lunch on board", "Bữa trưa trên tàu"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("All entrance and sightseeing fees, taxes and service charges", "Toàn bộ vé tham quan, thuế và phí dịch vụ"),
+    ],
+    excludes: [
+      loc("Drinks and meals not listed in the program", "Đồ uống và các bữa ăn không nêu trong chương trình"),
+      loc("Kayaking or rowing boat (optional, extra cost)", "Chèo kayak hoặc đò chèo tay (tùy chọn, chi phí riêng)"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Tips and personal expenses", "Tiền tip và chi tiêu cá nhân"),
+    ],
   },
   {
     slug: "private-perfume-pagoda-1-day",
