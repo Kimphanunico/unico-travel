@@ -4,13 +4,20 @@ import Link from "next/link";
 import Hero from "@/components/Hero";
 import GuestReviews from "@/components/GuestReviews";
 import TourCard from "@/components/TourCard";
-import { tours } from "@/lib/tours";
+import { getTourBySlug } from "@/lib/tours";
 import { useLanguage } from "@/components/LanguageProvider";
 import { ui } from "@/lib/i18n";
 
 export default function Home() {
   const { locale, t } = useLanguage();
-  const featured = tours.slice(0, 3);
+  // Hand-picked highlights, in the order shown on the home page.
+  const featured = [
+    "luxury-halong-bay-1-day-tour",
+    "wow-vietnam",
+    "cambodia-essentials",
+  ]
+    .map((slug) => getTourBySlug(slug))
+    .filter((tour): tour is NonNullable<typeof tour> => !!tour);
   const features = ui[locale].home.features;
 
   return (
