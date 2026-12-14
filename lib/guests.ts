@@ -42,6 +42,19 @@ export const guestReviews: GuestReview[] = [
     },
   },
   {
+    id: "tina",
+    name: "Tina",
+    rating: 5,
+    quote: [
+      "We had an amazing time in Vietnam! Kim and her team were absolutely wonderful, professional, and attentive throughout our trip. Everything was perfectly organised, and we couldn't have asked for better service. We would definitely recommend Unico Travel to our friends and look forward to travelling with them again!",
+    ],
+    photo: {
+      src: "/images/guests/ninh-binh-boat.jpg",
+      alt: "Tina's group on a rowing boat below the limestone cliffs of Ninh Binh",
+      position: "45% 50%",
+    },
+  },
+  {
     id: "savesh",
     name: "Savesh",
     rating: 5,
@@ -69,12 +82,6 @@ export const guestMoments: GuestMoment[] = [
     alt: "Guests in front of the Independence Palace in Ho Chi Minh City",
     caption: loc("Independence Palace, Ho Chi Minh City", "Dinh Độc Lập, TP. Hồ Chí Minh"),
     position: "50% 70%",
-  },
-  {
-    src: "/images/guests/ninh-binh-boat.jpg",
-    alt: "Guests on a rowing boat below limestone cliffs in Ninh Binh",
-    caption: loc("Boat ride among the limestone cliffs, Ninh Binh", "Đi thuyền giữa núi đá vôi, Ninh Bình"),
-    position: "45% 50%",
   },
   {
     src: "/images/guests/ba-na-golden-bridge.jpg",

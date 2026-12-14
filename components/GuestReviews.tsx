@@ -89,6 +89,7 @@ export default function GuestReviews() {
             </figure>
           ))}
 
+          {guestReviews.length < 3 && (
           <div className="flex flex-col items-center justify-center rounded-[2rem] border border-dashed border-ink/20 bg-cream p-8 text-center">
             <h3 className="font-serif text-2xl text-ink">{tt("shareTitle")}</h3>
             <p className="mt-3 max-w-[16rem] text-sm leading-relaxed text-ink/60">{tt("shareBody")}</p>
@@ -96,6 +97,7 @@ export default function GuestReviews() {
               {tt("shareCta")}
             </Link>
           </div>
+          )}
         </div>
 
         <div className="mt-12 text-center">
