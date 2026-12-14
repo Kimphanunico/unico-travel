@@ -2455,14 +2455,14 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    // Photos from Pexels (free licence, no attribution required). By HONG SON,
-    // Nguyen Ngoc Tien, Valeria Drozdova, Henry Nguyen, Vietnam Hidden Light and
-    // Stijn Dijkstra.
+    // First and fourth photos supplied by Unico. The rest are from Pexels (free
+    // licence, no attribution required): Nguyen Ngoc Tien, Valeria Drozdova,
+    // Vietnam Hidden Light and Stijn Dijkstra.
     heroImages: [
-      "https://images.pexels.com/photos/38093102/pexels-photo-38093102.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "/images/tours/ninh-binh-trang-an-boat.jpg",
       "https://images.pexels.com/photos/32381205/pexels-photo-32381205.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/40951752/pexels-photo-40951752.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "/images/tours/ninh-binh-trang-an-river.jpg",
       "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
     ],
