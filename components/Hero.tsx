@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+import { Fragment, useEffect, useRef, type CSSProperties } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 
 export default function Hero() {
@@ -55,17 +55,39 @@ export default function Hero() {
       {/* Overlay for text contrast */}
       <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/70 via-black/20 to-black/40" />
 
-      <div className="relative z-30 mx-auto w-full max-w-7xl px-6 pb-20 pt-40 lg:px-10">
-        <p className="text-xs uppercase tracking-[0.3em] text-white/80">
+      <div data-hero-text className="relative z-30 mx-auto w-full max-w-7xl px-6 pb-20 pt-40 lg:px-10">
+        <p
+          className="hero-fade text-xs uppercase tracking-[0.3em] text-white/80"
+          style={{ "--d": "0.1s" } as CSSProperties}
+        >
           {t("home.heroTag")}
         </p>
         <h1 className="font-serif mt-6 max-w-3xl text-balance text-5xl leading-tight text-white sm:text-6xl md:text-7xl">
-          {t("home.heroTitle")}
+          {t("home.heroTitle")
+            .split(" ")
+            .map((word, i) => (
+              <Fragment key={`${word}-${i}`}>
+              <span className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-bottom">
+                <span
+                  className="hero-word"
+                  style={{ "--d": `${0.25 + i * 0.12}s` } as CSSProperties}
+                >
+                  {word}
+                </span>
+              </span>{" "}
+              </Fragment>
+            ))}
         </h1>
-        <p className="mt-6 max-w-xl text-balance text-lg text-white/85">
+        <p
+          className="hero-fade mt-6 max-w-xl text-balance text-lg text-white/85"
+          style={{ "--d": "0.8s" } as CSSProperties}
+        >
           {t("home.heroBody")}
         </p>
-        <div className="mt-10 flex flex-wrap gap-4">
+        <div
+          className="hero-fade mt-10 flex flex-wrap gap-4"
+          style={{ "--d": "1s" } as CSSProperties}
+        >
           <Link
             href="/services"
             className="rounded-full bg-terracotta px-7 py-3 text-sm uppercase tracking-widest text-white transition-colors hover:bg-terracotta-dark"

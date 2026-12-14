@@ -181,6 +181,26 @@ body {
 [data-hero-text] {
   will-change: transform, opacity;
 }
+
+/* Home hero entrance: each word rises out of its own line, then the rest
+   follows (see Hero.tsx). */
+@keyframes heroWordUp {
+  from { transform: translate3d(0, 108%, 0); }
+  to { transform: none; }
+}
+@keyframes heroFadeUp {
+  from { opacity: 0; transform: translate3d(0, 20px, 0); }
+  to { opacity: 1; transform: none; }
+}
+.hero-word {
+  display: inline-block;
+  animation: heroWordUp 0.95s cubic-bezier(0.2, 0.7, 0.1, 1) both;
+  animation-delay: var(--d, 0s);
+}
+.hero-fade {
+  animation: heroFadeUp 0.8s cubic-bezier(0, 0, 0.3, 1) both;
+  animation-delay: var(--d, 0s);
+}
 @media (prefers-reduced-motion: reduce) {
   .reveal,
   .reveal-card,
@@ -188,5 +208,9 @@ body {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+  .hero-word,
+  .hero-fade {
+    animation: none;
   }
 }

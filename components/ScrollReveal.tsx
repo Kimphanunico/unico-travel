@@ -46,7 +46,7 @@ export default function ScrollReveal() {
       // 1) Section blocks.
       main.querySelectorAll<HTMLElement>("section > div, section > article").forEach((el) => {
         if (el.dataset.rv) return;
-        if (initial && !belowFold(el)) return;
+        if (initial && !belowFold(el)) { el.dataset.rv = "0"; return; }
         register(el, "reveal", 0, !initial && !belowFold(el));
       });
 
@@ -55,7 +55,7 @@ export default function ScrollReveal() {
         Array.from(grid.children).forEach((child, i) => {
           const el = child as HTMLElement;
           if (el.dataset.rv) return;
-          if (initial && !belowFold(el)) return;
+          if (initial && !belowFold(el)) { el.dataset.rv = "0"; return; }
           register(el, "reveal-card", Math.min(i % 6, 5) * 70, !initial && !belowFold(el));
         });
       });
@@ -63,7 +63,7 @@ export default function ScrollReveal() {
       // 3) Images below the fold settle from a slight zoom.
       main.querySelectorAll<HTMLImageElement>("img").forEach((img) => {
         if (img.dataset.rv || img.closest("[data-no-reveal]")) return;
-        if (initial && !belowFold(img)) return;
+        if (initial && !belowFold(img)) { img.dataset.rv = "0"; return; }
         register(img, "media-zoom", 0, !initial && !belowFold(img));
       });
     };
