@@ -22,8 +22,8 @@ const TRIP_LENGTHS: { href: string; label: Localized }[] = [
 ];
 
 const VIETNAM_TRIP_LENGTHS: { href: string; label: Localized }[] = [
-  { href: "/services?country=vietnam&days=1", label: { en: "Vietnam Day Trips", vi: "Tour Trong Ngày Việt Nam" } },
-  { href: "/services?country=vietnam&days=2-99", label: { en: "Vietnam Multi-day Tours", vi: "Tour Nhiều Ngày Việt Nam" } },
+  { href: "/services?country=vietnam&days=1", label: { en: "Day Trips", vi: "Tour Trong Ngày" } },
+  { href: "/services?country=vietnam&days=2-99", label: { en: "Multi-day Tours", vi: "Tour Nhiều Ngày" } },
 ];
 
 const SERVICE_TYPES: { href: string; label: Localized }[] = [
@@ -166,27 +166,44 @@ export default function Header() {
                 <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </Link>
-            <div className="invisible absolute left-1/2 top-full w-64 -translate-x-1/2 pt-3 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100">
+            <div className="invisible absolute left-1/2 top-full w-48 -translate-x-1/2 pt-3 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100">
               <div className="rounded-xl border border-ink/10 bg-white py-2 shadow-lg">
-                {DESTINATIONS.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="block px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
-                  >
-                    {pick(item.label, locale)}
-                  </Link>
-                ))}
-                <div className="my-2 border-t border-ink/10" />
-                {VIETNAM_TRIP_LENGTHS.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="block whitespace-nowrap px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
-                  >
-                    {pick(item.label, locale)}
-                  </Link>
-                ))}
+                {DESTINATIONS.map((item) =>
+                  item.href === "/destinations/vietnam" ? (
+                    <div key={item.href} className="group/sub relative">
+                      <Link
+                        href={item.href}
+                        className="flex items-center justify-between px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
+                      >
+                        {pick(item.label, locale)}
+                        <svg width="6" height="10" viewBox="0 0 6 10" fill="none">
+                          <path d="M1 1L5 5L1 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      </Link>
+                      <div className="invisible absolute left-full top-0 w-52 pl-2 opacity-0 transition-all duration-150 group-hover/sub:visible group-hover/sub:opacity-100">
+                        <div className="rounded-xl border border-ink/10 bg-white py-2 shadow-lg">
+                          {VIETNAM_TRIP_LENGTHS.map((sub) => (
+                            <Link
+                              key={sub.href}
+                              href={sub.href}
+                              className="block whitespace-nowrap px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
+                            >
+                              {pick(sub.label, locale)}
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  ) : (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="block px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
+                    >
+                      {pick(item.label, locale)}
+                    </Link>
+                  )
+                )}
               </div>
             </div>
           </div>
@@ -212,7 +229,6 @@ export default function Header() {
                     {pick(item.label, locale)}
                   </Link>
                 ))}
-                <div className="my-2 border-t border-ink/10" />
                 {SERVICE_TYPES.map((item) => (
                   <Link
                     key={item.href}
@@ -307,24 +323,26 @@ export default function Header() {
               </p>
               <div className="mt-3 flex flex-col gap-3 pl-1">
                 {DESTINATIONS.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    onClick={() => setMenuOpen(false)}
-                    className="text-sm text-ink/80 hover:text-terracotta"
-                  >
-                    {pick(item.label, locale)}
-                  </Link>
-                ))}
-                {VIETNAM_TRIP_LENGTHS.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    onClick={() => setMenuOpen(false)}
-                    className="text-sm text-ink/80 hover:text-terracotta"
-                  >
-                    {pick(item.label, locale)}
-                  </Link>
+                  <div key={item.href} className="flex flex-col gap-3">
+                    <Link
+                      href={item.href}
+                      onClick={() => setMenuOpen(false)}
+                      className="text-sm text-ink/80 hover:text-terracotta"
+                    >
+                      {pick(item.label, locale)}
+                    </Link>
+                    {item.href === "/destinations/vietnam" &&
+                      VIETNAM_TRIP_LENGTHS.map((sub) => (
+                        <Link
+                          key={sub.href}
+                          href={sub.href}
+                          onClick={() => setMenuOpen(false)}
+                          className="pl-4 text-sm text-ink/55 hover:text-terracotta"
+                        >
+                          {pick(sub.label, locale)}
+                        </Link>
+                      ))}
+                  </div>
                 ))}
               </div>
             </div>
