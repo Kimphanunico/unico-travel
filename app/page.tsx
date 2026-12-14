@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Hero from "@/components/Hero";
-import GuestStories from "@/components/GuestStories";
+import GuestReviews from "@/components/GuestReviews";
 import TourCard from "@/components/TourCard";
 import { tours } from "@/lib/tours";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -86,7 +86,7 @@ export default function Home() {
       </section>
 
       {/* Guest stories */}
-      <GuestStories />
+      <GuestReviews />
 
       {/* CTA */}
       <section className="gradient-sunset">
