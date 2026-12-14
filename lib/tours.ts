@@ -2683,14 +2683,13 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    // Photos from Pexels (free licence, no attribution required). By Nguyễn Sơn
-    // Tùng, Tuan Phan, Q. Hung Pham, Vietnam Hidden Light.
+    // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
     heroImages: [
-      "https://images.pexels.com/photos/14438350/pexels-photo-14438350.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/34574527/pexels-photo-34574527.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/39243869/pexels-photo-39243869.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/31265701/pexels-photo-31265701.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/28919965/pexels-photo-28919965.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1761985745612-63be0f0ed2f4?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1536511671359-849531c0a576?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1779074470125-914401e1e5c6?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1591815595153-ace4f4f5464c?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1667276298936-bc078b0cad94?auto=format&fit=max&w=1600&q=80",
     ],
     summary: loc("Four days on Vietnam's far northern frontier: the Ma Pi Leng Pass, stone villages and limestone plateaus.", "Bốn ngày nơi biên giới cực Bắc: đèo Mã Pí Lèng, những bản làng đá và cao nguyên đá vôi."),
     description: [
