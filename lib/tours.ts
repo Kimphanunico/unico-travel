@@ -2903,7 +2903,7 @@ export const tours: Tour[] = [
   },
   {
     slug: "saigon-and-mekong",
-    title: loc("Saigon & Mekong", "Sài Gòn & Miền Tây"),
+    title: loc("Saigon & Can Tho Floating Markets", "Sài Gòn & Chợ Nổi Cần Thơ"),
     location: loc("Ho Chi Minh City & Mekong Delta, Vietnam", "TP. Hồ Chí Minh & Đồng bằng sông Cửu Long, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
