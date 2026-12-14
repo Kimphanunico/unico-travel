@@ -2263,9 +2263,12 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    // Photos from Pexels (free licence, no attribution required). By Vietnam
-    // Hidden Light, Nico Batiancela, Stijn Dijkstra and Zsuzsa ZSUZSA.
+    // First two photos supplied by Unico. The rest are from Pexels (free licence,
+    // no attribution required): Vietnam Hidden Light, Nico Batiancela, Stijn
+    // Dijkstra and Zsuzsa ZSUZSA.
     heroImages: [
+      "/images/tours/ha-long-cruise-sunset.jpg",
+      "/images/tours/ha-long-wooden-cruise.jpg",
       "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/37634257/pexels-photo-37634257.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
