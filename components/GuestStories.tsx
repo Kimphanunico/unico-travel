@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { featuredReview, guestMoments } from "@/lib/guests";
+import { featuredReview, guestMoments, guestNotes } from "@/lib/guests";
 import { useLanguage } from "@/components/LanguageProvider";
 import { pick } from "@/lib/i18n";
 
@@ -92,15 +92,32 @@ export default function GuestStories() {
           </figure>
         </div>
 
+        {/* Short notes guests sent us */}
+        <div className="mx-auto mt-20 grid max-w-4xl gap-6 sm:grid-cols-1">
+          {guestNotes.map((n) => (
+            <figure key={n.name} className="rounded-[1.75rem] border border-ink/10 bg-cream px-8 py-10 text-center sm:px-14">
+              <div className="flex justify-center">
+                <Stars count={n.rating} />
+              </div>
+              <blockquote className="font-serif mt-6 text-balance text-2xl leading-snug text-ink sm:text-3xl">
+                &ldquo;{n.quote}&rdquo;
+              </blockquote>
+              <figcaption className="mt-6 text-xs uppercase tracking-widest text-terracotta">
+                {n.name}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+
         {/* Moments from guests' trips */}
-        <div className="mt-20 grid gap-6 md:grid-cols-3">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {guestMoments.map((m) => (
-            <figure key={m.src} className="group relative aspect-[4/3] overflow-hidden rounded-[1.75rem] bg-sand">
+            <figure key={m.src} className="group relative aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-sand">
               <Image
                 src={m.src}
                 alt={m.alt}
                 fill
-                sizes="(min-width: 768px) 360px, 90vw"
+                sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 90vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 style={{ objectPosition: m.position }}
               />

@@ -36,23 +36,44 @@ export const featuredReview: GuestReview = {
   ],
 };
 
+// Short messages guests sent us, shown exactly as written. No phone numbers.
+export interface GuestNote {
+  name: string;
+  rating: 1 | 2 | 3 | 4 | 5;
+  quote: string;
+}
+
+export const guestNotes: GuestNote[] = [
+  {
+    name: "Savesh",
+    rating: 5,
+    quote: "It was wonderful experience, everything was very well arranged, all guides were awesome. Thank you.",
+  },
+];
+
 export const guestMoments: GuestMoment[] = [
   {
     src: "/images/guests/independence-palace.jpg",
     alt: "Guests in front of the Independence Palace in Ho Chi Minh City",
     caption: loc("Independence Palace, Ho Chi Minh City", "Dinh Độc Lập, TP. Hồ Chí Minh"),
-    position: "50% 60%",
+    position: "50% 70%",
   },
   {
     src: "/images/guests/ninh-binh-boat.jpg",
     alt: "Guests on a rowing boat below limestone cliffs in Ninh Binh",
     caption: loc("Boat ride among the limestone cliffs, Ninh Binh", "Đi thuyền giữa núi đá vôi, Ninh Bình"),
-    position: "50% 50%",
+    position: "45% 50%",
   },
   {
     src: "/images/guests/ba-na-golden-bridge.jpg",
     alt: "Family at the Golden Bridge on Ba Na Hills",
     caption: loc("The Golden Bridge, Ba Na Hills", "Cầu Vàng, Bà Nà Hills"),
     position: "50% 30%",
+  },
+  {
+    src: "/images/guests/family-sunset.jpg",
+    alt: "A family watching the sunset over the sea",
+    caption: loc("Sunset by the sea", "Hoàng hôn bên biển"),
+    position: "50% 55%",
   },
 ];
