@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { guestMoments, guestReviews, reviewSummary } from "@/lib/guests";
+import { guestMoments, guestReviews, reviewSummary, reviewText } from "@/lib/guests";
 import { useLanguage } from "@/components/LanguageProvider";
 import { loc, pick } from "@/lib/i18n";
 import ReviewStars from "@/components/ReviewStars";
@@ -60,7 +60,9 @@ export default function ReviewsContent() {
       </section>
 
       <section className="mx-auto max-w-6xl space-y-8 px-6 py-14 lg:px-10">
-        {guestReviews.map((r) => (
+        {guestReviews.map((r) => {
+          const text = reviewText(r, locale);
+          return (
           <figure id={r.id} key={r.id} className="scroll-mt-40 grid gap-8 rounded-[2rem] border border-ink/10 bg-white p-4 shadow-sm md:grid-cols-[0.9fr_1.1fr] md:p-5">
             <div className="relative aspect-[4/3] overflow-hidden rounded-[1.5rem] bg-sand md:aspect-auto md:min-h-[22rem]">
               <Image src={r.photo.src} alt={r.photo.alt} fill sizes="(min-width: 768px) 480px, 90vw" className="object-cover" style={{ objectPosition: r.photo.position }} />
@@ -68,7 +70,7 @@ export default function ReviewsContent() {
             <div className="flex flex-col justify-center px-2 py-4 md:pr-8">
               <ReviewStars count={r.rating} />
               <blockquote className="mt-5 space-y-4 italic leading-relaxed text-ink/85">
-                {r.quote.map((p, i) => (
+                {text.paragraphs.map((p, i) => (
                   <p key={i}>&ldquo;{p}&rdquo;</p>
                 ))}
               </blockquote>
@@ -78,11 +80,12 @@ export default function ReviewsContent() {
                   {tt("guest")}
                   {r.trip && <> · <span className="text-terracotta">{pick(r.trip, locale)}</span></>}
                 </p>
-                {locale === "vi" && <p className="mt-2 text-xs text-ink/45">{tt("original")}</p>}
+                {text.note && <p className="mt-2 text-xs text-ink/45">{text.note}</p>}
               </figcaption>
             </div>
           </figure>
-        ))}
+          );
+        })}
       </section>
 
       <section className="mx-auto max-w-6xl px-6 pb-20 lg:px-10">

@@ -7,8 +7,12 @@ export interface GuestReview {
   id: string;
   name: string;
   rating: 1 | 2 | 3 | 4 | 5;
-  // The guest's own words (English original), one paragraph per entry.
+  // The guest's own words as written, one paragraph per entry.
   quote: string[];
+  // Language the guest wrote in. English is assumed when omitted.
+  lang?: "en" | "vi";
+  // English version of a Vietnamese original, shown to English readers.
+  translation?: string[];
   // Optional line under the name, e.g. the places they travelled.
   trip?: Localized;
   photo: { src: string; alt: string; position?: string };
@@ -67,6 +71,23 @@ export const guestReviews: GuestReview[] = [
       position: "50% 55%",
     },
   },
+  {
+    id: "kevin",
+    name: "Kevin",
+    rating: 5,
+    lang: "vi",
+    quote: [
+      "Hi Kim, tụi tui mới về sáng sớm hôm nay. Tour rất tốt và các bạn HDV rất dễ thương và chuyên nghiệp nhất là Ngọc Quyên rất chu đáo. Cảm ơn Kim đã sắp xếp tour này. Thế nào cũng sẽ giới thiệu với bạn bè và liên lạc với Kim trong những tour du lịch sau này. Cheers!",
+    ],
+    translation: [
+      "Hi Kim, we just got back early this morning. The tour was very good and the guides were lovely and professional, especially Ngoc Quyen, who was very thoughtful. Thank you, Kim, for arranging this tour. We will definitely recommend you to friends and get in touch with you for future trips. Cheers!",
+    ],
+    photo: {
+      src: "/images/guests/hoi-an-lantern-boat.jpg",
+      alt: "Kevin and his wife on a lantern boat on the river in Hoi An at night",
+      position: "50% 45%",
+    },
+  },
 ];
 
 // Extra photos from guests' trips, shown on the Reviews page.
@@ -96,3 +117,15 @@ export function reviewSummary() {
   const avg = guestReviews.reduce((a, r) => a + r.rating, 0) / count;
   return { count, avg };
 }
+
+// The text to show for a review in the reader's language, plus a small note
+// when it is not the guest's original wording.
+export function reviewText(r: GuestReview, locale: "en" | "vi") {
+  const lang = r.lang ?? "en";
+  if (lang === locale) return { paragraphs: r.quote, note: "" };
+  if (lang === "vi" && locale === "en" && r.translation) {
+    return { paragraphs: r.translation, note: "Translated from the guest's Vietnamese message." };
+  }
+  return { paragraphs: r.quote, note: lang === "en" ? "Đánh giá gốc bằng tiếng Anh." : "" };
+}
+

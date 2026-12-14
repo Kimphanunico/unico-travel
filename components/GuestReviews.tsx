@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { guestReviews, reviewSummary } from "@/lib/guests";
+import { guestReviews, reviewSummary, reviewText } from "@/lib/guests";
 import { useLanguage } from "@/components/LanguageProvider";
 import { loc, pick } from "@/lib/i18n";
 import ReviewStars from "@/components/ReviewStars";
@@ -25,6 +25,7 @@ export default function GuestReviews() {
   const { locale } = useLanguage();
   const tt = (k: keyof typeof T) => pick(T[k], locale);
   const { count, avg } = reviewSummary();
+  const homeReviews = guestReviews.slice(0, 6);
 
   return (
     <section className="bg-white py-24">
@@ -55,8 +56,10 @@ export default function GuestReviews() {
           </div>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {guestReviews.map((r) => (
+        <div className={`mt-12 grid gap-6 ${homeReviews.length === 4 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
+          {homeReviews.map((r) => {
+            const text = reviewText(r, locale);
+            return (
             <figure key={r.id} className="flex flex-col rounded-[2rem] border border-ink/10 bg-white p-4 shadow-sm">
               <div className="relative aspect-[4/3] overflow-hidden rounded-[1.5rem] bg-sand">
                 <Image
@@ -71,8 +74,8 @@ export default function GuestReviews() {
               <div className="flex flex-1 flex-col px-3 pb-3 pt-5">
                 <ReviewStars count={r.rating} size="h-4 w-4" />
                 <blockquote className="mt-4 flex-1 italic leading-relaxed text-ink/85">
-                  <p className="line-clamp-6">&ldquo;{r.quote[0]}&rdquo;</p>
-                  {(r.quote.length > 1 || r.quote[0].length > 260) && (
+                  <p className="line-clamp-6">&ldquo;{text.paragraphs[0]}&rdquo;</p>
+                  {(text.paragraphs.length > 1 || text.paragraphs[0].length > 260) && (
                     <Link href={`/reviews#${r.id}`} className="mt-2 inline-block text-sm not-italic text-terracotta underline underline-offset-4">
                       {tt("readMore")}
                     </Link>
@@ -87,9 +90,10 @@ export default function GuestReviews() {
                 </figcaption>
               </div>
             </figure>
-          ))}
+            );
+          })}
 
-          {guestReviews.length < 3 && (
+          {homeReviews.length < 3 && (
           <div className="flex flex-col items-center justify-center rounded-[2rem] border border-dashed border-ink/20 bg-cream p-8 text-center">
             <h3 className="font-serif text-2xl text-ink">{tt("shareTitle")}</h3>
             <p className="mt-3 max-w-[16rem] text-sm leading-relaxed text-ink/60">{tt("shareBody")}</p>
