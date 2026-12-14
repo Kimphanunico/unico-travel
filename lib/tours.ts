@@ -804,6 +804,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Tips and personal expenses", "Tiền tip và chi tiêu cá nhân"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("What happens if the weather is bad?", "Nếu thời tiết xấu thì sao?"),
+        answer: loc("Cruises on Ha Long Bay can be changed or cancelled by the port authority for safety. If that happens, we reschedule your day or refund it according to the terms in your quotation.", "Du thuyền trên Vịnh Hạ Long có thể bị thay đổi hoặc hủy theo quyết định của cảng vụ vì lý do an toàn. Khi đó, chúng tôi sẽ dời lịch hoặc hoàn tiền theo điều khoản trong báo giá."),
+      },
+    ],
   },
   {
     slug: "private-perfume-pagoda-1-day",
@@ -863,6 +885,28 @@ export const tours: Tour[] = [
       loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("How hard is the climb?", "Leo núi có khó không?"),
+        answer: loc("You can take the cable car up, or walk. The walk down takes about an hour on stone steps, so wear comfortable shoes with a good grip.", "Bạn có thể đi cáp treo lên hoặc đi bộ. Chặng đi bộ xuống mất khoảng một giờ trên bậc đá, nên hãy mang giày thoải mái, bám tốt."),
+      },
     ],
   },
   {
@@ -924,6 +968,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Optional buggy ride at Bai Dinh", "Xe điện tại Bái Đính (tùy chọn)"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Is the boat trip suitable for children and older travelers?", "Chuyến thuyền có phù hợp với trẻ em và người lớn tuổi không?"),
+        answer: loc("Yes. You sit in a rowed sampan and wear a life jacket, and the trip is calm. Some caves are low, so you may need to lower your head.", "Có. Bạn ngồi trên thuyền chèo tay và mặc áo phao, chuyến đi êm. Một số hang khá thấp nên bạn có thể cần cúi đầu."),
+      },
+    ],
   },
   {
     slug: "private-hoa-lu-tam-coc-full-day",
@@ -983,6 +1049,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Optional Mua Cave climb", "Leo hang Múa (tùy chọn)"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Can I skip the cycling?", "Tôi có thể bỏ phần đạp xe không?"),
+        answer: loc("Yes. The cycle ride to Bich Dong Pagoda is easy, but you can go there by car instead if you prefer.", "Được. Chặng đạp xe đến chùa Bích Động khá dễ, nhưng bạn có thể đi bằng xe nếu muốn."),
+      },
     ],
   },
   {
@@ -1044,6 +1132,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Water puppet show (optional)", "Múa rối nước (tùy chọn)"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("What should I wear to the temples?", "Tôi nên mặc gì khi vào đền chùa?"),
+        answer: loc("Cover your shoulders and knees at temples and at the Ho Chi Minh complex. Comfortable walking shoes are best, because the day involves a lot of walking.", "Hãy che vai và đầu gối khi vào đền chùa và khu di tích Hồ Chí Minh. Giày đi bộ thoải mái là tốt nhất vì ngày hôm đó đi bộ khá nhiều."),
+      },
+    ],
   },
   {
     slug: "hanoi-private-motorbike-tour",
@@ -1103,6 +1213,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Hotel transfers outside the Old Quarter area (on request)", "Đón tại khách sạn ngoài khu Phố Cổ (theo yêu cầu)"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Do I need a motorbike license?", "Tôi có cần bằng lái xe máy không?"),
+        answer: loc("No. You ride pillion behind an experienced local rider, and a helmet is provided. Your guide gives a safety briefing before you set off.", "Không. Bạn ngồi sau một tài xế địa phương có kinh nghiệm và được cấp mũ bảo hiểm. Hướng dẫn viên sẽ hướng dẫn an toàn trước khi xuất phát."),
+      },
     ],
   },
   {
@@ -1164,6 +1296,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("What should I bring to Ba Na Hills?", "Tôi nên mang gì lên Bà Nà Hills?"),
+        answer: loc("It is cooler and often misty at the top, so bring a light jacket, sun protection and comfortable shoes. Queues can be long on weekends and holidays.", "Trên đỉnh mát hơn và thường có sương, nên hãy mang áo khoác mỏng, đồ chống nắng và giày thoải mái. Cuối tuần và ngày lễ có thể phải xếp hàng lâu."),
+      },
+    ],
   },
   {
     slug: "danang-city-tour",
@@ -1223,6 +1377,28 @@ export const tours: Tour[] = [
       loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Can I combine this with Hoi An?", "Tôi có thể kết hợp với Hội An không?"),
+        answer: loc("Yes, ask your trip designer. We can shorten the Da Nang stops and add Hoi An, or arrange a transfer between the two cities.", "Được, hãy hỏi người thiết kế hành trình. Chúng tôi có thể rút ngắn các điểm ở Đà Nẵng và thêm Hội An, hoặc sắp xếp xe đưa giữa hai thành phố."),
+      },
     ],
   },
   {
@@ -1284,6 +1460,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Shopping and tailoring", "Mua sắm và may đo"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Can I take the lantern I make home?", "Tôi có thể mang đèn lồng đã làm về không?"),
+        answer: loc("Yes. The lanterns fold flat, so they are easy to pack in your luggage.", "Được. Đèn lồng có thể gấp phẳng nên rất dễ xếp vào hành lý."),
+      },
+    ],
   },
   {
     slug: "hoi-an-cycling-tour",
@@ -1343,6 +1541,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Entrance fees outside the program", "Vé tham quan ngoài chương trình"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Is cycling suitable for beginners?", "Đạp xe có phù hợp với người mới không?"),
+        answer: loc("Yes. The route is flat and the pace is slow, mostly on quiet country roads. If you prefer not to cycle part of the way, tell your guide.", "Có. Cung đường bằng phẳng, nhịp độ chậm, phần lớn là đường quê yên tĩnh. Nếu bạn không muốn đạp một đoạn nào đó, hãy báo hướng dẫn viên."),
+      },
     ],
   },
   {
@@ -1404,6 +1624,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where do we meet?", "Chúng ta gặp nhau ở đâu?"),
+        answer: loc("We meet in the old town of Hoi An. We confirm the exact meeting point and time with you the day before.", "Chúng ta gặp nhau ở phố cổ Hội An. Chúng tôi sẽ xác nhận điểm hẹn và giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Can you cook for vegetarians or guests with allergies?", "Có thể nấu cho khách ăn chay hoặc dị ứng không?"),
+        answer: loc("Yes. Tell us in your enquiry and the kitchen will adapt the menu. A vegetarian lunch is available on request.", "Được. Hãy cho chúng tôi biết khi gửi yêu cầu và bếp sẽ điều chỉnh thực đơn. Có thể phục vụ bữa trưa chay nếu bạn yêu cầu."),
+      },
+    ],
   },
   {
     slug: "mekong-delta-1-day-tour",
@@ -1463,6 +1705,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Hotel pick-up outside central districts (on request)", "Đón khách sạn ngoài khu trung tâm (theo yêu cầu)"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Should I choose a group or a private tour?", "Tôi nên chọn tour ghép đoàn hay tour riêng?"),
+        answer: loc("A group tour is lower in price and runs on a set schedule. A private tour lets you change the pace and the stops. Tell us which you prefer and we will quote both.", "Tour ghép đoàn có giá thấp hơn và đi theo lịch cố định. Tour riêng cho phép bạn đổi nhịp độ và các điểm dừng. Hãy cho chúng tôi biết bạn thích loại nào, chúng tôi sẽ báo giá cả hai."),
+      },
     ],
   },
   {
@@ -1524,6 +1788,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Shopping", "Mua sắm"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Is the War Remnants Museum suitable for children?", "Bảo tàng Chứng tích Chiến tranh có phù hợp với trẻ em không?"),
+        answer: loc("Some displays contain strong images. Your guide can shorten the visit or skip it if you are travelling with younger children.", "Một số trưng bày có hình ảnh mạnh. Hướng dẫn viên có thể rút ngắn hoặc bỏ qua điểm này nếu bạn đi cùng trẻ nhỏ."),
+      },
+    ],
   },
   {
     slug: "ho-chi-minh-cu-chi-tunnels-full-day",
@@ -1583,6 +1869,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Shooting range at Cu Chi (optional)", "Trường bắn ở Củ Chi (tùy chọn)"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Are the tunnels suitable for everyone?", "Địa đạo có phù hợp với mọi người không?"),
+        answer: loc("The tunnels are narrow and low. The crawl section is optional, so you can stay above ground if you are uncomfortable in small spaces.", "Địa đạo hẹp và thấp. Đoạn chui qua hầm là tùy chọn, nên bạn có thể ở trên mặt đất nếu không thoải mái ở nơi chật hẹp."),
+      },
     ],
   },
   {
@@ -1644,6 +1952,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Shooting range at Cu Chi (optional)", "Trường bắn ở Củ Chi (tùy chọn)"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Is there a dress code at the Cao Dai temple?", "Có quy định trang phục ở Thánh thất Cao Đài không?"),
+        answer: loc("Yes. Wear modest clothes that cover your shoulders and knees. The midday ceremony is the highlight, so we plan the drive to arrive in time.", "Có. Hãy mặc trang phục kín đáo, che vai và đầu gối. Lễ buổi trưa là điểm nhấn, nên chúng tôi lên lịch di chuyển để bạn đến kịp."),
+      },
+    ],
   },
   {
     slug: "can-gio-ecological-full-day-tour",
@@ -1703,6 +2033,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Optional activities at the crocodile farm", "Các hoạt động tùy chọn ở trại cá sấu"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("What should I bring to Can Gio?", "Tôi nên mang gì khi đi Cần Giờ?"),
+        answer: loc("Bring insect repellent, a hat, sun protection and shoes you do not mind getting muddy. It is hot and humid in the forest.", "Hãy mang thuốc chống muỗi, mũ, đồ chống nắng và giày có thể bị dính bùn. Trong rừng nóng và ẩm."),
+      },
     ],
   },
   {
@@ -1764,6 +2116,28 @@ export const tours: Tour[] = [
       loc("Travel insurance", "Bảo hiểm du lịch"),
       loc("Extra food and drinks", "Món ăn và đồ uống thêm"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Can you accommodate vegetarians or food allergies?", "Có thể phục vụ khách ăn chay hoặc dị ứng thực phẩm không?"),
+        answer: loc("Please tell us in your enquiry. Many stops serve seafood and meat, so we plan alternatives where we can, but this tour is built around street food.", "Vui lòng cho chúng tôi biết khi gửi yêu cầu. Nhiều điểm dừng phục vụ hải sản và thịt, nên chúng tôi sẽ tìm món thay thế khi có thể, nhưng tour xoay quanh ẩm thực đường phố."),
+      },
+    ],
   },
   {
     slug: "nha-trang-cruise-sic-tour",
@@ -1823,6 +2197,28 @@ export const tours: Tour[] = [
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
     ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("This is a shared tour with a fixed schedule. If you would like a flexible day, ask us about the private Nha Trang island tour.", "Đây là tour ghép đoàn với lịch trình cố định. Nếu bạn muốn một ngày linh hoạt hơn, hãy hỏi chúng tôi về tour đảo Nha Trang riêng."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("Do I need to be able to swim?", "Tôi có cần biết bơi không?"),
+        answer: loc("No. Life jackets are available on board for swimming and snorkelling, and the water near the islands is calm. Tell the crew if you are a beginner.", "Không. Áo phao có sẵn trên tàu khi bơi và lặn ống thở, và vùng nước gần các đảo khá êm. Hãy báo thủy thủ đoàn nếu bạn mới tập."),
+      },
+    ],
   },
   {
     slug: "nha-trang-island-private-tailored-tour",
@@ -1881,6 +2277,28 @@ export const tours: Tour[] = [
       loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
       loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
       loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc("Send an enquiry through our contact form with your preferred date and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.", "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."),
+      },
+      {
+        question: loc("Can the program be adjusted?", "Tôi có thể điều chỉnh chương trình không?"),
+        answer: loc("Yes. This is a private tour, so we can change the start time, the order of the stops and where you have lunch. Tell us what you would like and your trip designer will confirm what is possible.", "Được. Đây là tour riêng nên chúng tôi có thể đổi giờ khởi hành, thứ tự các điểm dừng và nơi ăn trưa. Hãy cho chúng tôi biết mong muốn, người thiết kế hành trình sẽ xác nhận điều gì làm được."),
+      },
+      {
+        question: loc("Where will I be picked up, and at what time?", "Tôi được đón ở đâu và lúc mấy giờ?"),
+        answer: loc("Your guide picks you up at your hotel in the central area at the time shown in the itinerary. We confirm the exact time with you the day before.", "Hướng dẫn viên đón bạn tại khách sạn ở khu trung tâm vào giờ ghi trong lịch trình. Chúng tôi sẽ xác nhận giờ chính xác với bạn vào ngày hôm trước."),
+      },
+      {
+        question: loc("How do payment and cancellation work?", "Thanh toán và hủy tour như thế nào?"),
+        answer: loc("Payment and cancellation terms are confirmed in your quotation, and they depend on the season and the tour. Your trip designer will explain them before you book.", "Điều khoản thanh toán và hủy tour được xác nhận trong báo giá, tùy theo mùa và từng tour. Người thiết kế hành trình sẽ giải thích rõ trước khi bạn đặt."),
+      },
+      {
+        question: loc("When is the best time for the islands?", "Khi nào là thời điểm tốt nhất để đi đảo?"),
+        answer: loc("The sea is usually calmest from around February to September. In the rainy season, boat trips can be changed or cancelled for safety.", "Biển thường êm nhất từ khoảng tháng 2 đến tháng 9. Vào mùa mưa, chuyến đi thuyền có thể bị đổi hoặc hủy vì lý do an toàn."),
+      },
     ],
   },
   {
