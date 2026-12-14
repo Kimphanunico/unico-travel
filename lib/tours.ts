@@ -4158,6 +4158,14 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Pexels (free licence, no attribution required). By Linh Tran,
+    // Lucas Tran, Haneul Trac and Quý Nguyễn.
+    heroImages: [
+      "https://images.pexels.com/photos/36561115/pexels-photo-36561115.png?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/27629341/pexels-photo-27629341.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/36913918/pexels-photo-36913918.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/30172036/pexels-photo-30172036.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("Two days in the Hoang Lien Son mountains: a walk through the Black H'mong village of Cat Cat, a night in Sapa and the cable car up Fansipan, the highest peak in Indochina, with a private car from Hanoi.", "Hai ngày giữa dãy Hoàng Liên Sơn: đi bộ qua bản Cát Cát của người H'Mông Đen, một đêm ở Sa Pa và cáp treo lên Fansipan, đỉnh núi cao nhất Đông Dương, có xe riêng từ Hà Nội."),
     description: [
       loc("Sapa sits on a ridge above terraced valleys, and getting there is part of the story. You leave the heat and traffic of Hanoi in the early morning and, a little over five hours later, step out into a mountain town where cloud drifts below the ridge and the air smells of woodsmoke.", "Sa Pa nằm trên một sườn núi phía trên những thung lũng ruộng bậc thang, và hành trình đến đó là một phần của câu chuyện. Bạn rời cái nóng và dòng xe của Hà Nội từ sáng sớm và chỉ hơn năm giờ sau đã bước vào một thị trấn miền núi, nơi mây trôi dưới sườn núi và không khí thoảng mùi khói bếp."),
