@@ -2918,11 +2918,11 @@ export const tours: Tour[] = [
     // free to use without attribution.
     heroImages: [
       "https://images.unsplash.com/photo-1624937195771-358add2e0d9d?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1600761722397-c0e171ec541e?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/5435082/pexels-photo-5435082.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1543411789-1a67a2ac05c6?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1589562337460-9d825d2cd5a2?auto=format&fit=max&w=1600&q=80",
-      "https://images.pexels.com/photos/8281076/pexels-photo-8281076.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/8280835/pexels-photo-8280835.jpeg?auto=compress&cs=tinysrgb&w=1600",
     ],
     summary: loc("Four days from Saigon's busy streets to the canals, orchards and floating markets of the Mekong Delta.", "Bốn ngày từ những con phố nhộn nhịp của Sài Gòn đến kênh rạch, vườn trái cây và chợ nổi miền Tây."),
     description: [
