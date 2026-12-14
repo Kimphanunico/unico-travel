@@ -17,12 +17,12 @@ const DESTINATIONS: { href: string; label: Localized }[] = [
 // Quick split of the catalogue by trip length, so travelers can jump
 // straight to day trips or longer itineraries.
 const TRIP_LENGTHS: { href: string; label: Localized }[] = [
-  { href: "/services?days=1", label: { en: "Day Trips", vi: "Tour Trong Ngày" } },
+  { href: "/services?days=1-1", label: { en: "Day Trips", vi: "Tour Trong Ngày" } },
   { href: "/services?days=2-99", label: { en: "Multi-day Tours", vi: "Tour Nhiều Ngày" } },
 ];
 
 const VIETNAM_TRIP_LENGTHS: { href: string; label: Localized }[] = [
-  { href: "/services?country=vietnam&days=1", label: { en: "Day Trips", vi: "Tour Trong Ngày" } },
+  { href: "/services?country=vietnam&days=1-1", label: { en: "Day Trips", vi: "Tour Trong Ngày" } },
   { href: "/services?country=vietnam&days=2-99", label: { en: "Multi-day Tours", vi: "Tour Nhiều Ngày" } },
 ];
 

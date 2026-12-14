@@ -31,6 +31,10 @@ export function parseDurationRange(param: string): { min: number; max: number } 
   const bucket = getDurationBucket(param);
   if (bucket) return { min: bucket.min, max: bucket.max };
 
+  // A single number such as "1" means exactly that many days.
+  const single = /^(\d+)$/.exec(param);
+  if (single) return { min: Number(single[1]), max: Number(single[1]) };
+
   const match = /^(\d+)-(\d+)$/.exec(param);
   if (!match) return null;
   return { min: Number(match[1]), max: Number(match[2]) };
