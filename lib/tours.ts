@@ -2268,7 +2268,7 @@ export const tours: Tour[] = [
     // Dijkstra and Zsuzsa ZSUZSA.
     heroImages: [
       "/images/tours/ha-long-cruise-sunset.jpg",
-      "/images/tours/ha-long-wooden-cruise.jpg",
+      "/images/tours/ha-long-cruise-kayak.jpg",
       "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/37634257/pexels-photo-37634257.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
