@@ -60,8 +60,11 @@ export const ui = {
       featuredHeading: "Where to next",
       whyTag: "Why travel with us",
       whyHeading: "The Unico difference",
-      testimonialsTag: "Traveler stories",
-      testimonialsHeading: "What our travelers say",
+      testimonialsTag: "Guest stories",
+      testimonialsHeading: "Travelers, in their own words",
+      reviewMore: "Read the full review",
+      reviewLess: "Show less",
+      reviewOriginal: "Original review, in English.",
       ctaHeading: "Ready to start planning your next trip?",
       ctaBody:
         "Tell us where you'd like to go and what matters most to you, and we'll take it from there.",
@@ -85,26 +88,6 @@ export const ui = {
         {
           title: "Transparent Pricing",
           description: "No hidden fees. What you see in a quote is what you pay.",
-        },
-      ],
-      testimonials: [
-        {
-          quote:
-            "Unico Travel planned our Vietnam trip down to the smallest detail, but it never felt rigid. Best trip we've taken as a family.",
-          name: "Marissa T.",
-          trip: "Vietnam Coastal Explorer",
-        },
-        {
-          quote:
-            "The Iceland aurora nights alone were worth it. Our guide knew exactly where to go based on the forecast each night.",
-          name: "David & Priya K.",
-          trip: "Iceland Northern Lights Expedition",
-        },
-        {
-          quote:
-            "I've used other travel companies before, but Unico is the first one that felt like it was actually designed around me.",
-          name: "Owen R.",
-          trip: "Swiss Alps Adventure",
         },
       ],
     },
@@ -457,8 +440,11 @@ export const ui = {
       featuredHeading: "Điểm đến tiếp theo",
       whyTag: "Vì sao chọn chúng tôi",
       whyHeading: "Sự khác biệt của Unico",
-      testimonialsTag: "Chia sẻ từ du khách",
-      testimonialsHeading: "Du khách nói gì về chúng tôi",
+      testimonialsTag: "Câu chuyện du khách",
+      testimonialsHeading: "Du khách kể bằng lời của họ",
+      reviewMore: "Đọc toàn bộ đánh giá",
+      reviewLess: "Thu gọn",
+      reviewOriginal: "Đánh giá gốc bằng tiếng Anh.",
       ctaHeading: "Sẵn sàng lên kế hoạch cho chuyến đi tiếp theo?",
       ctaBody:
         "Hãy cho chúng tôi biết bạn muốn đến đâu và điều gì quan trọng nhất với bạn, chúng tôi sẽ lo phần còn lại.",
@@ -482,26 +468,6 @@ export const ui = {
         {
           title: "Giá cả minh bạch",
           description: "Không phí ẩn. Giá trong báo giá chính là giá bạn trả.",
-        },
-      ],
-      testimonials: [
-        {
-          quote:
-            "Unico Travel lên kế hoạch chuyến đi Việt Nam của gia đình tôi tới từng chi tiết nhỏ nhất, nhưng vẫn rất linh hoạt. Chuyến đi gia đình đáng nhớ nhất từ trước đến nay.",
-          name: "Marissa T.",
-          trip: "Vietnam Coastal Explorer",
-        },
-        {
-          quote:
-            "Chỉ riêng những đêm săn cực quang ở Iceland đã đáng giá cả chuyến đi. Hướng dẫn viên của chúng tôi luôn biết chính xác nên đến đâu dựa theo dự báo mỗi đêm.",
-          name: "David & Priya K.",
-          trip: "Iceland Northern Lights Expedition",
-        },
-        {
-          quote:
-            "Tôi từng dùng nhiều công ty du lịch khác, nhưng Unico là công ty đầu tiên khiến tôi cảm thấy hành trình thực sự được thiết kế riêng cho mình.",
-          name: "Owen R.",
-          trip: "Swiss Alps Adventure",
         },
       ],
     },

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Hero from "@/components/Hero";
+import GuestStories from "@/components/GuestStories";
 import TourCard from "@/components/TourCard";
 import { tours } from "@/lib/tours";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -11,7 +12,6 @@ export default function Home() {
   const { locale, t } = useLanguage();
   const featured = tours.slice(0, 3);
   const features = ui[locale].home.features;
-  const testimonials = ui[locale].home.testimonials;
 
   return (
     <>
@@ -85,33 +85,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="bg-ink py-24 text-cream">
-        <div className="mx-auto max-w-6xl px-6 lg:px-10">
-          <p className="text-center text-xs uppercase tracking-[0.3em] text-cream/60">
-            {t("home.testimonialsTag")}
-          </p>
-          <h2 className="font-serif mt-4 text-center text-3xl sm:text-4xl">
-            {t("home.testimonialsHeading")}
-          </h2>
-
-          <div className="mt-14 grid gap-10 md:grid-cols-3">
-            {testimonials.map((testimonial) => (
-              <div key={testimonial.name} className="rounded-2xl border border-cream/15 p-7">
-                <p className="text-sm leading-relaxed text-cream/85">
-                  &ldquo;{testimonial.quote}&rdquo;
-                </p>
-                <p className="mt-6 text-sm font-medium text-cream">
-                  {testimonial.name}
-                </p>
-                <p className="text-xs uppercase tracking-widest text-terracotta">
-                  {testimonial.trip}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Guest stories */}
+      <GuestStories />
 
       {/* CTA */}
       <section className="gradient-sunset">
