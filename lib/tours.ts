@@ -2263,6 +2263,14 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Pexels (free licence, no attribution required). By Vietnam
+    // Hidden Light, Nico Batiancela, Stijn Dijkstra and Zsuzsa ZSUZSA.
+    heroImages: [
+      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/37634257/pexels-photo-37634257.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31387030/pexels-photo-31387030.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("A night on the water: kayak into a quiet cove, watch the sunset from the top deck and wake to sunrise over the limestone islands.", "Một đêm trên vịnh: chèo kayak vào vùng nước yên tĩnh, ngắm hoàng hôn trên boong và thức dậy cùng bình minh giữa những đảo đá vôi."),
     description: [
       loc("Ha Long Bay is at its best when the day-trippers have gone. This overnight cruise gives you the quiet hours: sunset on deck, dinner under the stars and a calm morning among the islands.", "Vịnh Hạ Long đẹp nhất khi khách đi trong ngày đã rời đi. Chuyến du thuyền qua đêm mang đến những giờ yên tĩnh: hoàng hôn trên boong, bữa tối dưới trời sao và buổi sáng thanh bình giữa các đảo đá."),
