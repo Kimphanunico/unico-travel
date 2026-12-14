@@ -365,57 +365,6 @@ export const tours: Tour[] = [
     ],
   },
   {
-    slug: "japan-cherry-blossom-journey",
-    title: loc("Japan Cherry Blossom Journey", "Hành Trình Hoa Anh Đào Nhật Bản"),
-    location: loc("Tokyo, Kyoto & Hakone, Japan", "Tokyo, Kyoto & Hakone, Nhật Bản"),
-    category: loc("Cultural", "Văn hóa"),
-    country: "japan",
-    serviceType: "luxury",
-    duration: loc("10 days / 9 nights", "10 ngày / 9 đêm"),
-    days: 10,
-    price: "$3,250",
-    groupSize: loc("6 - 10 travelers", "6 - 10 khách"),
-    gradient: "gradient-sunset",
-    summary: loc(
-      "Temples, tea ceremonies, and blossom-lined streets timed to Japan's most photogenic season.",
-      "Đền chùa, trà đạo và những con phố hoa anh đào nở rộ đúng mùa đẹp nhất của Nhật Bản."
-    ),
-    description: [
-      loc(
-        "This spring itinerary follows the bloom from Tokyo's parks to Kyoto's temple gardens, with a soak in Hakone's hot springs along the way.",
-        "Hành trình mùa xuân này theo dấu hoa nở từ các công viên Tokyo đến những khu vườn đền chùa Kyoto, dừng chân ngâm mình tại suối nước nóng Hakone."
-      ),
-      loc(
-        "Small-group access to a traditional tea ceremony and a private ryokan stay make this a trip of quiet, considered moments.",
-        "Nhóm nhỏ được tham gia một buổi trà đạo truyền thống và nghỉ đêm riêng tư tại ryokan, mang đến một hành trình đầy những khoảnh khắc lắng đọng, tinh tế."
-      ),
-    ],
-    highlights: [
-      loc("Private tea ceremony in Kyoto", "Trà đạo riêng tại Kyoto"),
-      loc("Ryokan stay with onsen access", "Nghỉ tại ryokan có suối nước nóng onsen"),
-      loc("Shinkansen bullet train experience", "Trải nghiệm tàu cao tốc Shinkansen"),
-      loc("Blossom viewing at Maruyama Park", "Ngắm hoa anh đào tại công viên Maruyama"),
-    ],
-    itinerary: [
-      { day: loc("Day 1-3", "Ngày 1-3"), title: loc("Tokyo", "Tokyo"), description: loc("Shibuya, Asakusa, Meiji Shrine, sushi-making class.", "Shibuya, Asakusa, đền Meiji, lớp học làm sushi.") },
-      { day: loc("Day 4-5", "Ngày 4-5"), title: loc("Hakone", "Hakone"), description: loc("Mt. Fuji views, ryokan stay, hot spring bathing.", "Ngắm núi Phú Sĩ, nghỉ tại ryokan, tắm suối nước nóng.") },
-      { day: loc("Day 6-9", "Ngày 6-9"), title: loc("Kyoto", "Kyoto"), description: loc("Fushimi Inari, Arashiyama bamboo grove, tea ceremony.", "Đền Fushimi Inari, rừng tre Arashiyama, trà đạo.") },
-      { day: loc("Day 10", "Ngày 10"), title: loc("Departure", "Khởi hành"), description: loc("Transfer to Osaka for international flights.", "Di chuyển đến Osaka để bay quốc tế.") },
-    ],
-    includes: [
-      loc("Accommodation", "Chỗ nghỉ"),
-      loc("Daily breakfast", "Ăn sáng hàng ngày"),
-      loc("Rail passes", "Vé tàu"),
-      loc("Local guide", "Hướng dẫn viên địa phương"),
-      loc("Tea ceremony", "Trà đạo"),
-    ],
-    excludes: [
-      loc("International flights", "Vé máy bay quốc tế"),
-      loc("Travel insurance", "Bảo hiểm du lịch"),
-      loc("Some dinners", "Một số bữa tối"),
-    ],
-  },
-  {
     slug: "swiss-alps-adventure",
     title: loc("Swiss Alps Adventure", "Phiêu Lưu Dãy Alps Thụy Sĩ"),
     location: loc(

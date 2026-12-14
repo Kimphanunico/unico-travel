@@ -25,6 +25,17 @@ export interface Destination {
   mapStats?: MapStat[];
   mapCities?: MapMarker[];
   mapImage?: string;
+  // Optional "Top spots" overview, grouped by region (shown on pages that
+  // have no published tours yet, but can be used anywhere).
+  spots?: { region: Localized; items: { name: Localized; text: Localized }[] }[];
+  // Optional transport-only service shown instead of tour cards while a
+  // destination has no published programs.
+  transport?: {
+    title: Localized;
+    body: Localized;
+    items: Localized[];
+    price: Localized;
+  };
 }
 
 export const destinations: Destination[] = [
@@ -146,6 +157,10 @@ export const destinations: Destination[] = [
         "We time most Japan trips around the seasons themselves, whether that's cherry blossoms in spring or the maple color of autumn.",
         "Chúng tôi sắp xếp hầu hết các chuyến đi Nhật Bản theo đúng mùa, dù đó là hoa anh đào mùa xuân hay sắc lá phong mùa thu."
       ),
+      loc(
+        "Spring (March to May) brings cherry blossom, usually late March to early April in Tokyo and Kyoto. Summer is hot and humid, with a rainy spell from June to mid-July. Autumn (September to November) is dry and clear, with red maple leaves in November, and winter is cold, with heavy snow in the north and the Japan Sea coast.",
+        "Mùa xuân (tháng 3 đến tháng 5) có hoa anh đào, thường vào cuối tháng 3 đến đầu tháng 4 ở Tokyo và Kyoto. Mùa hè nóng ẩm, có đợt mưa từ tháng 6 đến giữa tháng 7. Mùa thu (tháng 9 đến tháng 11) khô ráo và trong trẻo, lá phong đỏ vào tháng 11, còn mùa đông lạnh, tuyết dày ở phía bắc và bờ biển Nhật Bản."
+      ),
     ],
     facts: [
       { label: loc("Best time to visit", "Thời điểm lý tưởng"), value: loc("March–April & October–November", "Tháng 3–4 & Tháng 10–11") },
@@ -153,6 +168,42 @@ export const destinations: Destination[] = [
       { label: loc("Language", "Ngôn ngữ"), value: loc("Japanese", "Tiếng Nhật") },
       { label: loc("Time zone", "Múi giờ"), value: loc("GMT+9", "GMT+9") },
     ],
+    spots: [
+      {
+        region: loc("Tokyo & around", "Tokyo & vùng lân cận"),
+        items: [
+          { name: loc("Tokyo", "Tokyo"), text: loc("A city of neon crossings and quiet shrines, from Asakusa's old streets to the glass towers of Shinjuku and the food stalls of Tsukiji.", "Thành phố của những giao lộ neon và những đền thờ yên tĩnh, từ phố cổ Asakusa đến các tòa tháp kính Shinjuku và gian hàng ẩm thực Tsukiji.") },
+          { name: loc("Hakone", "Hakone"), text: loc("Hot-spring inns, lake cruises and, on a clear day, a view of Mount Fuji, about two hours from Tokyo.", "Những lữ quán suối nước nóng, du thuyền trên hồ và, vào ngày quang đãng, tầm nhìn ra núi Phú Sĩ, cách Tokyo khoảng hai giờ.") },
+          { name: loc("Nikko", "Nikko"), text: loc("Ornate shrines in cedar forest, a UNESCO World Heritage Site, and a cool escape in summer.", "Những đền thờ chạm trổ giữa rừng tuyết tùng, Di sản Thế giới UNESCO, và nơi tránh nóng mát mẻ vào mùa hè.") },
+        ],
+      },
+      {
+        region: loc("Kansai", "Vùng Kansai"),
+        items: [
+          { name: loc("Kyoto", "Kyoto"), text: loc("Temple gardens, wooden machiya streets and the geisha district of Gion, with its best weeks in spring and autumn.", "Vườn chùa, những con phố machiya bằng gỗ và khu geisha Gion, đẹp nhất vào mùa xuân và mùa thu.") },
+          { name: loc("Nara", "Nara"), text: loc("An easy day from Kyoto to see Todai-ji's giant Buddha and the deer that roam the park.", "Một ngày dễ dàng từ Kyoto để xem tượng Phật khổng lồ ở Todai-ji và đàn hươu dạo trong công viên.") },
+          { name: loc("Osaka", "Osaka"), text: loc("Japan's kitchen, famous for takoyaki and okonomiyaki, with a lively night scene around Dotonbori.", "Căn bếp của Nhật Bản, nổi tiếng với takoyaki và okonomiyaki, về đêm sôi động quanh Dotonbori.") },
+        ],
+      },
+      {
+        region: loc("Further afield", "Xa hơn"),
+        items: [
+          { name: loc("Hiroshima & Miyajima", "Hiroshima & Miyajima"), text: loc("The Peace Memorial and the floating torii gate of Itsukushima Shrine on a nearby island.", "Đài tưởng niệm Hòa bình và cổng torii nổi của đền Itsukushima trên đảo gần đó.") },
+          { name: loc("Kanazawa", "Kanazawa"), text: loc("A well-preserved castle town with Kenroku-en, one of Japan's great gardens.", "Thị trấn lâu đài được bảo tồn tốt với Kenroku-en, một trong những khu vườn đẹp nhất Nhật Bản.") },
+          { name: loc("Hokkaido", "Hokkaido"), text: loc("Wide landscapes, lavender fields in summer, powder snow in winter and excellent seafood.", "Cảnh quan rộng lớn, cánh đồng oải hương mùa hè, tuyết bột mùa đông và hải sản tuyệt vời.") },
+        ],
+      },
+    ],
+    transport: {
+      title: loc("Transportation in Japan", "Dịch vụ di chuyển tại Nhật Bản"),
+      body: loc("We do not publish Japan tour packages yet. What we can arrange now is comfortable private transportation, so you can move easily while you plan the rest yourself.", "Chúng tôi chưa công bố tour trọn gói Nhật Bản. Hiện chúng tôi có thể sắp xếp dịch vụ di chuyển riêng thoải mái, để bạn đi lại dễ dàng trong khi tự lên kế hoạch phần còn lại."),
+      items: [
+        loc("Private airport transfers, with meet and greet", "Đưa đón sân bay riêng, có người đón"),
+        loc("Private car with driver for short day trips", "Xe riêng có tài xế cho các chuyến đi ngắn trong ngày"),
+        loc("Vehicles sized to your group, from sedans to vans", "Xe phù hợp quy mô nhóm, từ xe sedan đến xe van"),
+      ],
+      price: loc("Contact Us", "Liên hệ"),
+    },
     neighborsLabel: loc("Nearest neighbors", "Các nước lân cận"),
     neighbors: [loc("South Korea", "Hàn Quốc"), loc("China", "Trung Quốc"), loc("Taiwan", "Đài Loan")],
   },

@@ -302,6 +302,11 @@ export const ui = {
       multiDayTours: "Multi-day Tours",
       showAll: "Show all {n}",
       showFewer: "Show fewer",
+      topSpots: "Top spots",
+      topSpotsHeading: "Where to go in {name}",
+      transportTag: "Services",
+      transportPrice: "Price",
+      transportCta: "Contact Us",
     },
     blog: {
       tag: "The Journal",
@@ -693,6 +698,11 @@ export const ui = {
       multiDayTours: "Tour Nhiều Ngày",
       showAll: "Xem tất cả {n}",
       showFewer: "Thu gọn",
+      topSpots: "Điểm đến nổi bật",
+      topSpotsHeading: "Nên đi đâu ở {name}",
+      transportTag: "Dịch vụ",
+      transportPrice: "Giá",
+      transportCta: "Liên hệ",
     },
     blog: {
       tag: "Nhật ký hành trình",

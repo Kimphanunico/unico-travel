@@ -177,6 +177,39 @@ export default function DestinationDetail({
         </section>
       )}
 
+      {/* Top spots overview (destinations that carry one) */}
+      {destination.spots && destination.spots.length > 0 && (
+        <section className="mx-auto max-w-6xl px-6 py-16 lg:px-10">
+          <div className="text-center">
+            <p className="text-xs uppercase tracking-[0.3em] text-terracotta">
+              {t("destinationDetail.topSpots")}
+            </p>
+            <h2 className="font-serif mt-3 text-3xl text-ink">
+              {t("destinationDetail.topSpotsHeading").replace("{name}", name)}
+            </h2>
+          </div>
+          <div className="mt-12 grid gap-10 md:grid-cols-3">
+            {destination.spots.map((group, gi) => (
+              <div key={gi}>
+                <h3 className="border-b border-ink/10 pb-3 text-xs uppercase tracking-[0.25em] text-terracotta">
+                  {pick(group.region, locale)}
+                </h3>
+                <ul className="mt-5 space-y-6">
+                  {group.items.map((item, ii) => (
+                    <li key={ii}>
+                      <p className="font-serif text-lg text-ink">{pick(item.name, locale)}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-ink/65">
+                        {pick(item.text, locale)}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Region locator */}
       <section className="bg-white py-16">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-10">
@@ -208,7 +241,47 @@ export default function DestinationDetail({
         </div>
       </section>
 
+      {/* No published tours, but a transport-only service */}
+      {destinationTours.length === 0 && destination.transport && (
+        <section className="mx-auto max-w-3xl px-6 py-20 lg:px-10">
+          <div className="rounded-2xl border border-ink/10 bg-white p-8 sm:p-12">
+            <p className="text-xs uppercase tracking-[0.3em] text-terracotta">
+              {t("destinationDetail.transportTag")}
+            </p>
+            <h2 className="font-serif mt-3 text-3xl text-ink">
+              {pick(destination.transport.title, locale)}
+            </h2>
+            <p className="mt-4 leading-relaxed text-ink/70">
+              {pick(destination.transport.body, locale)}
+            </p>
+            <ul className="mt-6 space-y-3">
+              {destination.transport.items.map((item, i) => (
+                <li key={i} className="flex gap-3 text-ink/80">
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta" />
+                  <span>{pick(item, locale)}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-ink/10 pt-6">
+              <p className="text-sm uppercase tracking-widest text-ink/60">
+                {t("destinationDetail.transportPrice")}:{" "}
+                <span className="font-serif text-lg normal-case tracking-normal text-ink">
+                  {pick(destination.transport.price, locale)}
+                </span>
+              </p>
+              <Link
+                href={`/contact?tour=${encodeURIComponent(pick(destination.transport.title, locale))}`}
+                className="rounded-full bg-terracotta px-6 py-3 text-sm uppercase tracking-widest text-white hover:bg-terracotta-dark"
+              >
+                {t("destinationDetail.transportCta")}
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Tours in this destination */}
+      {!(destinationTours.length === 0 && destination.transport) && (
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
@@ -300,6 +373,7 @@ export default function DestinationDetail({
           </div>
         )}
       </section>
+      )}
 
       {/* CTA */}
       <section className="bg-ink">
