@@ -455,6 +455,9 @@ export default function TourDetail({ tour }: { tour: Tour }) {
             >
               {t("tour.requestThisTrip")}
             </Link>
+            <p className="mt-4 text-xs leading-relaxed text-ink/55">
+              {t("tour.customizeNote")}
+            </p>
 
             <div className="mt-8 border-t border-ink/10 pt-6">
               <p className="text-xs uppercase tracking-widest text-ink/50">

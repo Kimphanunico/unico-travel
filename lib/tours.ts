@@ -4195,6 +4195,201 @@ export const tours: Tour[] = [
       },
     ],
   },
+  {
+    slug: "hanoi-cat-cat-fansipan",
+    title: loc("Cat Cat Village & Fansipan", "Bản Cát Cát & Fansipan"),
+    subtitle: loc("Private 2-day Sapa tour from Hanoi", "Tour riêng 2 ngày Sa Pa từ Hà Nội"),
+    location: loc("Sapa, Lao Cai, Vietnam", "Sa Pa, Lào Cai, Việt Nam"),
+    category: loc("Nature", "Thiên nhiên"),
+    country: "vietnam",
+    serviceType: "tailor-made",
+    duration: loc("2 days / 1 night", "2 ngày / 1 đêm"),
+    days: 2,
+    price: "Contact Us",
+    groupSize: loc("Private group", "Nhóm riêng"),
+    gradient: "gradient-forest",
+    tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    summary: loc("Two days in the Hoang Lien Son mountains: a walk through the Black H'mong village of Cat Cat, a night in Sapa and the cable car up Fansipan, the highest peak in Indochina, with a private car from Hanoi.", "Hai ngày giữa dãy Hoàng Liên Sơn: đi bộ qua bản Cát Cát của người H'Mông Đen, một đêm ở Sa Pa và cáp treo lên Fansipan, đỉnh núi cao nhất Đông Dương, có xe riêng từ Hà Nội."),
+    description: [
+      loc("Sapa sits on a ridge above terraced valleys, and getting there is part of the story. You leave the heat and traffic of Hanoi in the early morning and, a little over five hours later, step out into a mountain town where cloud drifts below the ridge and the air smells of woodsmoke.", "Sa Pa nằm trên một sườn núi phía trên những thung lũng ruộng bậc thang, và hành trình đến đó là một phần của câu chuyện. Bạn rời cái nóng và dòng xe của Hà Nội từ sáng sớm và chỉ hơn năm giờ sau đã bước vào một thị trấn miền núi, nơi mây trôi dưới sườn núi và không khí thoảng mùi khói bếp."),
+      loc("On the first afternoon you walk through Cat Cat, a Black H'mong village on a steep slope. Families here still weave and dye cloth by hand, and the path down through the houses to a waterfall is a gentle way to meet the highlands at close range.", "Chiều đầu tiên, bạn đi bộ qua Cát Cát, một bản của người H'Mông Đen trên sườn dốc. Các gia đình ở đây vẫn dệt và nhuộm vải bằng tay, và con đường đi xuống qua các ngôi nhà đến một thác nước là cách nhẹ nhàng để làm quen với vùng cao."),
+      loc("The second morning is for Fansipan. A cable car lifts you over the Muong Hoa valley in about 20 minutes, and a short climb of stone steps takes you to the summit at 3,143 metres. The weather in the mountains changes quickly, so your guide chooses the best time on the day, and the program can be adjusted to suit your pace and your group.", "Buổi sáng thứ hai dành cho Fansipan. Cáp treo đưa bạn băng qua thung lũng Mường Hoa trong khoảng 20 phút, và một chặng leo bậc đá ngắn dẫn bạn lên đỉnh ở độ cao 3.143 mét. Thời tiết trên núi thay đổi nhanh, nên hướng dẫn viên sẽ chọn thời điểm tốt nhất trong ngày, và chương trình có thể điều chỉnh theo nhịp và nhóm của bạn."),
+    ],
+    highlights: [
+      loc("Private car from Hanoi, with a rest stop on the way", "Xe riêng từ Hà Nội, có điểm nghỉ dọc đường"),
+      loc("Trek through Cat Cat Village, home of the Black H'mong", "Đi bộ qua bản Cát Cát, quê hương người H'Mông Đen"),
+      loc("Waterfall and old hydropower station beside the stream", "Thác nước và nhà máy thủy điện cũ bên dòng suối"),
+      loc("A night in Sapa, with an evening stroll in town", "Một đêm ở Sa Pa, dạo phố buổi tối"),
+      loc("Cable car over the Muong Hoa valley", "Cáp treo băng qua thung lũng Mường Hoa"),
+      loc("Summit of Fansipan at 3,143 metres, the Roof of Indochina", "Đỉnh Fansipan 3.143 mét, nóc nhà Đông Dương"),
+    ],
+    itinerary: [
+      {
+        day: loc("Day 1", "Ngày 1"),
+        title: loc("Hanoi – Sapa – Cat Cat Village (Lunch, Dinner)", "Hà Nội – Sa Pa – Bản Cát Cát (Bữa trưa, Bữa tối)"),
+        description: loc("Your guide and driver collect you from your hotel in the Old Quarter at 07:00. The new expressway to Lao Cai makes the first half of the journey easy, and the road then climbs through tea hills and pine forest into the Hoang Lien Son range. With a rest stop on the way, you arrive in Sapa around 12:30, when the town is often wrapped in cloud. Lunch is a warm local meal, and you check in and have a short rest. At 14:30 you walk down to Cat Cat, a village of the Black H'mong people. A stone-stepped path winds past houses with loose indigo cloth drying on bamboo poles, looms clicking in open porches and terraces cut into the slope. The walk is about 2.5 km and takes around two hours at a relaxed pace, ending at a small waterfall and an old hydropower station beside the stream. Your car meets you at the exit, because the climb back is the steep part. Dinner is a local menu in town, and the evening is free for a walk around the church square. Overnight in Sapa.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn ở Phố Cổ lúc 07:00. Đường cao tốc mới đến Lào Cai giúp nửa chặng đầu thật dễ chịu, sau đó con đường leo qua đồi chè và rừng thông vào dãy Hoàng Liên Sơn. Có một điểm nghỉ dọc đường, bạn đến Sa Pa khoảng 12:30, lúc thị trấn thường phủ đầy mây. Bữa trưa là một bữa ăn địa phương ấm nóng, sau đó bạn nhận phòng và nghỉ ngắn. Lúc 14:30, bạn đi bộ xuống Cát Cát, bản của người H'Mông Đen. Con đường lát đá đi ngang những ngôi nhà có vải chàm phơi trên sào tre, khung dệt lách cách ngoài hiên và ruộng bậc thang cắt vào sườn núi. Chặng đi bộ dài khoảng 2,5 km, mất khoảng hai giờ theo nhịp thong thả, kết thúc ở một thác nước nhỏ và nhà máy thủy điện cũ bên dòng suối. Xe đón bạn ở cổng ra vì chặng leo về là đoạn dốc nhất. Bữa tối là thực đơn địa phương trong thị trấn, và buổi tối bạn tự do dạo quanh quảng trường nhà thờ. Nghỉ đêm tại Sa Pa."),
+        activityLine: loc("Overnight: Sapa", "Nghỉ đêm: Sa Pa"),
+      },
+      {
+        day: loc("Day 2", "Ngày 2"),
+        title: loc("Sapa – Fansipan – Hanoi (Breakfast, Lunch)", "Sa Pa – Fansipan – Hà Nội (Bữa sáng, Bữa trưa)"),
+        description: loc("After breakfast, your guide takes you to the cable car station at 08:30, early enough to beat the crowds and often the cloud. The ride lasts about 20 minutes and carries you across the Muong Hoa valley, with the terraces far below and the summit ridge ahead. From the upper station, stone steps lead to the top of Fansipan at 3,143 metres, the highest point in Indochina. Allow about an hour for the climb and the photographs at the summit marker. On a clear morning you look out over ridge after ridge; on a misty one you stand inside a cloud, which is its own kind of view. Wear a warm layer, because it can be 10 degrees cooler than in town. After the descent, you have a late lunch in Sapa and leave at about 13:30. The drive back to Hanoi takes around five and a half hours, with one rest stop, and you arrive at your hotel in the early evening. End of services.", "Sau bữa sáng, hướng dẫn viên đưa bạn đến ga cáp treo lúc 08:30, đủ sớm để tránh đông người và thường là cả mây. Chuyến cáp treo kéo dài khoảng 20 phút, đưa bạn băng qua thung lũng Mường Hoa, ruộng bậc thang ở xa bên dưới và dải núi đỉnh phía trước. Từ ga trên, những bậc đá dẫn lên đỉnh Fansipan ở độ cao 3.143 mét, điểm cao nhất Đông Dương. Hãy dành khoảng một giờ cho chặng leo và chụp ảnh ở cột mốc đỉnh. Vào buổi sáng quang đãng, bạn nhìn thấy hết lớp núi này đến lớp núi khác; vào buổi sáng nhiều sương, bạn đứng giữa một đám mây, cũng là một kiểu cảnh đẹp riêng. Hãy mặc thêm một lớp áo ấm vì trên đỉnh có thể lạnh hơn thị trấn khoảng 10 độ. Sau khi xuống núi, bạn ăn trưa muộn ở Sa Pa và khởi hành khoảng 13:30. Chặng về Hà Nội mất khoảng năm tiếng rưỡi, nghỉ một lần, bạn đến khách sạn vào đầu giờ tối. Kết thúc dịch vụ."),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
+      },
+    ],
+    includes: [
+      loc("Hotel in Sapa (1 night), double, twin or triple room", "Khách sạn tại Sa Pa (1 đêm), phòng đôi, hai giường đơn hoặc ba người"),
+      loc("Private air-conditioned vehicle with driver from Hanoi", "Xe riêng có máy lạnh kèm tài xế từ Hà Nội"),
+      loc("English-speaking guide in Sapa", "Hướng dẫn viên tiếng Anh tại Sa Pa"),
+      loc("Meals as listed: 1 breakfast, 2 lunches, 1 dinner", "Các bữa ăn như ghi: 1 bữa sáng, 2 bữa trưa, 1 bữa tối"),
+      loc("Entrance fees, including the Fansipan cable car and Cat Cat Village", "Vé tham quan, gồm cáp treo Fansipan và bản Cát Cát"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Public holiday surcharges, where they apply", "Phụ thu ngày lễ, nếu có"),
+    ],
+    routeStops: [
+      loc("Hanoi", "Hà Nội"),
+      loc("Sapa", "Sa Pa"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Hanoi to Sapa", "Hà Nội đến Sa Pa"),
+        stops: [loc("Hanoi", "Hà Nội"), loc("Sapa", "Sa Pa")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("5.5 hr drive", "5,5 giờ lái xe"),
+        description: loc("Up the expressway and into the mountains, with a rest stop on the way.", "Theo cao tốc rồi lên vùng núi, có một điểm nghỉ dọc đường."),
+      },
+      {
+        title: loc("Sapa to Hanoi", "Sa Pa đến Hà Nội"),
+        stops: [loc("Sapa", "Sa Pa"), loc("Hanoi", "Hà Nội")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("5.5 hr drive", "5,5 giờ lái xe"),
+        description: loc("Back down after Fansipan, arriving in the early evening.", "Xuống núi sau Fansipan, về đến nơi vào đầu giờ tối."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (1 night)", "Khách sạn (1 đêm)"),
+        details: [
+          loc("Hotel in Sapa, as specified in your quotation", "Khách sạn tại Sa Pa theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Pick-up and drop-off at your Hanoi hotel", "Đón và trả tại khách sạn ở Hà Nội"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking guide in Sapa", "Hướng dẫn viên tiếng Anh tại Sa Pa"),
+          loc("Dedicated private driver", "Tài xế riêng đồng hành"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("1 breakfast, 2 lunches, 1 dinner", "1 bữa sáng, 2 bữa trưa, 1 bữa tối"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated experiences", "Trải nghiệm được chọn lọc"),
+        details: [
+          loc("Cat Cat Village trek", "Đi bộ bản Cát Cát"),
+          loc("Fansipan cable car and summit climb", "Cáp treo và leo đỉnh Fansipan"),
+          loc("Evening walk in Sapa", "Dạo phố Sa Pa buổi tối"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, support", "Vé tham quan, hỗ trợ"),
+        details: [
+          loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Sapa", "Sa Pa"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Sapa", "Sa Pa"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
+      {
+        question: loc("How cold is it, and what should I pack?", "Trời lạnh thế nào và tôi nên mang gì?"),
+        answer: loc("Sapa is usually 8 to 10 degrees cooler than Hanoi, and the Fansipan summit is colder still. Bring a warm layer and a rain jacket in any season, plus shoes with a good grip for the stone steps at Cat Cat.", "Sa Pa thường mát hơn Hà Nội khoảng 8 đến 10 độ, và đỉnh Fansipan còn lạnh hơn. Hãy mang áo ấm và áo mưa vào mọi mùa, cùng giày bám tốt cho các bậc đá ở Cát Cát."),
+      },
+      {
+        question: loc("What if the summit is in cloud?", "Nếu đỉnh núi bị mây che thì sao?"),
+        answer: loc("Views change by the hour. Your guide will suggest the best time to go up on the day, and we can swap the order of the days if the forecast favours the second morning.", "Tầm nhìn thay đổi theo từng giờ. Hướng dẫn viên sẽ gợi ý thời điểm tốt nhất để lên núi trong ngày, và chúng tôi có thể đổi thứ tự các ngày nếu dự báo thuận lợi hơn cho sáng hôm sau."),
+      },
+    ],
+  },
 ];
 
 export function getTourBySlug(slug: string) {
