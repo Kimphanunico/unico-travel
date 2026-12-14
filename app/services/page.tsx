@@ -27,5 +27,8 @@ export default async function ServicesPage({
     filtered = filtered.filter((t) => t.days >= durationRange.min && t.days <= durationRange.max);
   }
 
+  // Shortest trips first (stable, so ties keep their original order).
+  filtered = [...filtered].sort((a, b) => a.days - b.days);
+
   return <ServicesList tours={filtered} country={country} type={type} days={days} style={style} />;
 }
