@@ -1,19 +1,34 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 
 // Slow crossfade between real photos. The hero box is short and wide while
 // the photos are closer to landscape/portrait, so object-contain is used to
 // always show the whole photo intact -- any leftover space on the sides is
-// filled with a softly blurred, darkened copy of the same photo so the box
-// still reads as full, rather than empty bars.
+// filled with a soft, darkened copy of the same photo so the box still reads
+// as full, rather than empty bars.
+//
+// Performance: the soft backdrop is a tiny (48px) version of the photo scaled
+// up, which the browser smooths for free. A CSS blur on six full-size layers
+// made scrolling the page below the hero stutter. Photos that are not showing
+// are hidden outright, and the slideshow stands still while off screen.
 export default function TourHeroSlideshow({ images }: { images: string[] }) {
   const { locale } = useLanguage();
   const vi = locale === "vi";
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [inView, setInView] = useState(true);
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = rootRef.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting));
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   // Visitors who ask their device for reduced motion start on a still photo.
   useEffect(() => {
@@ -25,20 +40,20 @@ export default function TourHeroSlideshow({ images }: { images: string[] }) {
   // A fresh timer after every change, so picking a dot always gives the new
   // photo a full 3 seconds before the slideshow moves on.
   useEffect(() => {
-    if (images.length < 2 || paused) return;
+    if (images.length < 2 || paused || !inView) return;
     const id = setTimeout(() => {
       setActive((i) => (i + 1) % images.length);
     }, 3000);
     return () => clearTimeout(id);
-  }, [images.length, paused, active]);
+  }, [images.length, paused, inView, active]);
 
   return (
-    <div data-no-reveal className="absolute inset-0 overflow-hidden bg-ink">
+    <div ref={rootRef} data-no-reveal className="absolute inset-0 overflow-hidden bg-ink">
       {images.map((src, i) => (
         <div
           key={src}
-          className={`absolute inset-0 transition-opacity duration-[900ms] ease-in-out ${
-            i === active ? "opacity-100" : "opacity-0"
+          className={`absolute inset-0 transition-[opacity,visibility] duration-[900ms] ease-in-out ${
+            i === active ? "visible opacity-100" : "invisible opacity-0"
           }`}
         >
           <Image
@@ -46,10 +61,12 @@ export default function TourHeroSlideshow({ images }: { images: string[] }) {
             alt=""
             fill
             priority={i === 0}
-            sizes="100vw"
+            sizes="48px"
+            quality={40}
             aria-hidden="true"
-            className="scale-110 object-cover opacity-70 blur-2xl brightness-75"
+            className="scale-110 object-cover"
           />
+          <div className="absolute inset-0 bg-black/40" aria-hidden="true" />
           <Image
             src={src}
             alt=""
