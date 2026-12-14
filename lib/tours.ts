@@ -2455,6 +2455,17 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Pexels (free licence, no attribution required). By HONG SON,
+    // Nguyen Ngoc Tien, Valeria Drozdova, Henry Nguyen, Vietnam Hidden Light and
+    // Stijn Dijkstra.
+    heroImages: [
+      "https://images.pexels.com/photos/38093102/pexels-photo-38093102.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32381205/pexels-photo-32381205.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/40951752/pexels-photo-40951752.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("The classic north in four days: Hanoi's Old Quarter, the limestone valleys of Ninh Binh and a night on Ha Long Bay.", "Miền Bắc kinh điển trong bốn ngày: Phố Cổ Hà Nội, thung lũng đá vôi Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
       loc("Four days are enough to see why northern Vietnam draws so many travelers. You begin in Hanoi, head south to the rice fields and karsts of Ninh Binh, and finish on the water at Ha Long Bay.", "Bốn ngày đủ để hiểu vì sao miền Bắc Việt Nam cuốn hút nhiều du khách. Bạn bắt đầu ở Hà Nội, xuống phía nam đến những cánh đồng lúa và núi đá vôi Ninh Bình, rồi kết thúc trên vịnh Hạ Long."),
