@@ -53,6 +53,8 @@ export interface FAQItem {
 export interface Tour {
   slug: string;
   title: Localized;
+  // Short second line under the title (e.g. "Private Hanoi city tour").
+  subtitle?: Localized;
   location: Localized;
   category: Localized;
   country: string;
@@ -723,7 +725,8 @@ export const tours: Tour[] = [
   },
   {
     slug: "luxury-halong-bay-1-day-tour",
-    title: loc("Luxury Halong Bay 1 Day Tour", "Du Thuyền Sang Trọng Vịnh Hạ Long 1 Ngày"),
+    title: loc("Ha Long Bay", "Vịnh Hạ Long"),
+    subtitle: loc("Luxury Ha Long Bay day tour", "Tour trong ngày Vịnh Hạ Long cao cấp"),
     location: loc("Ha Long Bay, Vietnam", "Vịnh Hạ Long, Việt Nam"),
     category: loc("Coastal", "Ven biển"),
     country: "vietnam",
@@ -771,7 +774,7 @@ export const tours: Tour[] = [
       },
       {
         day: loc("Midday", "Buổi trưa"),
-        title: loc("Board the cruise and lunch on the bay", "Lên tàu và ăn trưa trên vịnh"),
+        title: loc("Board the cruise and lunch on the bay (Lunch)", "Lên tàu và ăn trưa trên vịnh (Bữa trưa)"),
         description: loc(
           "Check in and board at Tuan Chau Harbour around noon. Lunch is served while the captain takes the boat out through the bay, past islands rising straight from the water, with a stop at one or two grottoes on the route.",
           "Làm thủ tục và lên tàu tại cảng Tuần Châu vào khoảng trưa. Bữa trưa được phục vụ trong lúc thuyền trưởng đưa tàu qua vịnh, đi giữa những đảo đá nhô thẳng lên từ mặt nước, và ghé một hoặc hai hang động trên đường."
@@ -804,8 +807,9 @@ export const tours: Tour[] = [
   },
   {
     slug: "private-perfume-pagoda-1-day",
-    title: loc("Private Perfume Pagoda 1 Day Tour", "Chùa Hương 1 Ngày - Tour Riêng"),
-    location: loc("Hanoi, Vietnam", "Hà Nội, Việt Nam"),
+    title: loc("Perfume Pagoda", "Chùa Hương"),
+    subtitle: loc("Private Perfume Pagoda day tour", "Tour riêng trong ngày Chùa Hương"),
+    location: loc("Perfume Pagoda, Hanoi, Vietnam", "Chùa Hương, Hà Nội, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -815,14 +819,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A rowboat along the Yen stream, a mountain trail to the Perfume Pagoda caves and a quiet lunch at the foot of the hill, all in one day from Hanoi.", "Chèo đò trên suối Yến, leo núi đến động Hương Tích và bữa trưa yên tĩnh dưới chân núi, tất cả trong một ngày từ Hà Nội."),
+    description: [
+      loc("The Perfume Pagoda is one of the most important pilgrimage sites in northern Vietnam, and the way there is half the pleasure. You glide up the Yen stream in a small rowboat, with limestone hills rising on either side and the oar's slow rhythm setting the pace.", "Chùa Hương là một trong những nơi hành hương quan trọng nhất miền Bắc, và chặng đường đến đó đã là một nửa niềm vui. Bạn thong thả đi đò trên suối Yến, hai bên là núi đá vôi, nhịp chèo chậm rãi định ra nhịp của cả chuyến đi."),
+      loc("From the landing, you climb on foot or ride the cable car to the cave temple halfway up the mountain, then visit Thien Tru, the Heaven's Kitchen Pagoda, after lunch. Your private guide explains the festival, the legends and what the pilgrims come to ask for.", "Từ bến đò, bạn đi bộ hoặc đi cáp treo lên ngôi chùa trong hang giữa núi, rồi sau bữa trưa ghé chùa Thiên Trù. Hướng dẫn viên riêng sẽ kể về lễ hội, các truyền thuyết và điều mà khách hành hương thường cầu nguyện."),
+    ],
+    highlights: [
+      loc("Rowboat trip along the Yen stream", "Đi đò trên suối Yến"),
+      loc("Cable car or a walk up to the cave temple", "Đi cáp treo hoặc đi bộ lên động Hương Tích"),
+      loc("Thien Tru (Heaven's Kitchen) Pagoda", "Chùa Thiên Trù"),
+      loc("Lunch at the foot of the mountain", "Bữa trưa dưới chân núi"),
+      loc("Private guide and driver from Hanoi", "Hướng dẫn viên và tài xế riêng từ Hà Nội"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Hanoi to the Yen stream", "Hà Nội đến suối Yến"),
+        description: loc("Your guide and driver pick you up at your hotel at 08:00. The drive south-west takes around two hours, and you transfer to a rowboat at the landing for a calm trip along the stream, past rice fields and limestone peaks.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn lúc 08:00. Xe đi về phía tây nam khoảng hai giờ, rồi bạn chuyển sang đò ở bến để đi dọc dòng suối, qua những cánh đồng lúa và núi đá vôi."),
+        activityLine: loc("Pick-up 08:00 · Rowboat on the stream", "Đón khách 08:00 · Đi đò trên suối"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("The cave temple and lunch (Lunch)", "Động Hương Tích và bữa trưa (Bữa trưa)"),
+        description: loc("Walk or take the cable car up to the Perfume Pagoda, set inside a cave in the mountainside. The walk back down takes about an hour, and lunch is served at a local restaurant at the foot of the mountain.", "Đi bộ hoặc đi cáp treo lên chùa Hương, nằm trong hang giữa sườn núi. Chặng đi bộ xuống mất khoảng một giờ, bữa trưa được phục vụ tại một nhà hàng địa phương dưới chân núi."),
+        activityLine: loc("Cable car or trek · Lunch", "Cáp treo hoặc đi bộ · Ăn trưa"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Thien Tru Pagoda and the return to Hanoi", "Chùa Thiên Trù và hành trình về Hà Nội"),
+        description: loc("After lunch, visit Thien Tru Pagoda to see its old architecture from the Le dynasty. Take the rowboat back to the landing and drive to Hanoi, arriving at your hotel around 17:00.", "Sau bữa trưa, ghé chùa Thiên Trù để xem kiến trúc cổ thời Lê. Bạn đi đò trở lại bến rồi lên xe về Hà Nội, đến khách sạn khoảng 17:00."),
+        activityLine: loc("Thien Tru Pagoda · Back at 17:00", "Chùa Thiên Trù · Về lúc 17:00"),
+      },
+    ],
+    includes: [
+      loc("Round-trip transfer by air-conditioned private vehicle", "Xe riêng có máy lạnh đưa đón hai chiều"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Rowboat on the Yen stream", "Đò trên suối Yến"),
+    ],
+    excludes: [
+      loc("Cable car ticket (optional, extra cost)", "Vé cáp treo (tùy chọn, chi phí riêng)"),
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
   },
   {
     slug: "private-bai-dinh-trang-an-full-day",
-    title: loc("Private Bai Dinh Pagoda and Trang An Full-Day", "Bái Đính và Tràng An Trọn Ngày - Tour Riêng"),
+    title: loc("Trang An & Bai Dinh", "Tràng An & Bái Đính"),
+    subtitle: loc("Private Bai Dinh Pagoda & Trang An", "Tour riêng Chùa Bái Đính & Tràng An"),
     location: loc("Ninh Binh, Vietnam", "Ninh Bình, Việt Nam"),
     category: loc("Nature", "Thiên nhiên"),
     country: "vietnam",
@@ -833,14 +879,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("Vietnam's largest pagoda in the morning, a sampan through the caves of Trang An in the afternoon, from a hotel pick-up in Hanoi.", "Ngôi chùa lớn nhất Việt Nam vào buổi sáng, chiều đi thuyền qua các hang động Tràng An, có xe đón tại khách sạn ở Hà Nội."),
+    description: [
+      loc("Ninh Binh offers two very different sides in a single day. Bai Dinh is huge and ceremonial, a temple complex with long galleries of Arhat statues and the largest bronze Buddha in the country.", "Ninh Bình cho bạn hai gương mặt rất khác nhau trong một ngày. Bái Đính rộng lớn và trang nghiêm, là quần thể chùa với những hành lang tượng La Hán dài và pho tượng Phật đồng lớn nhất cả nước."),
+      loc("Trang An is the opposite: quiet water, cave tunnels low enough to make you duck and green limestone walls on both sides. A rower takes you through, and your guide tells you who built what and when.", "Tràng An thì ngược lại: mặt nước yên tĩnh, những hang xuyên núi thấp đến mức phải cúi đầu và vách đá vôi xanh hai bên. Người chèo đưa bạn đi qua, còn hướng dẫn viên kể về lịch sử từng nơi."),
+    ],
+    highlights: [
+      loc("Bai Dinh Pagoda and its 500 Arhat statues", "Chùa Bái Đính và 500 tượng La Hán"),
+      loc("The 100-ton bronze Buddha", "Tượng Phật đồng nặng 100 tấn"),
+      loc("Sampan trip through the Trang An caves", "Đi thuyền qua các hang động Tràng An"),
+      loc("Local lunch in Ninh Binh", "Bữa trưa đặc sản Ninh Bình"),
+      loc("Private guide and driver from Hanoi", "Hướng dẫn viên và tài xế riêng từ Hà Nội"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Hanoi to Bai Dinh Pagoda", "Hà Nội đến chùa Bái Đính"),
+        description: loc("Your guide and driver pick you up at 08:00 and drive south to Ninh Binh (about 2 hours). At Bai Dinh, walk through the long cloisters of Arhat statues and stand before the 10-metre bronze Buddha.", "Hướng dẫn viên và tài xế đón bạn lúc 08:00 và đi về phía nam đến Ninh Bình (khoảng 2 giờ). Tại Bái Đính, bạn đi dọc những hành lang dài với tượng La Hán và đứng trước pho tượng Phật đồng cao 10 mét."),
+        activityLine: loc("Pick-up 08:00 · Bai Dinh Pagoda", "Đón khách 08:00 · Chùa Bái Đính"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch in Ninh Binh (Lunch)", "Bữa trưa tại Ninh Bình (Bữa trưa)"),
+        description: loc("Lunch is served at a local restaurant, with Ninh Binh dishes such as goat and crispy rice.", "Bữa trưa tại một nhà hàng địa phương, với các món đặc sản Ninh Bình như dê núi và cơm cháy."),
+        activityLine: loc("Lunch at a local restaurant", "Ăn trưa tại nhà hàng địa phương"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Trang An boat trip and the return", "Đi thuyền Tràng An và hành trình về"),
+        description: loc("Board a sampan for a trip through the cave system of Trang An, passing Sang, Toi, Ba Giot and Nau Ruou caves. Your rower brings you back to the landing, and you drive to Hanoi to arrive around 17:30.", "Lên thuyền để đi qua hệ thống hang Tràng An, ngang qua các hang Sáng, Tối, Ba Giọt và Nấu Rượu. Người chèo đưa bạn về bến rồi xe đưa bạn về Hà Nội, đến nơi khoảng 17:30."),
+        activityLine: loc("Trang An sampan · Back at 17:30", "Thuyền Tràng An · Về lúc 17:30"),
+      },
+    ],
+    includes: [
+      loc("Round-trip transfer by air-conditioned private vehicle", "Xe riêng có máy lạnh đưa đón hai chiều"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Sampan boat at Trang An", "Thuyền tại Tràng An"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Optional buggy ride at Bai Dinh", "Xe điện tại Bái Đính (tùy chọn)"),
+    ],
   },
   {
     slug: "private-hoa-lu-tam-coc-full-day",
-    title: loc("Private Hoa Lu - Tam Coc Full-Day", "Hoa Lư - Tam Cốc Trọn Ngày - Tour Riêng"),
+    title: loc("Tam Coc & Hoa Lu", "Tam Cốc & Hoa Lư"),
+    subtitle: loc("Private Hoa Lu – Tam Coc full day", "Tour riêng cả ngày Hoa Lư – Tam Cốc"),
     location: loc("Ninh Binh, Vietnam", "Ninh Bình, Việt Nam"),
     category: loc("Nature", "Thiên nhiên"),
     country: "vietnam",
@@ -851,14 +939,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("Vietnam's first royal capital, a rower's trip beneath the cliffs of Tam Coc and a cycle ride to Bich Dong Pagoda.", "Kinh đô đầu tiên của Việt Nam, chuyến đò dưới vách đá Tam Cốc và đạp xe đến chùa Bích Động."),
+    description: [
+      loc("Hoa Lu was the capital of Vietnam in the tenth century, and two small temples there honour the kings who founded it. It is a short, quiet visit that explains why this region matters.", "Hoa Lư là kinh đô của Việt Nam vào thế kỷ thứ mười, và hai ngôi đền nhỏ ở đây thờ các vị vua đã lập nên kinh đô. Đây là chuyến thăm ngắn, yên tĩnh, giúp bạn hiểu vì sao vùng đất này quan trọng."),
+      loc("After lunch, a rower takes you along the Ngo Dong river through three low caves at Tam Coc, between rice fields and sheer cliffs. You then cycle through the village to Bich Dong Pagoda and climb the steps for a view over the valley.", "Sau bữa trưa, người chèo đưa bạn đi dọc sông Ngô Đồng qua ba hang thấp ở Tam Cốc, giữa cánh đồng lúa và vách đá dựng đứng. Bạn tiếp tục đạp xe qua làng đến chùa Bích Động và leo bậc đá ngắm toàn cảnh thung lũng."),
+    ],
+    highlights: [
+      loc("Hoa Lu ancient capital and the temples of King Dinh and King Le", "Cố đô Hoa Lư và đền vua Đinh, vua Lê"),
+      loc("Sampan trip through the three caves of Tam Coc", "Đi thuyền qua ba hang động Tam Cốc"),
+      loc("Cycling through the villages to Bich Dong Pagoda", "Đạp xe qua làng đến chùa Bích Động"),
+      loc("Lunch with local dishes", "Bữa trưa các món địa phương"),
+      loc("Private guide and driver from Hanoi", "Hướng dẫn viên và tài xế riêng từ Hà Nội"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Hanoi to Hoa Lu", "Hà Nội đến Hoa Lư"),
+        description: loc("Your guide and driver pick you up at 08:00 for the drive to Ninh Binh (about 2 hours). Visit Hoa Lu, the old royal capital, and the two temples dedicated to King Dinh and King Le.", "Hướng dẫn viên và tài xế đón bạn lúc 08:00 để đi Ninh Bình (khoảng 2 giờ). Tham quan cố đô Hoa Lư và hai ngôi đền thờ vua Đinh và vua Lê."),
+        activityLine: loc("Pick-up 08:00 · Hoa Lu temples", "Đón khách 08:00 · Đền Hoa Lư"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch near Tam Coc (Lunch)", "Bữa trưa gần Tam Cốc (Bữa trưa)"),
+        description: loc("Lunch is served at a restaurant near Tam Coc, with Ninh Binh specialties.", "Bữa trưa tại một nhà hàng gần Tam Cốc, với các món đặc sản Ninh Bình."),
+        activityLine: loc("Lunch at a local restaurant", "Ăn trưa tại nhà hàng địa phương"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Tam Coc sampan, Bich Dong and the return", "Thuyền Tam Cốc, chùa Bích Động và hành trình về"),
+        description: loc("Take a sampan trip of around two hours on the river, then cycle to Bich Dong Pagoda and climb up for the view. Drive back to Hanoi and arrive in the late afternoon.", "Đi thuyền khoảng hai giờ trên sông, sau đó đạp xe đến chùa Bích Động và leo lên ngắm cảnh. Xe đưa bạn về Hà Nội, đến nơi vào cuối buổi chiều."),
+        activityLine: loc("Tam Coc sampan · Cycling to Bich Dong", "Thuyền Tam Cốc · Đạp xe đến Bích Động"),
+      },
+    ],
+    includes: [
+      loc("Round-trip transfer by air-conditioned private vehicle", "Xe riêng có máy lạnh đưa đón hai chiều"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Sampan boat at Tam Coc and bicycle", "Thuyền Tam Cốc và xe đạp"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Optional Mua Cave climb", "Leo hang Múa (tùy chọn)"),
+    ],
   },
   {
     slug: "private-hanoi-city-tour-full-day",
-    title: loc("Private Hanoi City Tour Full-Day", "Tham Quan Hà Nội Trọn Ngày - Tour Riêng"),
+    title: loc("Hanoi Old Quarter & Temples", "Phố Cổ & Đền Chùa Hà Nội"),
+    subtitle: loc("Private Hanoi city tour", "Tour riêng thành phố Hà Nội"),
     location: loc("Hanoi, Vietnam", "Hà Nội, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
@@ -869,14 +999,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A full day in the capital: the Ho Chi Minh complex, the Temple of Literature, the Museum of Ethnology and a cyclo ride through the Old Quarter.", "Một ngày trọn vẹn ở thủ đô: quần thể Hồ Chí Minh, Văn Miếu, Bảo tàng Dân tộc học và chuyến xích lô qua Phố Cổ."),
+    description: [
+      loc("Hanoi rewards a slow day. You begin with the quiet grounds around Ho Chi Minh's stilt house and the One Pillar Pagoda, then move on to the Temple of Literature, where students once came to sit the royal exams.", "Hà Nội xứng đáng với một ngày thong thả. Bạn bắt đầu với khuôn viên yên tĩnh quanh nhà sàn Bác Hồ và chùa Một Cột, rồi đến Văn Miếu, nơi các sĩ tử xưa từng đến dự thi."),
+      loc("The afternoon brings the Museum of Ethnology and a cyclo ride through the Old Quarter's 36 streets, which is the easiest way to see how the city actually lives. The tour ends around 16:00 and you are free to wander.", "Buổi chiều là Bảo tàng Dân tộc học và chuyến xích lô qua 36 phố phường của Phố Cổ, cách dễ nhất để thấy thành phố thực sự sống ra sao. Tour kết thúc khoảng 16:00 và bạn tự do dạo phố."),
+    ],
+    highlights: [
+      loc("Ho Chi Minh complex and the One Pillar Pagoda", "Khu di tích Hồ Chí Minh và chùa Một Cột"),
+      loc("Temple of Literature, Vietnam's first university", "Văn Miếu, trường đại học đầu tiên của Việt Nam"),
+      loc("Museum of Ethnology", "Bảo tàng Dân tộc học"),
+      loc("Cyclo ride through the Old Quarter", "Đi xích lô qua Phố Cổ"),
+      loc("Private guide and vehicle all day", "Hướng dẫn viên và xe riêng cả ngày"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Ho Chi Minh complex and One Pillar Pagoda", "Khu di tích Hồ Chí Minh và chùa Một Cột"),
+        description: loc("Your guide meets you at your hotel at 08:00. Visit the Ho Chi Minh complex, including the Presidential Palace grounds and the stilt house, then the One Pillar Pagoda. The Mausoleum is closed on some days, so we adjust the order to suit.", "Hướng dẫn viên đón bạn tại khách sạn lúc 08:00. Tham quan khu di tích Hồ Chí Minh, gồm khuôn viên Phủ Chủ tịch và nhà sàn, rồi chùa Một Cột. Lăng đóng cửa vào một số ngày nên chúng tôi sẽ đổi thứ tự cho phù hợp."),
+        activityLine: loc("Pick-up 08:00 · Ho Chi Minh complex", "Đón khách 08:00 · Khu di tích Hồ Chí Minh"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Temple of Literature and lunch (Lunch)", "Văn Miếu và bữa trưa (Bữa trưa)"),
+        description: loc("Walk through the courtyards of the Temple of Literature and the stone stelae carved with the names of past scholars. Lunch follows at a local restaurant.", "Đi qua các sân của Văn Miếu và những tấm bia đá khắc tên các tiến sĩ xưa. Sau đó là bữa trưa tại một nhà hàng địa phương."),
+        activityLine: loc("Temple of Literature · Lunch", "Văn Miếu · Ăn trưa"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Museum of Ethnology and the Old Quarter by cyclo", "Bảo tàng Dân tộc học và Phố Cổ bằng xích lô"),
+        description: loc("Visit the Museum of Ethnology to see how Vietnam's 54 ethnic groups live. Then ride a cyclo through the Old Quarter at a slow pace. The tour ends around 16:00 and your guide drops you at your hotel.", "Tham quan Bảo tàng Dân tộc học để biết 54 dân tộc Việt Nam sinh sống thế nào. Sau đó đi xích lô thong thả qua Phố Cổ. Tour kết thúc khoảng 16:00 và hướng dẫn viên đưa bạn về khách sạn."),
+        activityLine: loc("Museum of Ethnology · Cyclo ride", "Bảo tàng Dân tộc học · Đi xích lô"),
+      },
+    ],
+    includes: [
+      loc("Private air-conditioned vehicle all day", "Xe riêng có máy lạnh cả ngày"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Cyclo ride in the Old Quarter", "Xích lô tại Phố Cổ"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Water puppet show (optional)", "Múa rối nước (tùy chọn)"),
+    ],
   },
   {
     slug: "hanoi-private-motorbike-tour",
-    title: loc("Hanoi Private Motorbike Tour", "Tour Xe Máy Riêng Tại Hà Nội"),
+    title: loc("Hanoi by Motorbike", "Hà Nội bằng Xe Máy"),
+    subtitle: loc("Hanoi private motorbike tour", "Tour xe máy riêng tại Hà Nội"),
     location: loc("Hanoi, Vietnam", "Hà Nội, Việt Nam"),
     category: loc("Adventure", "Mạo hiểm"),
     country: "vietnam",
@@ -887,15 +1059,57 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-snow",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("Ride pillion with a local rider through the Old Quarter, across Long Bien Bridge and into the green gardens along the Red River.", "Ngồi sau xe máy cùng tài xế địa phương qua Phố Cổ, cầu Long Biên và những vườn xanh ven sông Hồng."),
+    description: [
+      loc("Hanoi is easiest to understand from a motorbike, in the middle of the traffic that defines it. Your rider and guide start with a safety briefing, then take you through back alleys, past the Opera House and out across the old Long Bien Bridge.", "Hà Nội dễ hiểu nhất khi ngồi trên xe máy, ngay giữa dòng xe cộ làm nên thành phố. Tài xế và hướng dẫn viên bắt đầu bằng phần hướng dẫn an toàn, rồi đưa bạn qua những ngõ nhỏ, ngang Nhà hát Lớn và qua cầu Long Biên cũ."),
+      loc("Beyond the bridge, the pace slows: dirt paths between guava and banana trees, then a glass of bia hoi. The ride returns along West Lake and ends with lunch and an egg coffee.", "Qua cầu, nhịp độ chậm lại: những lối đất giữa vườn ổi và chuối, rồi một ly bia hơi. Chuyến đi quay về theo Hồ Tây và kết thúc bằng bữa trưa cùng một ly cà phê trứng."),
+    ],
+    highlights: [
+      loc("Old Quarter alleys and the Opera House", "Ngõ nhỏ Phố Cổ và Nhà hát Lớn"),
+      loc("Crossing Long Bien Bridge", "Qua cầu Long Biên"),
+      loc("Riverside gardens and farmland", "Vườn và ruộng ven sông Hồng"),
+      loc("A glass of bia hoi and West Lake", "Ly bia hơi và Hồ Tây"),
+      loc("Local lunch and egg coffee", "Bữa trưa địa phương và cà phê trứng"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Safety briefing and the Old Quarter", "Hướng dẫn an toàn và Phố Cổ"),
+        description: loc("Your guide and riders meet you at your hotel for a safety briefing and the plan for the day. Ride through the Old Quarter's back streets and past the Opera House, with stops for stories at each landmark.", "Hướng dẫn viên và tài xế gặp bạn tại khách sạn để hướng dẫn an toàn và trình bày kế hoạch trong ngày. Bạn đi qua những ngõ nhỏ Phố Cổ và Nhà hát Lớn, dừng lại nghe kể chuyện ở mỗi điểm."),
+        activityLine: loc("Briefing at the hotel · Old Quarter", "Hướng dẫn tại khách sạn · Phố Cổ"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Long Bien Bridge and the riverside gardens", "Cầu Long Biên và vườn ven sông"),
+        description: loc("Cross the Long Bien Bridge, built under French rule more than a hundred years ago, and ride down to the gardens and farmland on the river bank. Try a cold glass of bia hoi before you leave.", "Qua cầu Long Biên, xây từ thời Pháp thuộc hơn một trăm năm trước, rồi đi xuống những khu vườn và ruộng ven sông. Thử một ly bia hơi lạnh trước khi rời đi."),
+        activityLine: loc("Long Bien Bridge · Bia hoi stop", "Cầu Long Biên · Thử bia hơi"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("West Lake, the train track and lunch (Lunch)", "Hồ Tây, đường tàu và bữa trưa (Bữa trưa)"),
+        description: loc("Ride along West Lake, past the small lake where a B-52 bomber came down and the railway line that runs between the houses. The tour ends with lunch at a local eatery and an egg coffee.", "Chạy dọc Hồ Tây, qua hồ nhỏ nơi một chiếc B-52 rơi xuống và tuyến đường tàu chạy giữa các ngôi nhà. Tour kết thúc với bữa trưa tại quán địa phương và một ly cà phê trứng."),
+        activityLine: loc("West Lake · Lunch and egg coffee", "Hồ Tây · Ăn trưa và cà phê trứng"),
+      },
+    ],
+    includes: [
+      loc("Motorbike with rider for each guest", "Xe máy kèm tài xế cho mỗi khách"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Helmet and safety briefing", "Mũ bảo hiểm và hướng dẫn an toàn"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Bia hoi and egg coffee", "Bia hơi và cà phê trứng"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Hotel transfers outside the Old Quarter area (on request)", "Đón tại khách sạn ngoài khu Phố Cổ (theo yêu cầu)"),
+    ],
   },
   {
     slug: "bana-hills-tour",
-    title: loc("Ba Na Hills Tour", "Tour Bà Nà Hills"),
-    location: loc("Da Nang, Vietnam", "Đà Nẵng, Việt Nam"),
+    title: loc("Ba Na Hills & Golden Bridge", "Bà Nà Hills & Cầu Vàng"),
+    subtitle: loc("Ba Na Hills", "Bà Nà Hills"),
+    location: loc("Ba Na Hills, Da Nang, Vietnam", "Bà Nà Hills, Đà Nẵng, Việt Nam"),
     category: loc("Family", "Gia đình"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -905,14 +1119,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A cable car to the clouds, the Golden Bridge held up by two stone hands and a French-style village on the mountain, with a private car from Da Nang or Hoi An.", "Cáp treo lên tầng mây, Cầu Vàng nâng bởi đôi bàn tay đá và ngôi làng kiểu Pháp trên núi, có xe riêng đón từ Đà Nẵng hoặc Hội An."),
+    description: [
+      loc("Ba Na Hills sits at around 1,500 metres, where the air is cooler and the mist moves through the gardens. The cable car ride up is already part of the show, with the sea and the coast falling away below.", "Bà Nà Hills nằm ở độ cao khoảng 1.500 mét, nơi không khí mát hơn và sương mù trôi qua những khu vườn. Chuyến cáp treo lên núi đã là một phần của trải nghiệm, với biển và bờ biển lùi dần bên dưới."),
+      loc("At the top you can walk across the Golden Bridge, visit Linh Ung Pagoda and the wine cellar built by the French in the 1920s, and wander through the flower gardens. The afternoon is for the French village and the amusement park, then the cable car back down.", "Trên đỉnh, bạn có thể đi qua Cầu Vàng, ghé chùa Linh Ứng và hầm rượu do người Pháp xây từ những năm 1920, rồi dạo qua các vườn hoa. Buổi chiều dành cho làng Pháp và công viên giải trí, sau đó đi cáp treo xuống."),
+    ],
+    highlights: [
+      loc("Cable car ride up the mountain", "Đi cáp treo lên núi"),
+      loc("The Golden Bridge and its giant stone hands", "Cầu Vàng và đôi bàn tay đá khổng lồ"),
+      loc("Linh Ung Pagoda and the French wine cellar", "Chùa Linh Ứng và hầm rượu Pháp"),
+      loc("Le Jardin d'Amour flower gardens", "Vườn hoa Le Jardin d'Amour"),
+      loc("French village and Fantasy Park", "Làng Pháp và Fantasy Park"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Da Nang to Ba Na Hills", "Đà Nẵng đến Bà Nà Hills"),
+        description: loc("Your guide and driver pick you up at your hotel at 08:30 and drive to the cable car station. Ride up to the summit, then visit the wine cellar, the flower gardens and Linh Ung Pagoda.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn lúc 08:30 và đưa đến ga cáp treo. Đi cáp treo lên đỉnh, rồi tham quan hầm rượu, các vườn hoa và chùa Linh Ứng."),
+        activityLine: loc("Pick-up 08:30 · Cable car", "Đón khách 08:30 · Cáp treo"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("The Golden Bridge and lunch (Lunch)", "Cầu Vàng và bữa trưa (Bữa trưa)"),
+        description: loc("Walk across the Golden Bridge for the view over Da Nang and the surrounding hills. Lunch is served at a restaurant on the mountain.", "Đi qua Cầu Vàng ngắm Đà Nẵng và những ngọn đồi xung quanh. Bữa trưa tại một nhà hàng trên núi."),
+        activityLine: loc("Golden Bridge · Lunch on the mountain", "Cầu Vàng · Ăn trưa trên núi"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("French village and the return", "Làng Pháp và hành trình về"),
+        description: loc("Explore the French village with its square, church and old-style streets, and spend time at Fantasy Park. Take the cable car down and return to your hotel around 17:00.", "Khám phá làng Pháp với quảng trường, nhà thờ và những con phố kiểu cũ, rồi dành thời gian ở Fantasy Park. Đi cáp treo xuống và về khách sạn khoảng 17:00."),
+        activityLine: loc("French village · Back at 17:00", "Làng Pháp · Về lúc 17:00"),
+      },
+    ],
+    includes: [
+      loc("Round-trip transfer by air-conditioned private vehicle", "Xe riêng có máy lạnh đưa đón hai chiều"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Cable car ticket and entrance to Ba Na Hills", "Vé cáp treo và vé vào Bà Nà Hills"),
+      loc("Lunch on the mountain", "Bữa trưa trên núi"),
+      loc("Bottled water", "Nước suối"),
+    ],
+    excludes: [
+      loc("Wax museum, wine cellar tasting and paid games", "Bảo tàng tượng sáp, nếm rượu và các trò chơi tính phí"),
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
   },
   {
     slug: "danang-city-tour",
-    title: loc("Da Nang City Tour", "Tham Quan Thành Phố Đà Nẵng"),
+    title: loc("Da Nang City Explorer", "Khám Phá Đà Nẵng"),
+    subtitle: loc("Da Nang city tour", "Tour thành phố Đà Nẵng"),
     location: loc("Da Nang, Vietnam", "Đà Nẵng, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
@@ -923,14 +1179,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("The Cham Museum, the Marble Mountains, the Son Tra Peninsula and a swim at My Khe beach in one relaxed day.", "Bảo tàng Chăm, Ngũ Hành Sơn, bán đảo Sơn Trà và buổi tắm biển Mỹ Khê trong một ngày thư thả."),
+    description: [
+      loc("Da Nang is a young city with an old story. The Cham Museum holds the best collection of sandstone sculpture from the Cham kingdom, and the Marble Mountains next door have caves, pagodas and small shrines carved into the rock.", "Đà Nẵng là thành phố trẻ với câu chuyện cổ. Bảo tàng Chăm giữ bộ sưu tập điêu khắc sa thạch tiêu biểu nhất của vương quốc Chăm, và Ngũ Hành Sơn ngay bên cạnh có hang động, chùa và miếu nhỏ khắc vào đá."),
+      loc("After lunch you drive up the Son Tra Peninsula, where the Lady Buddha at Linh Ung Pagoda looks out to sea and the road gives views over the whole bay. The day ends with free time on My Khe beach.", "Sau bữa trưa, xe đưa bạn lên bán đảo Sơn Trà, nơi tượng Phật Bà ở chùa Linh Ứng nhìn ra biển và con đường cho tầm nhìn bao quát cả vịnh. Ngày kết thúc với thời gian tự do trên bãi biển Mỹ Khê."),
+    ],
+    highlights: [
+      loc("Cham Museum and its sandstone sculptures", "Bảo tàng Chăm và các tác phẩm sa thạch"),
+      loc("Marble Mountains and cave pagodas", "Ngũ Hành Sơn và các chùa trong hang"),
+      loc("Linh Ung Pagoda and the Lady Buddha", "Chùa Linh Ứng và tượng Phật Bà"),
+      loc("Son Tra Peninsula viewpoints", "Các điểm ngắm cảnh bán đảo Sơn Trà"),
+      loc("Time to swim at My Khe beach", "Tắm biển Mỹ Khê"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Cham Museum and the Marble Mountains", "Bảo tàng Chăm và Ngũ Hành Sơn"),
+        description: loc("Your guide and driver pick you up at your hotel in Da Nang. Visit the Cham Museum, then climb the Marble Mountains to see the caves, pagodas and viewpoints.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn ở Đà Nẵng. Tham quan Bảo tàng Chăm, rồi leo Ngũ Hành Sơn xem hang động, chùa và các điểm ngắm cảnh."),
+        activityLine: loc("Cham Museum · Marble Mountains", "Bảo tàng Chăm · Ngũ Hành Sơn"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch in Da Nang (Lunch)", "Bữa trưa tại Đà Nẵng (Bữa trưa)"),
+        description: loc("Lunch is served at a local restaurant, with Central Vietnam dishes such as Quang noodles.", "Bữa trưa tại một nhà hàng địa phương, với các món miền Trung như mì Quảng."),
+        activityLine: loc("Lunch at a local restaurant", "Ăn trưa tại nhà hàng địa phương"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Son Tra Peninsula and My Khe beach", "Bán đảo Sơn Trà và biển Mỹ Khê"),
+        description: loc("Drive around the Son Tra Peninsula, stop at the old radar station and visit Linh Ung Pagoda. Finish with free time on My Khe beach before you return to your hotel.", "Đi vòng bán đảo Sơn Trà, dừng tại đài radar cũ và thăm chùa Linh Ứng. Kết thúc với thời gian tự do trên bãi biển Mỹ Khê trước khi về khách sạn."),
+        activityLine: loc("Son Tra · Linh Ung Pagoda · My Khe beach", "Sơn Trà · Chùa Linh Ứng · Biển Mỹ Khê"),
+      },
+    ],
+    includes: [
+      loc("Private air-conditioned vehicle all day", "Xe riêng có máy lạnh cả ngày"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Bottled water", "Nước suối"),
+    ],
+    excludes: [
+      loc("Elevator at the Marble Mountains (optional)", "Thang máy ở Ngũ Hành Sơn (tùy chọn)"),
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
   },
   {
     slug: "hoi-an-ancient-town-full-day",
-    title: loc("Hoi An Ancient Town Full-Day", "Phố Cổ Hội An Trọn Ngày"),
+    title: loc("Hoi An Ancient Town", "Phố Cổ Hội An"),
+    subtitle: loc("Hoi An Ancient Town full day", "Tour cả ngày Phố Cổ Hội An"),
     location: loc("Hoi An, Vietnam", "Hội An, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
@@ -941,14 +1239,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("Merchant houses, the Japanese Covered Bridge, a lantern workshop and a boat trip to a pottery village, all in one day in Hoi An.", "Nhà cổ, Chùa Cầu, xưởng làm đèn lồng và chuyến thuyền đến làng gốm, tất cả trong một ngày ở Hội An."),
+    description: [
+      loc("Hoi An was one of Southeast Asia's busiest trading ports, and the old town still shows it. Your guide takes you through merchant houses, the Fujian assembly hall and the Japanese Covered Bridge, which is around 400 years old.", "Hội An từng là một trong những thương cảng nhộn nhịp nhất Đông Nam Á, và phố cổ vẫn còn dấu vết đó. Hướng dẫn viên đưa bạn qua những nhà cổ, hội quán Phúc Kiến và Chùa Cầu, có tuổi đời khoảng 400 năm."),
+      loc("At a lantern workshop you watch the silk and bamboo come together, and make a small lantern of your own to take home. The afternoon is a quiet boat trip on the Thu Bon river to Thanh Ha, a village that has made pottery for generations.", "Tại xưởng làm đèn lồng, bạn xem lụa và tre được kết lại thành đèn, rồi tự làm một chiếc nhỏ mang về. Buổi chiều là chuyến thuyền yên tĩnh trên sông Thu Bồn đến Thanh Hà, ngôi làng làm gốm qua nhiều thế hệ."),
+    ],
+    highlights: [
+      loc("Merchant houses and the Fujian assembly hall", "Nhà cổ và hội quán Phúc Kiến"),
+      loc("The Japanese Covered Bridge", "Chùa Cầu"),
+      loc("Make your own silk lantern", "Tự tay làm đèn lồng lụa"),
+      loc("Boat trip on the Thu Bon river", "Đi thuyền trên sông Thu Bồn"),
+      loc("Thanh Ha pottery village", "Làng gốm Thanh Hà"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("The old town and the lantern workshop", "Phố cổ và xưởng làm đèn lồng"),
+        description: loc("Your guide meets you at your hotel in the morning and walks you through the old town: merchant houses, the Fujian assembly hall, the Japanese Covered Bridge and the riverside market. Then visit a lantern workshop and make a small lantern yourself.", "Hướng dẫn viên đón bạn tại khách sạn vào buổi sáng và dẫn bạn đi qua phố cổ: nhà cổ, hội quán Phúc Kiến, Chùa Cầu và chợ ven sông. Sau đó ghé xưởng đèn lồng và tự làm một chiếc đèn nhỏ."),
+        activityLine: loc("Old town walk · Lantern making", "Dạo phố cổ · Làm đèn lồng"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch in the old town (Lunch)", "Bữa trưa tại phố cổ (Bữa trưa)"),
+        description: loc("Lunch is served at a local restaurant, with the town's signature dishes such as cao lau noodles and white rose dumplings.", "Bữa trưa tại một nhà hàng địa phương, với các món đặc trưng như cao lầu và bánh bao bánh vạc."),
+        activityLine: loc("Lunch at a local restaurant", "Ăn trưa tại nhà hàng địa phương"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Thu Bon river and Thanh Ha pottery village", "Sông Thu Bồn và làng gốm Thanh Hà"),
+        description: loc("Take a boat along the Thu Bon river to Thanh Ha pottery village and watch the potters at work. Return to Hoi An and transfer back to your hotel.", "Đi thuyền dọc sông Thu Bồn đến làng gốm Thanh Hà và xem các nghệ nhân làm việc. Quay lại Hội An và đưa về khách sạn."),
+        activityLine: loc("River boat · Pottery village", "Thuyền trên sông · Làng gốm"),
+      },
+    ],
+    includes: [
+      loc("Private vehicle for transfers", "Xe riêng cho các chặng di chuyển"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Old town ticket and entrance fees", "Vé phố cổ và vé tham quan"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Boat on the Thu Bon river and lantern workshop", "Thuyền trên sông Thu Bồn và xưởng đèn lồng"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Shopping and tailoring", "Mua sắm và may đo"),
+    ],
   },
   {
     slug: "hoi-an-cycling-tour",
-    title: loc("Hoi An Cycling Tour", "Tour Đạp Xe Hội An"),
+    title: loc("Hoi An by Bicycle", "Hội An bằng Xe Đạp"),
+    subtitle: loc("Hoi An cycling tour", "Tour đạp xe Hội An"),
     location: loc("Hoi An, Vietnam", "Hội An, Việt Nam"),
     category: loc("Adventure", "Mạo hiểm"),
     country: "vietnam",
@@ -959,14 +1299,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("Cycle through rice fields to a vegetable village, row a basket boat in the coconut forest and cook lunch with a local family.", "Đạp xe qua cánh đồng lúa đến làng rau, chèo thuyền thúng trong rừng dừa và nấu bữa trưa cùng một gia đình địa phương."),
+    description: [
+      loc("This is Hoi An away from the tourist streets. You cycle out of the old town on quiet country roads, past rice fields and small villages, to Tra Que, where families grow herbs and vegetables without chemicals.", "Đây là Hội An ngoài những con phố du lịch. Bạn đạp xe rời phố cổ trên những con đường quê yên tĩnh, qua cánh đồng lúa và các làng nhỏ, đến Trà Quế, nơi các gia đình trồng rau và rau thơm không dùng hóa chất."),
+      loc("You work in the gardens with a farmer, ride on to the fishing village and coconut forest of Bay Mau, and row a basket boat between the palms. Lunch is cooked with a local family, and you return to your hotel in the mid-afternoon.", "Bạn làm vườn cùng một người nông dân, đạp tiếp đến làng chài và rừng dừa Bảy Mẫu, rồi chèo thuyền thúng giữa những hàng dừa nước. Bữa trưa được nấu cùng một gia đình địa phương và bạn về khách sạn vào giữa buổi chiều."),
+    ],
+    highlights: [
+      loc("Cycling through rice fields and country lanes", "Đạp xe qua cánh đồng lúa và đường quê"),
+      loc("Gardening with a farmer in Tra Que village", "Làm vườn cùng nông dân ở làng rau Trà Quế"),
+      loc("Basket boat in the Bay Mau coconut forest", "Thuyền thúng trong rừng dừa Bảy Mẫu"),
+      loc("Herbal foot bath", "Ngâm chân thảo dược"),
+      loc("Lunch cooked with a local family", "Bữa trưa nấu cùng gia đình địa phương"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Cycling to Tra Que vegetable village", "Đạp xe đến làng rau Trà Quế"),
+        description: loc("Your guide meets you in your hotel lobby at 08:30 and fits your bicycle. Cycle out through the rice fields to Tra Que, where you walk through the gardens and help the farmer water, sow and tend the herbs.", "Hướng dẫn viên gặp bạn tại sảnh khách sạn lúc 08:30 và chỉnh xe đạp cho bạn. Đạp xe qua cánh đồng lúa đến Trà Quế, đi dạo qua các vườn rau và giúp người nông dân tưới nước, gieo hạt và chăm sóc rau thơm."),
+        activityLine: loc("Pick-up 08:30 · Cycling · Garden work", "Đón khách 08:30 · Đạp xe · Làm vườn"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Bay Mau coconut forest and lunch (Lunch)", "Rừng dừa Bảy Mẫu và bữa trưa (Bữa trưa)"),
+        description: loc("Continue to the fishing village and the Bay Mau coconut forest. Row a basket boat among the palms, enjoy a herbal foot bath, and prepare lunch together with a local family.", "Tiếp tục đến làng chài và rừng dừa Bảy Mẫu. Chèo thuyền thúng giữa những hàng dừa nước, ngâm chân thảo dược và cùng chuẩn bị bữa trưa với một gia đình địa phương."),
+        activityLine: loc("Basket boat · Foot bath · Lunch", "Thuyền thúng · Ngâm chân · Ăn trưa"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Rest and return to Hoi An", "Nghỉ ngơi và trở về Hội An"),
+        description: loc("After lunch, take a short rest. A car takes you back to your hotel at around 15:30, and the rest of the day is yours.", "Sau bữa trưa, bạn nghỉ ngơi một chút. Xe đưa bạn về khách sạn khoảng 15:30, phần còn lại của ngày là của bạn."),
+        activityLine: loc("Back at the hotel around 15:30", "Về khách sạn khoảng 15:30"),
+      },
+    ],
+    includes: [
+      loc("Bicycle and helmet", "Xe đạp và mũ bảo hiểm"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Basket boat ride and herbal foot bath", "Thuyền thúng và ngâm chân thảo dược"),
+      loc("Lunch with a local family", "Bữa trưa cùng gia đình địa phương"),
+      loc("Car transfer back to the hotel", "Xe đưa về khách sạn"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Entrance fees outside the program", "Vé tham quan ngoài chương trình"),
+    ],
   },
   {
     slug: "hoi-an-cooking-class-half-day",
-    title: loc("Hoi An Cooking Class (Half Day)", "Lớp Học Nấu Ăn Hội An (Nửa Ngày)"),
+    title: loc("Hoi An Cooking Experience", "Trải Nghiệm Nấu Ăn Hội An"),
+    subtitle: loc("Hoi An cooking class half day", "Lớp học nấu ăn Hội An nửa ngày"),
     location: loc("Hoi An, Vietnam", "Hội An, Việt Nam"),
     category: loc("Culinary", "Ẩm thực"),
     country: "vietnam",
@@ -977,15 +1359,57 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("Shop in the market, cruise to a cooking school by the river and eat the dishes you cook, all before the early afternoon.", "Đi chợ, đi thuyền đến trường nấu ăn bên sông và thưởng thức những món bạn tự nấu, tất cả trước đầu giờ chiều."),
+    description: [
+      loc("The morning starts at the market, where your guide explains the herbs, noodles and river fish that make up Hoi An's cooking. You buy a few ingredients and talk to the sellers.", "Buổi sáng bắt đầu ở chợ, nơi hướng dẫn viên giải thích các loại rau thơm, mì và cá sông làm nên món ăn Hội An. Bạn mua vài nguyên liệu và trò chuyện với người bán."),
+      loc("A short boat ride takes you to a cooking school on the river. After a walk through the herb garden, the chefs show each dish and you cook it yourself, then sit down to eat what you made.", "Một chuyến thuyền ngắn đưa bạn đến trường nấu ăn bên sông. Sau khi dạo qua vườn rau thơm, các đầu bếp trình diễn từng món và bạn tự nấu, rồi ngồi xuống thưởng thức thành quả."),
+    ],
+    highlights: [
+      loc("Morning visit to Hoi An's market", "Tham quan chợ Hội An buổi sáng"),
+      loc("Boat trip along the river to the cooking school", "Đi thuyền dọc sông đến trường nấu ăn"),
+      loc("Herb garden walk", "Dạo vườn rau thơm"),
+      loc("Two-hour hands-on cooking lesson", "Lớp học nấu ăn thực hành hai giờ"),
+      loc("Lunch of the dishes you cooked", "Bữa trưa với các món bạn tự nấu"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Welcome drink and the market", "Nước chào mừng và chợ"),
+        description: loc("Meet your host at 08:15 in the old town for a welcome drink. Walk through the colourful market, learn the ingredients and talk with the vendors.", "Gặp người hướng dẫn lúc 08:15 tại phố cổ để dùng nước chào mừng. Đi qua khu chợ nhiều màu sắc, tìm hiểu nguyên liệu và trò chuyện với người bán."),
+        activityLine: loc("Meet 08:15 · Market visit", "Gặp lúc 08:15 · Đi chợ"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("River boat and the cooking lesson", "Thuyền sông và lớp nấu ăn"),
+        description: loc("Cruise along the river for about 25 minutes to the cooking school. Walk through the herb garden, then cook for around two hours, with the chef demonstrating each dish first.", "Đi thuyền dọc sông khoảng 25 phút đến trường nấu ăn. Dạo qua vườn rau thơm, rồi nấu khoảng hai giờ, với đầu bếp trình diễn từng món trước."),
+        activityLine: loc("River boat · Cooking lesson", "Thuyền sông · Lớp nấu ăn"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Lunch and return (Lunch)", "Bữa trưa và trở về (Bữa trưa)"),
+        description: loc("Sit down to the dishes you cooked, such as fresh rice-paper rolls, Hoi An pancakes and Quang noodles. The class finishes around 13:00 and you return to the old town.", "Ngồi xuống thưởng thức những món bạn đã nấu, như gỏi cuốn, bánh xèo Hội An và mì Quảng. Lớp học kết thúc khoảng 13:00 và bạn trở về phố cổ."),
+        activityLine: loc("Lunch · Finish around 13:00", "Ăn trưa · Kết thúc khoảng 13:00"),
+      },
+    ],
+    includes: [
+      loc("English-speaking host and instructor", "Người hướng dẫn và đầu bếp nói tiếng Anh"),
+      loc("Market visit and river boat", "Đi chợ và thuyền trên sông"),
+      loc("Ingredients and recipe notes", "Nguyên liệu và công thức"),
+      loc("Lunch of the dishes you cook", "Bữa trưa với các món bạn nấu"),
+      loc("Welcome drink", "Nước chào mừng"),
+    ],
+    excludes: [
+      loc("Hotel pick-up (on request)", "Đón tại khách sạn (theo yêu cầu)"),
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
   },
   {
     slug: "mekong-delta-1-day-tour",
-    title: loc("Mekong Delta 1 Day Tour", "Đồng Bằng Sông Cửu Long 1 Ngày"),
-    location: loc("Mekong Delta, Vietnam", "Đồng Bằng Sông Cửu Long, Việt Nam"),
+    title: loc("Mekong River Life", "Cuộc Sống Sông Mekong"),
+    subtitle: loc("Mekong Delta day tour (group or private)", "Tour trong ngày Đồng bằng sông Cửu Long (ghép đoàn hoặc riêng)"),
+    location: loc("Ben Tre, Mekong Delta, Vietnam", "Bến Tre, Đồng bằng sông Cửu Long, Việt Nam"),
     category: loc("Nature", "Thiên nhiên"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -995,14 +1419,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private or shared group", "Nhóm riêng hoặc ghép đoàn"),
     gradient: "gradient-snow",
     tourType: loc("Private or group tour", "Tour riêng hoặc tour ghép đoàn"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A day on the water in the Mekong Delta: canals, coconut workshops, village lanes and a sampan under the coconut palms, from Saigon.", "Một ngày trên sông nước miền Tây: kênh rạch, xưởng dừa, đường làng và chuyến xuồng dưới tán dừa nước, khởi hành từ Sài Gòn."),
+    description: [
+      loc("The Mekong Delta is only a morning's drive from Saigon, but the pace is a world away. At Ben Tre, the province known for coconuts, you leave the road behind and travel by small boat along the canals.", "Đồng bằng sông Cửu Long chỉ cách Sài Gòn một buổi sáng đi xe, nhưng nhịp sống hoàn toàn khác. Ở Bến Tre, vùng đất của dừa, bạn rời đường bộ và đi thuyền nhỏ dọc các con kênh."),
+      loc("You see how bricks, coconut products and woven mats are made, walk along village lanes with a local guide and taste tropical fruit. Lunch is at a riverside restaurant, and a sampan trip along the narrow coconut canals finishes the day.", "Bạn xem cách làm gạch, các sản phẩm từ dừa và chiếu dệt, đi dạo trên đường làng cùng hướng dẫn viên và nếm trái cây nhiệt đới. Bữa trưa ở nhà hàng ven sông, và chuyến xuồng trên những con kênh dừa nước hẹp kết thúc ngày."),
+    ],
+    highlights: [
+      loc("Boat trip along the Mekong canals", "Đi thuyền trên các kênh miền Tây"),
+      loc("Coconut, brick and mat-weaving workshops", "Xưởng dừa, gạch và dệt chiếu"),
+      loc("Village walk and tropical fruit tasting", "Dạo làng và nếm trái cây nhiệt đới"),
+      loc("Xe loi ride or cycling under the palms", "Đi xe lôi hoặc đạp xe dưới hàng dừa"),
+      loc("Sampan trip through the coconut canals", "Đi xuồng qua kênh dừa nước"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Saigon to Ben Tre", "Sài Gòn đến Bến Tre"),
+        description: loc("Your guide picks you up in Saigon after breakfast and drives south to Ben Tre (about 2.5 hours). Board a boat along the river to visit a brick kiln, a coconut workshop and a mat-weaving house.", "Hướng dẫn viên đón bạn ở Sài Gòn sau bữa sáng và đi về phía nam đến Bến Tre (khoảng 2,5 giờ). Lên thuyền dọc sông để tham quan lò gạch, xưởng dừa và nhà dệt chiếu."),
+        activityLine: loc("Pick-up after breakfast · River boat", "Đón sau bữa sáng · Thuyền trên sông"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Village walk and lunch (Lunch)", "Dạo làng và bữa trưa (Bữa trưa)"),
+        description: loc("Walk through a quiet village, taste fresh fruit, and explore by xe loi or bicycle under rows of coconut palms. Lunch is served at a riverside restaurant.", "Đi dạo qua một ngôi làng yên tĩnh, nếm trái cây tươi và khám phá bằng xe lôi hoặc xe đạp dưới những hàng dừa. Bữa trưa tại một nhà hàng ven sông."),
+        activityLine: loc("Village walk · Lunch by the river", "Dạo làng · Ăn trưa ven sông"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Sampan and the return to Saigon", "Xuồng và trở về Sài Gòn"),
+        description: loc("Row a sampan along the narrow coconut canals, then take the boat back to the pier. Drive back to Saigon and arrive in the early evening.", "Chèo xuồng dọc các kênh dừa nước hẹp, rồi đi thuyền về bến. Xe đưa bạn trở lại Sài Gòn, đến nơi vào đầu giờ tối."),
+        activityLine: loc("Sampan · Return to Saigon", "Xuồng · Về Sài Gòn"),
+      },
+    ],
+    includes: [
+      loc("Transfer by air-conditioned vehicle from Saigon", "Xe máy lạnh đưa đón từ Sài Gòn"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Boat and sampan trips", "Thuyền và xuồng"),
+      loc("Lunch at a riverside restaurant", "Bữa trưa tại nhà hàng ven sông"),
+      loc("Entrance fees and fruit tasting", "Vé tham quan và nếm trái cây"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Hotel pick-up outside central districts (on request)", "Đón khách sạn ngoài khu trung tâm (theo yêu cầu)"),
+    ],
   },
   {
     slug: "ho-chi-minh-city-tour-1-day",
-    title: loc("Ho Chi Minh City Tour (1 Day)", "Tham Quan Thành Phố Hồ Chí Minh 1 Ngày"),
+    title: loc("Saigon City Discovery", "Khám Phá Sài Gòn"),
+    subtitle: loc("Ho Chi Minh City tour", "Tour thành phố Hồ Chí Minh"),
     location: loc("Ho Chi Minh City, Vietnam", "TP. Hồ Chí Minh, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
@@ -1013,15 +1479,57 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("From the Reunification Palace and French colonial landmarks to Cholon's temples, a full day through Saigon's past and present.", "Từ Dinh Độc Lập và các công trình thời Pháp đến những ngôi chùa ở Chợ Lớn, một ngày trọn vẹn qua quá khứ và hiện tại của Sài Gòn."),
+    description: [
+      loc("Saigon is fast, loud and layered. The morning covers the main historic sights: the Reunification Palace, the War Remnants Museum, the red-brick Notre-Dame Cathedral and the Central Post Office.", "Sài Gòn nhanh, ồn ào và nhiều lớp. Buổi sáng đi qua các di tích lịch sử chính: Dinh Độc Lập, Bảo tàng Chứng tích Chiến tranh, Nhà thờ Đức Bà gạch đỏ và Bưu điện Trung tâm."),
+      loc("After lunch you head east to Giac Lam, the oldest pagoda in the city, and then to Cholon, the Chinese quarter, to visit Thien Hau Temple. The day ends at Ben Thanh Market in the city centre.", "Sau bữa trưa, bạn đi về phía đông đến chùa Giác Lâm, ngôi chùa cổ nhất thành phố, rồi sang Chợ Lớn, khu người Hoa, thăm chùa Bà Thiên Hậu. Ngày kết thúc ở chợ Bến Thành giữa trung tâm."),
+    ],
+    highlights: [
+      loc("Reunification Palace", "Dinh Độc Lập"),
+      loc("War Remnants Museum", "Bảo tàng Chứng tích Chiến tranh"),
+      loc("Notre-Dame Cathedral and the Central Post Office", "Nhà thờ Đức Bà và Bưu điện Trung tâm"),
+      loc("Giac Lam Pagoda and Thien Hau Temple in Cholon", "Chùa Giác Lâm và chùa Bà Thiên Hậu ở Chợ Lớn"),
+      loc("Ben Thanh Market", "Chợ Bến Thành"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Reunification Palace and the colonial centre", "Dinh Độc Lập và trung tâm thời Pháp"),
+        description: loc("Your guide and driver pick you up at your hotel at 08:00. Start at the Reunification Palace, visit the War Remnants Museum, then stop at Notre-Dame Cathedral and the Central Post Office.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn lúc 08:00. Bắt đầu ở Dinh Độc Lập, thăm Bảo tàng Chứng tích Chiến tranh, rồi dừng ở Nhà thờ Đức Bà và Bưu điện Trung tâm."),
+        activityLine: loc("Pick-up 08:00 · Palace and museum", "Đón khách 08:00 · Dinh Độc Lập và bảo tàng"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch in the city (Lunch)", "Bữa trưa trong thành phố (Bữa trưa)"),
+        description: loc("Lunch is served at a local restaurant, followed by a short rest before the afternoon.", "Bữa trưa tại một nhà hàng địa phương, sau đó nghỉ ngắn trước buổi chiều."),
+        activityLine: loc("Lunch at a local restaurant", "Ăn trưa tại nhà hàng địa phương"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Giac Lam, Cholon and Ben Thanh Market", "Giác Lâm, Chợ Lớn và chợ Bến Thành"),
+        description: loc("Visit Giac Lam Pagoda, built in 1774, then go on to the Cholon quarter and Thien Hau Temple. End at Ben Thanh Market, then return to your hotel.", "Thăm chùa Giác Lâm, xây năm 1774, rồi đến khu Chợ Lớn và chùa Bà Thiên Hậu. Kết thúc ở chợ Bến Thành, sau đó về khách sạn."),
+        activityLine: loc("Giac Lam · Cholon · Ben Thanh Market", "Giác Lâm · Chợ Lớn · Chợ Bến Thành"),
+      },
+    ],
+    includes: [
+      loc("Private air-conditioned vehicle all day", "Xe riêng có máy lạnh cả ngày"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Bottled water", "Nước suối"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Shopping", "Mua sắm"),
+    ],
   },
   {
     slug: "ho-chi-minh-cu-chi-tunnels-full-day",
-    title: loc("Ho Chi Minh City and Cu Chi Tunnels Full-Day", "TP. Hồ Chí Minh và Địa Đạo Củ Chi Trọn Ngày"),
-    location: loc("Ho Chi Minh City, Vietnam", "TP. Hồ Chí Minh, Việt Nam"),
+    title: loc("Cu Chi Tunnels", "Địa Đạo Củ Chi"),
+    subtitle: loc("Ho Chi Minh City & Cu Chi Tunnels", "TP. Hồ Chí Minh & Địa đạo Củ Chi"),
+    location: loc("Cu Chi & Ho Chi Minh City, Vietnam", "Củ Chi & TP. Hồ Chí Minh, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -1031,15 +1539,57 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("The Cu Chi Tunnels in the morning, then Saigon's main landmarks in the afternoon, finishing at Ben Thanh Market.", "Địa đạo Củ Chi vào buổi sáng, rồi những địa danh chính của Sài Gòn vào buổi chiều, kết thúc ở chợ Bến Thành."),
+    description: [
+      loc("The Cu Chi Tunnels are a network of narrow underground passages built during the war, with living quarters, kitchens and field hospitals hidden below the forest. You watch a short film, crawl through a section of tunnel and see the traps and bomb craters above ground.", "Địa đạo Củ Chi là mạng lưới đường hầm hẹp được đào trong chiến tranh, có nơi ở, bếp và bệnh xá dã chiến ẩn dưới rừng. Bạn xem một đoạn phim ngắn, chui qua một đoạn hầm và xem các bẫy cùng hố bom trên mặt đất."),
+      loc("You are back in Saigon by about 14:00, with the afternoon given to Notre-Dame Cathedral, the Central Post Office and the Reunification Palace, then free time at Ben Thanh Market. It is a long day, but it covers both the war story and the city itself.", "Bạn về lại Sài Gòn khoảng 14:00, buổi chiều dành cho Nhà thờ Đức Bà, Bưu điện Trung tâm và Dinh Độc Lập, rồi có thời gian tự do ở chợ Bến Thành. Đây là ngày dài nhưng bao gồm cả câu chuyện chiến tranh lẫn thành phố."),
+    ],
+    highlights: [
+      loc("Cu Chi Tunnels with a short introductory film", "Địa đạo Củ Chi và phim giới thiệu ngắn"),
+      loc("Crawl through a tunnel section", "Chui qua một đoạn địa đạo"),
+      loc("Notre-Dame Cathedral and the Central Post Office", "Nhà thờ Đức Bà và Bưu điện Trung tâm"),
+      loc("Reunification Palace", "Dinh Độc Lập"),
+      loc("Ben Thanh Market", "Chợ Bến Thành"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Saigon to the Cu Chi Tunnels", "Sài Gòn đến Địa đạo Củ Chi"),
+        description: loc("Your guide and driver pick you up at 08:30 and drive to Cu Chi (about 1.5 hours). Watch the introductory film, then spend about an hour exploring the tunnels, the traps and the bomb craters.", "Hướng dẫn viên và tài xế đón bạn lúc 08:30 và đi Củ Chi (khoảng 1,5 giờ). Xem phim giới thiệu, rồi dành khoảng một giờ khám phá các đường hầm, bẫy và hố bom."),
+        activityLine: loc("Pick-up 08:30 · Cu Chi Tunnels", "Đón khách 08:30 · Địa đạo Củ Chi"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch and the return (Lunch)", "Bữa trưa và trở về (Bữa trưa)"),
+        description: loc("Lunch is served at a local restaurant near the site. Drive back to Saigon and arrive around 14:00.", "Bữa trưa tại một nhà hàng địa phương gần khu di tích. Xe đưa bạn về Sài Gòn, đến nơi khoảng 14:00."),
+        activityLine: loc("Lunch · Back in Saigon around 14:00", "Ăn trưa · Về Sài Gòn khoảng 14:00"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Colonial landmarks and Ben Thanh Market", "Địa danh thời Pháp và chợ Bến Thành"),
+        description: loc("Visit Notre-Dame Cathedral, the Central Post Office and the Reunification Palace. Finish at Ben Thanh Market, with time to look around, then return to your hotel.", "Thăm Nhà thờ Đức Bà, Bưu điện Trung tâm và Dinh Độc Lập. Kết thúc ở chợ Bến Thành, có thời gian dạo xem, rồi về khách sạn."),
+        activityLine: loc("Notre-Dame · Post Office · Palace · Ben Thanh", "Đức Bà · Bưu điện · Dinh Độc Lập · Bến Thành"),
+      },
+    ],
+    includes: [
+      loc("Private air-conditioned vehicle all day", "Xe riêng có máy lạnh cả ngày"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Bottled water", "Nước suối"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Shooting range at Cu Chi (optional)", "Trường bắn ở Củ Chi (tùy chọn)"),
+    ],
   },
   {
     slug: "cao-dai-temple-cu-chi-tunnels-day-tour",
-    title: loc("Cao Dai Temple and Cu Chi Tunnels Day Tour", "Tòa Thánh Cao Đài và Địa Đạo Củ Chi"),
-    location: loc("Tay Ninh, Vietnam", "Tây Ninh, Việt Nam"),
+    title: loc("Cu Chi & Cao Dai", "Củ Chi & Cao Đài"),
+    subtitle: loc("Cao Dai Temple & Cu Chi Tunnels", "Thánh thất Cao Đài & Địa đạo Củ Chi"),
+    location: loc("Tay Ninh & Cu Chi, Vietnam", "Tây Ninh & Củ Chi, Việt Nam"),
     category: loc("Cultural", "Văn hóa"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -1049,15 +1599,57 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("The colourful Cao Dai Holy See in Tay Ninh and the underground tunnels of Cu Chi, from Saigon in one day.", "Tòa Thánh Cao Đài nhiều màu sắc ở Tây Ninh và những đường hầm Củ Chi, trong một ngày từ Sài Gòn."),
+    description: [
+      loc("Cao Dai is a religion born in Vietnam that draws on Buddhism, Taoism, Confucianism and Christianity. Its Holy See in Tay Ninh is a bright, ornate building, and visitors can watch the midday ceremony from the upper gallery.", "Đạo Cao Đài ra đời tại Việt Nam, kết hợp Phật giáo, Lão giáo, Nho giáo và Thiên Chúa giáo. Tòa Thánh ở Tây Ninh là công trình rực rỡ, nhiều chi tiết, và du khách có thể xem lễ buổi trưa từ tầng lầu."),
+      loc("In the afternoon you drive on to the Cu Chi Tunnels, watch a short film and explore the tunnels where soldiers lived and worked underground. You are back in Saigon in the early evening.", "Buổi chiều, xe đi tiếp đến Địa đạo Củ Chi, xem phim ngắn và khám phá các đường hầm nơi người lính từng sống và làm việc dưới lòng đất. Bạn về Sài Gòn vào đầu giờ tối."),
+    ],
+    highlights: [
+      loc("Cao Dai Holy See in Tay Ninh", "Tòa Thánh Cao Đài ở Tây Ninh"),
+      loc("The midday Cao Dai ceremony", "Lễ cúng buổi trưa của đạo Cao Đài"),
+      loc("Cu Chi Tunnels with a short introductory film", "Địa đạo Củ Chi và phim giới thiệu ngắn"),
+      loc("Lunch in Tay Ninh", "Bữa trưa tại Tây Ninh"),
+      loc("Private guide and driver from Saigon", "Hướng dẫn viên và tài xế riêng từ Sài Gòn"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Saigon to Tay Ninh and the Cao Dai Holy See", "Sài Gòn đến Tây Ninh và Tòa Thánh Cao Đài"),
+        description: loc("Your guide and driver pick you up at your hotel at 08:00 and drive to Tay Ninh (about 2 hours). Visit the Holy See and learn about the Cao Dai faith, then watch the noon ceremony from the gallery.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn lúc 08:00 và đi Tây Ninh (khoảng 2 giờ). Thăm Tòa Thánh và tìm hiểu về đạo Cao Đài, rồi xem lễ buổi trưa từ tầng lầu."),
+        activityLine: loc("Pick-up 08:00 · Holy See · Noon ceremony", "Đón khách 08:00 · Tòa Thánh · Lễ buổi trưa"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch in Tay Ninh (Lunch)", "Bữa trưa tại Tây Ninh (Bữa trưa)"),
+        description: loc("Lunch is served at a local restaurant in Tay Ninh before you drive on to Cu Chi.", "Bữa trưa tại một nhà hàng địa phương ở Tây Ninh trước khi đi tiếp đến Củ Chi."),
+        activityLine: loc("Lunch at a local restaurant", "Ăn trưa tại nhà hàng địa phương"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Cu Chi Tunnels and the return", "Địa đạo Củ Chi và hành trình về"),
+        description: loc("Watch the short introductory film, then explore the tunnels where supplies were moved and the wounded were treated. Drive back to Saigon and arrive at your hotel in the early evening.", "Xem phim giới thiệu ngắn, rồi khám phá các đường hầm nơi vận chuyển nhu yếu phẩm và chữa trị thương binh. Xe đưa bạn về Sài Gòn, đến khách sạn vào đầu giờ tối."),
+        activityLine: loc("Cu Chi Tunnels · Return to Saigon", "Địa đạo Củ Chi · Về Sài Gòn"),
+      },
+    ],
+    includes: [
+      loc("Private air-conditioned vehicle all day", "Xe riêng có máy lạnh cả ngày"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Bottled water", "Nước suối"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Shooting range at Cu Chi (optional)", "Trường bắn ở Củ Chi (tùy chọn)"),
+    ],
   },
   {
     slug: "can-gio-ecological-full-day-tour",
-    title: loc("Can Gio Ecological Full-Day Tour", "Rừng Ngập Mặn Cần Giờ Trọn Ngày"),
-    location: loc("Can Gio, Vietnam", "Cần Giờ, Việt Nam"),
+    title: loc("Can Gio Mangroves", "Rừng Ngập Mặn Cần Giờ"),
+    subtitle: loc("Can Gio ecological full day", "Tour sinh thái Cần Giờ cả ngày"),
+    location: loc("Can Gio, Ho Chi Minh City, Vietnam", "Cần Giờ, TP. Hồ Chí Minh, Việt Nam"),
     category: loc("Nature", "Thiên nhiên"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -1067,14 +1659,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A day in the Can Gio mangrove forest: a canoe ride, Monkey Island, the Vam Sat forest, a bat swamp and a bird sanctuary.", "Một ngày trong rừng ngập mặn Cần Giờ: đi ca nô, đảo Khỉ, rừng Vàm Sát, đầm dơi và vườn chim."),
+    description: [
+      loc("Can Gio is Saigon's green lung, a biosphere reserve of mangrove forest only about two hours from the city. It is the easiest way to get out of the traffic and see a very different side of southern Vietnam.", "Cần Giờ là lá phổi xanh của Sài Gòn, một khu dự trữ sinh quyển rừng ngập mặn chỉ cách thành phố khoảng hai giờ. Đây là cách dễ nhất để thoát khỏi dòng xe cộ và thấy một gương mặt rất khác của miền Nam."),
+      loc("You travel by canoe to Vam Sat and Monkey Island, walk along the mangrove trail to a viewing tower, and continue by boat to a bat swamp and a bird sanctuary where storks and herons nest. You return to Saigon in the late afternoon.", "Bạn đi ca nô đến Vàm Sát và đảo Khỉ, đi bộ dọc đường mòn rừng ngập mặn đến tháp ngắm cảnh, rồi tiếp tục bằng thuyền đến đầm dơi và vườn chim nơi cò và diệc làm tổ. Bạn trở về Sài Gòn vào cuối buổi chiều."),
+    ],
+    highlights: [
+      loc("Canoe ride to Vam Sat", "Đi ca nô đến Vàm Sát"),
+      loc("Monkey Island", "Đảo Khỉ"),
+      loc("Mangrove trail and viewing tower", "Đường mòn rừng ngập mặn và tháp ngắm cảnh"),
+      loc("Bat swamp and crab pond", "Đầm dơi và ao cua"),
+      loc("Bird sanctuary", "Vườn chim"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Saigon to Can Gio and Monkey Island", "Sài Gòn đến Cần Giờ và đảo Khỉ"),
+        description: loc("Your guide and driver pick you up in the morning and drive to Can Gio. Board a canoe at Dan Xay Bridge for Vam Sat and Monkey Island, with a stop at a crocodile farm.", "Hướng dẫn viên và tài xế đón bạn vào buổi sáng và đi Cần Giờ. Lên ca nô tại cầu Dần Xây để đến Vàm Sát và đảo Khỉ, có dừng ở trại cá sấu."),
+        activityLine: loc("Pick-up in the morning · Canoe", "Đón khách buổi sáng · Ca nô"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("The mangrove trail and lunch (Lunch)", "Đường mòn rừng ngập mặn và bữa trưa (Bữa trưa)"),
+        description: loc("Walk the trail through the Vam Sat mangrove forest and climb the viewing tower for the view over the canopy. Lunch is served at a local restaurant.", "Đi bộ trên đường mòn trong rừng ngập mặn Vàm Sát và leo tháp ngắm cảnh nhìn toàn cảnh tán rừng. Bữa trưa tại một nhà hàng địa phương."),
+        activityLine: loc("Mangrove trail · Lunch", "Đường mòn ngập mặn · Ăn trưa"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Bat swamp, bird sanctuary and the return", "Đầm dơi, vườn chim và hành trình về"),
+        description: loc("Continue by boat to the bat swamp and try crab angling at the pond. Stop at the bird sanctuary, then drive back to Saigon and arrive around 16:00-17:00.", "Tiếp tục bằng thuyền đến đầm dơi và thử câu cua ở ao. Dừng ở vườn chim, rồi xe đưa bạn về Sài Gòn, đến nơi khoảng 16:00-17:00."),
+        activityLine: loc("Bat swamp · Bird sanctuary", "Đầm dơi · Vườn chim"),
+      },
+    ],
+    includes: [
+      loc("Private air-conditioned vehicle from Saigon", "Xe riêng có máy lạnh từ Sài Gòn"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Canoe and boat trips", "Ca nô và thuyền"),
+      loc("Lunch at a local restaurant", "Bữa trưa tại nhà hàng địa phương"),
+      loc("Entrance fees", "Vé tham quan"),
+    ],
+    excludes: [
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Optional activities at the crocodile farm", "Các hoạt động tùy chọn ở trại cá sấu"),
+    ],
   },
   {
     slug: "ho-chi-minh-motorbike-tour",
-    title: loc("Ho Chi Minh City Motorbike Tour", "Tour Xe Máy TP. Hồ Chí Minh"),
+    title: loc("Saigon by Motorbike", "Sài Gòn bằng Xe Máy"),
+    subtitle: loc("Ho Chi Minh motorbike tour", "Tour xe máy Sài Gòn"),
     location: loc("Ho Chi Minh City, Vietnam", "TP. Hồ Chí Minh, Việt Nam"),
     category: loc("Adventure", "Mạo hiểm"),
     country: "vietnam",
@@ -1085,15 +1719,56 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("An evening on the back of a motorbike through Saigon's streets, with five food stops from pancakes to crab noodle soup.", "Một buổi tối ngồi sau xe máy qua các con phố Sài Gòn, với năm điểm dừng ẩm thực từ bánh xèo đến bánh canh ghẹ."),
+    description: [
+      loc("Saigon at night is best seen at street level. Your guide and rider collect you from your hotel in the early evening and ride you into the busiest part of the day, when the whole city seems to be out on two wheels.", "Sài Gòn về đêm đẹp nhất khi nhìn ở tầm mặt phố. Hướng dẫn viên và tài xế đón bạn từ khách sạn vào đầu giờ tối và đưa bạn vào giờ cao điểm nhất, khi cả thành phố như đang ra đường bằng hai bánh."),
+      loc("At each stop you eat something different: steamed rice pancakes, grilled meat at the table, crab noodle soup, and a pancake you make yourself. The evening ends with dessert, and you are dropped at your hotel.", "Ở mỗi điểm dừng, bạn ăn một món khác nhau: bánh ướt, thịt nướng tại bàn, bánh canh ghẹ và một chiếc bánh xèo tự làm. Buổi tối kết thúc với món tráng miệng và bạn được đưa về khách sạn."),
+    ],
+    highlights: [
+      loc("Riding pillion through Saigon at rush hour", "Ngồi sau xe máy qua Sài Gòn giờ cao điểm"),
+      loc("Banh uot, made fresh with your guide", "Bánh ướt làm tươi cùng hướng dẫn viên"),
+      loc("Grilled meat at a local barbecue", "Thịt nướng tại quán địa phương"),
+      loc("Crab noodle soup and a pancake you make yourself", "Bánh canh ghẹ và bánh xèo tự làm"),
+      loc("Dessert to finish", "Món tráng miệng kết thúc"),
+    ],
+    itinerary: [
+      {
+        day: loc("Evening", "Buổi tối"),
+        title: loc("Pick-up, briefing and the first stops", "Đón khách, hướng dẫn và các điểm đầu"),
+        description: loc("Your guide and riders collect you at your hotel at around 18:00 and give you a short safety briefing. Ride to District 3 for banh uot, then on to a local barbecue in District 10, where you grill at the table.", "Hướng dẫn viên và tài xế đón bạn tại khách sạn khoảng 18:00 và hướng dẫn an toàn ngắn. Đến Quận 3 ăn bánh ướt, rồi sang một quán nướng địa phương ở Quận 10, nơi bạn tự nướng tại bàn."),
+        activityLine: loc("Pick-up around 18:00 · Banh uot · Barbecue", "Đón khách khoảng 18:00 · Bánh ướt · Đồ nướng"),
+      },
+      {
+        day: loc("Night", "Buổi đêm"),
+        title: loc("Crab noodle soup and banh xeo (Dinner)", "Bánh canh ghẹ và bánh xèo (Bữa tối)"),
+        description: loc("Stop for banh canh ghe, a thick soup of tapioca noodles and crab. At the next stop, make your own banh xeo, with a small food challenge for those who like it.", "Dừng ăn bánh canh ghẹ, món súp sệt với sợi bánh canh và ghẹ. Ở điểm tiếp theo, bạn tự làm bánh xèo, kèm một thử thách ẩm thực nhỏ cho ai thích."),
+        activityLine: loc("Banh canh ghe · Banh xeo", "Bánh canh ghẹ · Bánh xèo"),
+      },
+      {
+        day: loc("Late evening", "Cuối buổi tối"),
+        title: loc("Dessert and the ride back", "Tráng miệng và chạy về"),
+        description: loc("Finish with dessert, such as tropical fruit or sticky rice with mango and ice cream. Your rider takes you back to your hotel, around 21:30.", "Kết thúc với món tráng miệng như trái cây nhiệt đới hoặc xôi xoài với kem. Tài xế đưa bạn về khách sạn, khoảng 21:30."),
+        activityLine: loc("Dessert · Back at the hotel", "Tráng miệng · Về khách sạn"),
+      },
+    ],
+    includes: [
+      loc("Motorbike with rider for each guest", "Xe máy kèm tài xế cho mỗi khách"),
+      loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
+      loc("Helmet and safety briefing", "Mũ bảo hiểm và hướng dẫn an toàn"),
+      loc("All food at the five stops", "Toàn bộ món ăn ở năm điểm dừng"),
+      loc("Hotel pick-up and drop-off (central districts)", "Đón và trả tại khách sạn (các quận trung tâm)"),
+    ],
+    excludes: [
+      loc("Alcoholic drinks", "Đồ uống có cồn"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Extra food and drinks", "Món ăn và đồ uống thêm"),
+    ],
   },
   {
     slug: "nha-trang-cruise-sic-tour",
     title: loc("Discover Nha Trang with Cruise", "Khám Phá Nha Trang Bằng Du Thuyền"),
-    location: loc("Nha Trang, Vietnam", "Nha Trang, Việt Nam"),
+    location: loc("Nha Trang Bay, Vietnam", "Vịnh Nha Trang, Việt Nam"),
     category: loc("Coastal", "Ven biển"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -1103,15 +1778,56 @@ export const tours: Tour[] = [
     groupSize: loc("Small shared group", "Nhóm nhỏ ghép đoàn"),
     gradient: "gradient-snow",
     tourType: loc("SIC tour", "Tour ghép đoàn (SIC)"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A day on a wooden junk around the islands of Nha Trang Bay, with swimming, snorkelling, a fishing village and lunch on board.", "Một ngày trên du thuyền gỗ quanh các đảo vịnh Nha Trang, với bơi lội, lặn ngắm san hô, làng chài và bữa trưa trên tàu."),
+    description: [
+      loc("Nha Trang Bay has some of the clearest water on Vietnam's coast, and a junk is the most relaxed way to see it. This is a shared (SIC) cruise, so the price is lower and the day is easy to book.", "Vịnh Nha Trang có làn nước trong bậc nhất bờ biển Việt Nam, và đi du thuyền là cách thư giãn nhất để ngắm. Đây là tour ghép đoàn (SIC), nên giá thấp hơn và dễ đặt."),
+      loc("You visit Mieu Island and its fishing village, swim and snorkel near Tam, Mot and Mun islands, and anchor for lunch near Tre Island. The afternoon is for the beach and the water, and the boat returns past the Vinpearl resort.", "Bạn thăm đảo Miếu và làng chài, bơi và lặn ngắm san hô gần các đảo Tằm, Một và Mun, rồi neo ăn trưa gần đảo Tre. Buổi chiều dành cho bãi biển và làn nước, và tàu quay về ngang khu nghỉ dưỡng Vinpearl."),
+    ],
+    highlights: [
+      loc("Cruise on a wooden junk", "Du thuyền trên tàu gỗ"),
+      loc("Mieu Island and its fishing village", "Đảo Miếu và làng chài"),
+      loc("Swimming and snorkelling in the bay", "Bơi và lặn ngắm san hô trong vịnh"),
+      loc("Lunch on board", "Bữa trưa trên tàu"),
+      loc("Tru Beach and Tre Island", "Bãi Trũ và đảo Tre"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Board the junk and visit Mieu Island", "Lên tàu và thăm đảo Miếu"),
+        description: loc("You are picked up at your hotel at 08:30 and taken to Nha Trang port to board the junk, with a welcome drink and a briefing. Sail to Mieu Island to walk through the fishing village, then swim and snorkel near the islands.", "Bạn được đón tại khách sạn lúc 08:30 và đưa đến cảng Nha Trang để lên tàu, có nước chào mừng và phần hướng dẫn. Tàu đến đảo Miếu để đi dạo qua làng chài, rồi bơi và lặn ngắm san hô gần các đảo."),
+        activityLine: loc("Pick-up 08:30 · Mieu Island · Swimming", "Đón khách 08:30 · Đảo Miếu · Bơi lội"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Lunch on board (Lunch)", "Bữa trưa trên tàu (Bữa trưa)"),
+        description: loc("A set lunch is served on board while the junk anchors near Tre Island, in a calm lagoon with fish farms.", "Bữa trưa theo set menu được phục vụ trên tàu khi tàu neo gần đảo Tre, trong một vùng nước lặng có các bè cá."),
+        activityLine: loc("Set lunch on board", "Bữa trưa set menu trên tàu"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Tru Beach and the return", "Bãi Trũ và hành trình về"),
+        description: loc("Choose between a short walk across Tre Island or a coastal cruise, then relax on Tru Beach. The boat returns past Vinpearl and you are back at your hotel or the airport around 16:30.", "Chọn giữa đi bộ ngắn qua đảo Tre hoặc đi tàu dọc bờ, rồi thư giãn ở bãi Trũ. Tàu quay về ngang Vinpearl và bạn về khách sạn hoặc sân bay khoảng 16:30."),
+        activityLine: loc("Tru Beach · Back around 16:30", "Bãi Trũ · Về khoảng 16:30"),
+      },
+    ],
+    includes: [
+      loc("Hotel pick-up and drop-off in Nha Trang", "Đón và trả khách sạn tại Nha Trang"),
+      loc("Cruise on a wooden junk", "Du thuyền trên tàu gỗ"),
+      loc("Set lunch on board", "Bữa trưa set menu trên tàu"),
+      loc("English-speaking host", "Hướng dẫn viên tiếng Anh"),
+      loc("Welcome drink and entrance fees", "Nước chào mừng và vé tham quan"),
+    ],
+    excludes: [
+      loc("Scuba diving and other water sports", "Lặn bình khí và các môn thể thao nước"),
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
   },
   {
     slug: "nha-trang-island-private-tailored-tour",
     title: loc("Nha Trang Island Private and Tailored Tour", "Đảo Nha Trang - Tour Riêng Thiết Kế Theo Yêu Cầu"),
-    location: loc("Nha Trang, Vietnam", "Nha Trang, Việt Nam"),
+    location: loc("Nha Trang Bay, Vietnam", "Vịnh Nha Trang, Việt Nam"),
     category: loc("Coastal", "Ven biển"),
     country: "vietnam",
     serviceType: "tailor-made",
@@ -1121,10 +1837,51 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    summary: loc(
-      "Full itinerary details are being finalized -- enquire and our team will share the complete plan.",
-      "Chi tiết chương trình đang được hoàn thiện - liên hệ để được đội ngũ tư vấn gửi lịch trình đầy đủ."
-    ),
+    summary: loc("A private day among the islands of Nha Trang Bay: an aquarium, snorkelling at Mun Island, beach time and a fishing village, at your own pace.", "Một ngày riêng giữa các đảo vịnh Nha Trang: thủy cung, lặn ngắm san hô ở đảo Mun, thời gian ở bãi biển và làng chài, theo nhịp của riêng bạn."),
+    description: [
+      loc("This is a private version of the Nha Trang island day, so you decide how much time to spend on each stop. We can shift towards snorkelling, beach time or a slower lunch, depending on who is travelling.", "Đây là phiên bản riêng của chuyến đảo Nha Trang, nên bạn quyết định dành bao nhiêu thời gian cho mỗi điểm. Chúng tôi có thể thiên về lặn ngắm san hô, nghỉ ở bãi biển hay bữa trưa thong thả, tùy theo nhóm khách."),
+      loc("After leaving Cau Da port, you visit the aquarium on Mieu Island, snorkel at Mun Island where the corals are best, and relax on Mot Island or a small beach. Lunch is on the island, and the day finishes at a fishing village.", "Sau khi rời cảng Cầu Đá, bạn thăm thủy cung ở đảo Miếu, lặn ngắm san hô ở đảo Mun nơi san hô đẹp nhất, và nghỉ ở đảo Một hoặc một bãi nhỏ. Bữa trưa trên đảo và ngày kết thúc ở một làng chài."),
+    ],
+    highlights: [
+      loc("Tri Nguyen Aquarium on Mieu Island", "Thủy cung Trí Nguyên ở đảo Miếu"),
+      loc("Snorkelling at Mun Island", "Lặn ngắm san hô ở đảo Mun"),
+      loc("Time on Mot Island or a quiet beach", "Thời gian ở đảo Một hoặc một bãi vắng"),
+      loc("Fresh lunch on the island", "Bữa trưa hải sản tươi trên đảo"),
+      loc("Visit to a fishing village", "Thăm một làng chài"),
+    ],
+    itinerary: [
+      {
+        day: loc("Morning", "Buổi sáng"),
+        title: loc("Cau Da port and Mieu Island", "Cảng Cầu Đá và đảo Miếu"),
+        description: loc("Your private guide picks you up at your hotel and takes you to Cau Da port. Board a local boat for Mieu Island and the Tri Nguyen Aquarium.", "Hướng dẫn viên riêng đón bạn tại khách sạn và đưa đến cảng Cầu Đá. Lên thuyền địa phương đến đảo Miếu và thủy cung Trí Nguyên."),
+        activityLine: loc("Hotel pick-up · Aquarium", "Đón tại khách sạn · Thủy cung"),
+      },
+      {
+        day: loc("Midday", "Buổi trưa"),
+        title: loc("Mun Island and lunch (Lunch)", "Đảo Mun và bữa trưa (Bữa trưa)"),
+        description: loc("Snorkel at Mun Island, the best place in the bay for coral and fish, and look for the swiftlet caves along the cliffs. Lunch is served on one of the islands.", "Lặn ngắm san hô ở đảo Mun, nơi có san hô và cá đẹp nhất vịnh, và tìm các hang yến dọc vách đá. Bữa trưa được phục vụ trên một hòn đảo."),
+        activityLine: loc("Snorkelling · Lunch on the island", "Lặn ngắm san hô · Ăn trưa trên đảo"),
+      },
+      {
+        day: loc("Afternoon", "Buổi chiều"),
+        title: loc("Beach time and the fishing village", "Thời gian ở bãi biển và làng chài"),
+        description: loc("Spend time swimming, relaxing or trying water sports at Mot Island or a small beach. On the way back, stop at a fishing village before returning to the shore and your hotel.", "Dành thời gian bơi lội, nghỉ ngơi hoặc chơi các môn thể thao nước ở đảo Một hoặc một bãi nhỏ. Trên đường về, ghé một làng chài trước khi vào bờ và về khách sạn."),
+        activityLine: loc("Beach time · Fishing village", "Thời gian ở bãi biển · Làng chài"),
+      },
+    ],
+    includes: [
+      loc("Private guide and hotel transfers", "Hướng dẫn viên riêng và xe đưa đón khách sạn"),
+      loc("Boat to the islands", "Thuyền ra các đảo"),
+      loc("Lunch on the island", "Bữa trưa trên đảo"),
+      loc("Aquarium ticket and snorkelling gear", "Vé thủy cung và dụng cụ lặn ống thở"),
+      loc("Bottled water", "Nước suối"),
+    ],
+    excludes: [
+      loc("Water sports and scuba diving", "Các môn thể thao nước và lặn bình khí"),
+      loc("Drinks and personal expenses", "Đồ uống và chi tiêu cá nhân"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+    ],
   },
   {
     slug: "ha-long-overnight-cruise",

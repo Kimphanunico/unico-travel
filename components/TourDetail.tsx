@@ -91,6 +91,11 @@ export default function TourDetail({ tour }: { tour: Tour }) {
           <h1 className="font-serif text-balance mt-3 max-w-2xl text-3xl text-white sm:text-4xl">
             {pick(tour.title, locale)}
           </h1>
+          {tour.subtitle && (
+            <p className="mt-2 text-base text-white/85 sm:text-lg">
+              {pick(tour.subtitle, locale)}
+            </p>
+          )}
           <div className="mt-4 flex flex-wrap gap-2">
             {tour.tourType && (
               <span className="rounded-full bg-terracotta px-3 py-1 text-xs text-white">

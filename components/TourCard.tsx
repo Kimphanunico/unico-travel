@@ -42,6 +42,9 @@ export default function TourCard({ tour }: { tour: Tour }) {
           {pick(tour.location, locale)}
         </p>
         <h3 className="font-serif mt-2 text-xl text-ink">{pick(tour.title, locale)}</h3>
+        {tour.subtitle && (
+          <p className="mt-1 text-sm text-ink/55">{pick(tour.subtitle, locale)}</p>
+        )}
         <p className="mt-3 text-sm leading-relaxed text-ink/65">
           {pick(tour.summary, locale)}
         </p>
