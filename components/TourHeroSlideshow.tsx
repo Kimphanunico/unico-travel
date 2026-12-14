@@ -20,7 +20,7 @@ export default function TourHeroSlideshow({ images }: { images: string[] }) {
   }, [images.length]);
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-ink">
+    <div data-no-reveal className="absolute inset-0 overflow-hidden bg-ink">
       {images.map((src, i) => (
         <div
           key={src}

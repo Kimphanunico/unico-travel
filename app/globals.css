@@ -151,16 +151,42 @@ body {
   line-height: 1.05;
 }
 
-/* Scroll reveal (see ScrollReveal.tsx) */
-.reveal {
+/* Scroll motion (see ScrollReveal.tsx), modelled on ypresets: a 24px rise
+   with a soft ease-out, cards staggered, images settling from a slight zoom. */
+.reveal,
+.reveal-card {
   opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translate3d(0, 24px, 0);
+  transition:
+    opacity 0.7s cubic-bezier(0, 0, 0.3, 1),
+    transform 0.7s cubic-bezier(0, 0, 0.3, 1);
+  will-change: opacity, transform;
 }
-.reveal.is-visible {
+.reveal-card {
+  transform: translate3d(0, 28px, 0) scale(0.97);
+}
+.reveal.is-visible,
+.reveal-card.is-visible {
   opacity: 1;
   transform: none;
+  will-change: auto;
+}
+.media-zoom {
+  transform: scale(1.08);
+  transition: transform 1.4s cubic-bezier(0.2, 0.6, 0.2, 1);
+}
+.media-zoom.is-visible {
+  transform: none;
+}
+[data-hero-text] {
+  will-change: transform, opacity;
 }
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal,
+  .reveal-card,
+  .media-zoom {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }

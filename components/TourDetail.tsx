@@ -84,7 +84,7 @@ export default function TourDetail({ tour }: { tour: Tour }) {
       <section className={`relative flex h-[38vh] max-h-[420px] min-h-[300px] items-end overflow-hidden ${tour.gradient}`}>
         {hasHeroImages && <TourHeroSlideshow images={tour.heroImages!} />}
         <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-transparent" />
-        <div className="relative mx-auto w-full max-w-7xl px-6 pb-8 pt-6 lg:px-10">
+        <div data-hero-text className="relative mx-auto w-full max-w-7xl px-6 pb-8 pt-6 lg:px-10">
           <p className="text-xs uppercase tracking-[0.3em] text-white/80">
             {pick(tour.category, locale)}
           </p>

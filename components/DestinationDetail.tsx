@@ -101,7 +101,7 @@ export default function DestinationDetail({
           </video>
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
-        <div className="relative mx-auto w-full max-w-5xl px-6 pb-8 pt-6 text-center lg:px-10">
+        <div data-hero-text className="relative mx-auto w-full max-w-5xl px-6 pb-8 pt-6 text-center lg:px-10">
           <p className="text-xs uppercase tracking-[0.3em] text-white/75">
             {t("destinationDetail.tag")}
           </p>
