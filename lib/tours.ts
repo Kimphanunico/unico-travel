@@ -2683,6 +2683,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Pexels (free licence, no attribution required). By Nguyễn Sơn
+    // Tùng, Tuan Phan, Q. Hung Pham, Vietnam Hidden Light.
+    heroImages: [
+      "https://images.pexels.com/photos/14438350/pexels-photo-14438350.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/34574527/pexels-photo-34574527.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/39243869/pexels-photo-39243869.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31265701/pexels-photo-31265701.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/28919965/pexels-photo-28919965.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("Four days on Vietnam's far northern frontier: the Ma Pi Leng Pass, stone villages and limestone plateaus.", "Bốn ngày nơi biên giới cực Bắc: đèo Mã Pí Lèng, những bản làng đá và cao nguyên đá vôi."),
     description: [
       loc("Ha Giang is the most dramatic landscape in Vietnam: a plateau of limestone peaks, deep valleys and mountain roads that wind for hours.", "Hà Giang là cảnh quan ấn tượng nhất Việt Nam: cao nguyên đá vôi, thung lũng sâu và những con đường núi uốn lượn hàng giờ."),
