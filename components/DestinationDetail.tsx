@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Destination } from "@/lib/destinations";
 import type { Tour } from "@/lib/tours";
 import TourCard from "@/components/TourCard";
@@ -22,9 +22,26 @@ export default function DestinationDetail({
   const { locale, t } = useLanguage();
   const name = pick(destination.name, locale);
   const videoRef = useRef<HTMLVideoElement>(null);
+  const dayTrips = destinationTours.filter((tour) => tour.days === 1);
+  const multiDay = destinationTours.filter((tour) => tour.days > 1);
+  const hasBothGroups = dayTrips.length > 0 && multiDay.length > 0;
+  const [view, setView] = useState<"multi" | "day">("multi");
+  const [showAll, setShowAll] = useState(false);
+  const INITIAL_COUNT = 6;
+  const activeTours = !hasBothGroups
+    ? destinationTours
+    : view === "day"
+    ? dayTrips
+    : multiDay;
+  const visibleTours = showAll ? activeTours : activeTours.slice(0, INITIAL_COUNT);
   const availableStyleKeys = Array.from(
     new Set(destinationTours.map((tour) => toStyleKey(tour.category.en)))
   );
+
+  // Deep links such as /destinations/vietnam#day-trips open the right tab.
+  useEffect(() => {
+    if (window.location.hash === "#day-trips") setView("day");
+  }, []);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -216,12 +233,56 @@ export default function DestinationDetail({
           <TourStyleFinder country={destination.slug} availableStyleKeys={availableStyleKeys} />
         )}
 
-        {destinationTours.length > 0 ? (
-          <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {destinationTours.map((tour) => (
-              <TourCard key={tour.slug} tour={tour} />
+        {hasBothGroups && (
+          <div className="mt-10 flex flex-wrap gap-3" role="tablist">
+            {(
+              [
+                { key: "multi", label: t("destinationDetail.multiDayTours"), count: multiDay.length },
+                { key: "day", label: t("destinationDetail.dayTrips"), count: dayTrips.length },
+              ] as const
+            ).map((tab) => (
+              <button
+                key={tab.key}
+                type="button"
+                role="tab"
+                aria-selected={view === tab.key}
+                onClick={() => {
+                  setView(tab.key);
+                  setShowAll(false);
+                }}
+                className={`rounded-full border px-5 py-2.5 text-sm transition-colors ${
+                  view === tab.key
+                    ? "border-ink bg-ink text-white"
+                    : "border-ink/20 bg-white text-ink/70 hover:border-ink/50"
+                }`}
+              >
+                {tab.label} <span className="opacity-60">({tab.count})</span>
+              </button>
             ))}
           </div>
+        )}
+
+        {destinationTours.length > 0 ? (
+          <>
+            <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {visibleTours.map((tour) => (
+                <TourCard key={tour.slug} tour={tour} />
+              ))}
+            </div>
+            {activeTours.length > INITIAL_COUNT && (
+              <div className="mt-10 text-center">
+                <button
+                  type="button"
+                  onClick={() => setShowAll((v) => !v)}
+                  className="rounded-full border border-ink px-7 py-3 text-sm uppercase tracking-widest text-ink hover:bg-ink hover:text-white"
+                >
+                  {showAll
+                    ? t("destinationDetail.showFewer")
+                    : t("destinationDetail.showAll").replace("{n}", String(activeTours.length))}
+                </button>
+              </div>
+            )}
+          </>
         ) : (
           <div className="mx-auto mt-10 max-w-xl rounded-2xl border border-ink/10 bg-white p-10 text-center">
             <h3 className="font-serif text-xl text-ink">

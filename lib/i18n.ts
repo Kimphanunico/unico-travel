@@ -298,6 +298,10 @@ export const ui = {
       duration: "Duration",
       allDurations: "All Durations",
       findTour: "Find Tour",
+      dayTrips: "Day Trips",
+      multiDayTours: "Multi-day Tours",
+      showAll: "Show all {n}",
+      showFewer: "Show fewer",
     },
     blog: {
       tag: "The Journal",
@@ -685,6 +689,10 @@ export const ui = {
       duration: "Thời lượng",
       allDurations: "Tất cả thời lượng",
       findTour: "Tìm tour",
+      dayTrips: "Tour Trong Ngày",
+      multiDayTours: "Tour Nhiều Ngày",
+      showAll: "Xem tất cả {n}",
+      showFewer: "Thu gọn",
     },
     blog: {
       tag: "Nhật ký hành trình",

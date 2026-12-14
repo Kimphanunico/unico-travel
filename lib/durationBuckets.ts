@@ -14,7 +14,16 @@ export const DURATION_BUCKETS: DurationBucket[] = [
   { key: "11-99", min: 11, max: 99, label: loc("11+ Days", "11+ Ngày") },
 ];
 
+// Not shown in the Duration dropdown; used by the menu links ("Multi-day Tours").
+export const MULTI_DAY_BUCKET: DurationBucket = {
+  key: "2-99",
+  min: 2,
+  max: 99,
+  label: loc("Multi-day Tours", "Tour Nhiều Ngày"),
+};
+
 export function getDurationBucket(key: string): DurationBucket | undefined {
+  if (key === MULTI_DAY_BUCKET.key) return MULTI_DAY_BUCKET;
   return DURATION_BUCKETS.find((b) => b.key === key);
 }
 

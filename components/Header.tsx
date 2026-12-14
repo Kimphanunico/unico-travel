@@ -14,6 +14,18 @@ const DESTINATIONS: { href: string; label: Localized }[] = [
   { href: "/destinations/japan", label: { en: "Japan", vi: "Nhật Bản" } },
 ];
 
+// Quick split of the catalogue by trip length, so travelers can jump
+// straight to day trips or longer itineraries.
+const TRIP_LENGTHS: { href: string; label: Localized }[] = [
+  { href: "/services?days=1", label: { en: "Day Trips", vi: "Tour Trong Ngày" } },
+  { href: "/services?days=2-99", label: { en: "Multi-day Tours", vi: "Tour Nhiều Ngày" } },
+];
+
+const VIETNAM_TRIP_LENGTHS: { href: string; label: Localized }[] = [
+  { href: "/services?country=vietnam&days=1", label: { en: "Vietnam Day Trips", vi: "Tour Trong Ngày Việt Nam" } },
+  { href: "/services?country=vietnam&days=2-99", label: { en: "Vietnam Multi-day Tours", vi: "Tour Nhiều Ngày Việt Nam" } },
+];
+
 const SERVICE_TYPES: { href: string; label: Localized }[] = [
   { href: "/services?type=tailor-made", label: { en: "Tailor-Made", vi: "Trọn Gói Riêng" } },
   { href: "/services?type=luxury", label: { en: "Luxury", vi: "Cao Cấp" } },
@@ -154,13 +166,23 @@ export default function Header() {
                 <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </Link>
-            <div className="invisible absolute left-1/2 top-full w-48 -translate-x-1/2 pt-3 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100">
+            <div className="invisible absolute left-1/2 top-full w-64 -translate-x-1/2 pt-3 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100">
               <div className="rounded-xl border border-ink/10 bg-white py-2 shadow-lg">
                 {DESTINATIONS.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
                     className="block px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
+                  >
+                    {pick(item.label, locale)}
+                  </Link>
+                ))}
+                <div className="my-2 border-t border-ink/10" />
+                {VIETNAM_TRIP_LENGTHS.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="block whitespace-nowrap px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
                   >
                     {pick(item.label, locale)}
                   </Link>
@@ -181,6 +203,16 @@ export default function Header() {
             </Link>
             <div className="invisible absolute left-1/2 top-full w-56 -translate-x-1/2 pt-3 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100">
               <div className="rounded-xl border border-ink/10 bg-white py-2 shadow-lg">
+                {TRIP_LENGTHS.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="block whitespace-nowrap px-5 py-2.5 text-sm text-ink/75 hover:bg-cream hover:text-terracotta"
+                  >
+                    {pick(item.label, locale)}
+                  </Link>
+                ))}
+                <div className="my-2 border-t border-ink/10" />
                 {SERVICE_TYPES.map((item) => (
                   <Link
                     key={item.href}
@@ -284,6 +316,16 @@ export default function Header() {
                     {pick(item.label, locale)}
                   </Link>
                 ))}
+                {VIETNAM_TRIP_LENGTHS.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setMenuOpen(false)}
+                    className="text-sm text-ink/80 hover:text-terracotta"
+                  >
+                    {pick(item.label, locale)}
+                  </Link>
+                ))}
               </div>
             </div>
 
@@ -292,6 +334,16 @@ export default function Header() {
                 {t("nav.services")}
               </p>
               <div className="mt-3 flex flex-col gap-3 pl-1">
+                {TRIP_LENGTHS.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setMenuOpen(false)}
+                    className="text-sm text-ink/80 hover:text-terracotta"
+                  >
+                    {pick(item.label, locale)}
+                  </Link>
+                ))}
                 {SERVICE_TYPES.map((item) => (
                   <Link
                     key={item.href}
