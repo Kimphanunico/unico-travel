@@ -15,7 +15,8 @@ export interface GuestReview {
   translation?: string[];
   // Optional line under the name, e.g. the places they travelled.
   trip?: Localized;
-  photo: { src: string; alt: string; position?: string };
+  // thumbPosition is the crop used in the compact home-page card.
+  photo: { src: string; alt: string; position?: string; thumbPosition?: string };
 }
 
 export interface GuestMoment {
@@ -43,6 +44,7 @@ export const guestReviews: GuestReview[] = [
       src: "/images/guests/jimmy-leo-mekong.jpg",
       alt: "Jimmy and Leo on a rowing boat through the Mekong Delta",
       position: "50% 45%",
+      thumbPosition: "64% 45%",
     },
   },
   {
@@ -56,6 +58,7 @@ export const guestReviews: GuestReview[] = [
       src: "/images/guests/ninh-binh-boat.jpg",
       alt: "Tina's group on a rowing boat below the limestone cliffs of Ninh Binh",
       position: "45% 50%",
+      thumbPosition: "42% 60%",
     },
   },
   {
@@ -86,6 +89,7 @@ export const guestReviews: GuestReview[] = [
       src: "/images/guests/hoi-an-lantern-boat.jpg",
       alt: "Kevin and his wife on a lantern boat on the river in Hoi An at night",
       position: "50% 45%",
+      thumbPosition: "48% 50%",
     },
   },
 ];
