@@ -2279,7 +2279,7 @@ export const tours: Tour[] = [
       loc("Everything is arranged for you, from the hotel pick-up in Hanoi to the return transfer, so you can simply enjoy the bay.", "Mọi thứ đều được sắp xếp, từ xe đón tại khách sạn ở Hà Nội đến xe đưa về, để bạn chỉ việc tận hưởng vịnh."),
     ],
     highlights: [
-      loc("Overnight on a Ha Long Bay cruise", "Nghỉ đêm trên du thuyền Vịnh Hạ Long"),
+      loc("Overnight on the 5-star Paradise Elegance Cruise", "Nghỉ đêm trên du thuyền 5 sao Paradise Elegance"),
       loc("Kayaking into a quiet cove", "Chèo kayak vào vùng nước yên tĩnh"),
       loc("Surprise Cave visit", "Tham quan hang Sửng Sốt"),
       loc("Sunset on the top deck and optional sunrise tai chi", "Ngắm hoàng hôn trên boong và tập thái cực quyền lúc bình minh (tùy chọn)"),
@@ -2289,7 +2289,7 @@ export const tours: Tour[] = [
         day: loc("Day 1", "Ngày 1"),
         title: loc("Hanoi – Ha Long Bay (Lunch, Dinner)", "Hà Nội – Vịnh Hạ Long (Bữa trưa, Bữa tối)"),
         description: loc("Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 3.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and the safety briefing, and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise.", "Welcome aboard! Your guide and driver pick you up at your Old Quarter hotel at 08:00 and drive to Tuan Chau Harbor (about 3.5 hours, with a short rest stop). Check in around 12:00, enjoy a welcome drink and the safety briefing, and settle into your cabin as the boat leaves the pier. Lunch is served while you cruise among the limestone islands. In the afternoon, visit Surprise Cave and paddle a kayak into a quiet cove (weather permitting). Watch the sunset from the top deck, join the cooking demonstration, then have dinner on board. Overnight on the cruise."),
-        activityLine: loc("Overnight: On the cruise", "Nghỉ đêm: Trên du thuyền"),
+        activityLine: loc("Overnight: Paradise Elegance Cruise", "Nghỉ đêm: Du thuyền Paradise Elegance"),
       },
       {
         day: loc("Day 2", "Ngày 2"),
@@ -2299,7 +2299,7 @@ export const tours: Tour[] = [
       },
     ],
     includes: [
-      loc("Accommodation as specified in the quotation", "Chỗ nghỉ theo bảng báo giá"),
+      loc("One night in a Deluxe Balcony Cabin on the 5-star Paradise Elegance Cruise", "Một đêm trong cabin Deluxe có ban công trên du thuyền 5 sao Paradise Elegance"),
       loc("Meals as specified in the itinerary", "Các bữa ăn theo lịch trình"),
       loc("Private vehicle with driver", "Xe riêng kèm tài xế"),
       loc("English-speaking guide", "Hướng dẫn viên tiếng Anh"),
@@ -2341,10 +2341,10 @@ export const tours: Tour[] = [
       {
         icon: "bed",
         category: loc("Accommodation", "Chỗ nghỉ"),
-        summary: loc("Cruise cabin (1 night)", "Cabin du thuyền (1 đêm)"),
+        summary: loc("5-star cruise, Deluxe Balcony Cabin (1 night)", "Du thuyền 5 sao, cabin Deluxe có ban công (1 đêm)"),
         details: [
-          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
-          loc("Overnight cabin on a Ha Long Bay cruise", "Cabin nghỉ đêm trên du thuyền Vịnh Hạ Long"),
+          loc("Paradise Elegance Cruise, a 5-star cruise on Ha Long Bay", "Du thuyền Paradise Elegance, du thuyền 5 sao trên Vịnh Hạ Long"),
+          loc("Deluxe Balcony Cabin with a private balcony facing the bay", "Cabin Deluxe có ban công riêng nhìn ra vịnh"),
         ],
       },
       {
@@ -2397,19 +2397,13 @@ export const tours: Tour[] = [
     ],
     hotels: [
       {
-        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        tierLabel: loc("5-star Cruise", "Du thuyền 5 sao"),
         hotels: [
-          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
-        ],
-      },
-      {
-        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
-        hotels: [
-          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Ha Long Bay", "Vịnh Hạ Long"), hotel: loc("Paradise Elegance Cruise", "Du thuyền Paradise Elegance"), roomType: loc("Deluxe Balcony Cabin", "Cabin Deluxe có ban công") },
         ],
       },
     ],
-    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    hotelsNote: loc("Cabin availability and rates are confirmed by your trip designer with your quotation, based on your travel dates.", "Tình trạng cabin và giá được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi."),
     faqs: [
       {
         question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
