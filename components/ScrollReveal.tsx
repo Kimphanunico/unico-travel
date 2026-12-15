@@ -24,7 +24,7 @@ export default function ScrollReveal() {
           }
         });
       },
-      { threshold: 0.06, rootMargin: "0px 0px -6% 0px" }
+      { threshold: 0, rootMargin: "0px 0px 12% 0px" }
     );
 
     const register = (el: HTMLElement, cls: string, delayMs = 0, animateNow = false) => {
@@ -56,7 +56,7 @@ export default function ScrollReveal() {
           const el = child as HTMLElement;
           if (el.dataset.rv) return;
           if (initial && !belowFold(el)) { el.dataset.rv = "0"; return; }
-          register(el, "reveal-card", Math.min(i % 6, 5) * 70, !initial && !belowFold(el));
+          register(el, "reveal-card", Math.min(i % 3, 2) * 60, !initial && !belowFold(el));
         });
       });
 
@@ -96,9 +96,29 @@ export default function ScrollReveal() {
     };
     if (heroText) window.addEventListener("scroll", onScroll, { passive: true });
 
+    // Safety net: if the browser was too busy to report an element, show
+    // anything that is on screen but still hidden once scrolling pauses.
+    let idle = 0;
+    const revealStragglers = () => {
+      main.querySelectorAll<HTMLElement>(".reveal:not(.is-visible), .reveal-card:not(.is-visible), .media-zoom:not(.is-visible)").forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < window.innerHeight * 1.1) {
+          el.classList.add("is-visible");
+          io.unobserve(el);
+        }
+      });
+    };
+    const onScrollIdle = () => {
+      window.clearTimeout(idle);
+      idle = window.setTimeout(revealStragglers, 160);
+    };
+    window.addEventListener("scroll", onScrollIdle, { passive: true });
+
     return () => {
       io.disconnect();
       mo.disconnect();
+      window.removeEventListener("scroll", onScrollIdle);
+      window.clearTimeout(idle);
       if (heroText) {
         window.removeEventListener("scroll", onScroll);
         heroText.style.transform = "";
