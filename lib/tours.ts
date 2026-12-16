@@ -3126,6 +3126,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
+    heroImages: [
+      "https://images.unsplash.com/photo-1728012046416-a04bcd94b832?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1701397955118-79059690ef50?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1563354860-799d15199ac3?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1700796502868-463e9b8eb52f?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1705823637026-92c0ef6d6222?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1720456485611-a266e43e2bca?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Five days between lantern-lit Hoi An and the imperial city of Hue, crossing the Hai Van Pass along the coast.", "Năm ngày giữa phố cổ Hội An rực đèn lồng và cố đô Huế, băng qua đèo Hải Vân ven biển."),
     description: [
       loc("Central Vietnam holds the country's oldest layers: the Cham towers of My Son, the merchant houses of Hoi An and the citadel of the last emperors in Hue.", "Miền Trung giữ những lớp lịch sử cổ nhất của đất nước: tháp Chăm Mỹ Sơn, nhà thương gia Hội An và kinh thành của các vị vua cuối cùng ở Huế."),
