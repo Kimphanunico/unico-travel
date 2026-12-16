@@ -3345,6 +3345,17 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-snow",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Sapa photos from Unsplash; Hanoi and Ha Long photos from Pexels (both free
+    // to use without attribution). The Trang An photo was supplied by Unico.
+    heroImages: [
+      "https://images.unsplash.com/photo-1570366583862-f91883984fde?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1694152363060-cc26bde73872?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1732098407342-6b6a05e3da3d?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "/images/tours/ninh-binh-trang-an-boat.jpg",
+      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("Eight days across the north: Sapa's rice terraces, Ninh Binh's valleys and a night on Ha Long Bay.", "Tám ngày khắp miền Bắc: ruộng bậc thang Sa Pa, thung lũng Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
       loc("Eight days give the north room to breathe. You spend time in the highlands of Sapa among the rice terraces, then move down to the limestone valleys of Ninh Binh and the bay at Ha Long.", "Tám ngày cho miền Bắc đủ không gian: bạn dành thời gian ở vùng cao Sa Pa giữa ruộng bậc thang, rồi xuống thung lũng đá vôi Ninh Bình và vịnh Hạ Long."),
