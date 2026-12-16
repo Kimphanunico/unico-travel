@@ -5984,11 +5984,13 @@ export const tours: Tour[] = [
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
     // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
     heroImages: [
+      "https://images.pexels.com/photos/34523696/pexels-photo-34523696.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.unsplash.com/photo-1583316175701-0bc5f25a0a44?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1509072619873-adb3dc289b50?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/29799293/pexels-photo-29799293.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.unsplash.com/photo-1778057522012-0071acdce1dc?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1624937195771-358add2e0d9d?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1585926449367-64689895b3fe?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/36321114/pexels-photo-36321114.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/33501206/pexels-photo-33501206.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/26805261/pexels-photo-26805261.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.unsplash.com/photo-1705823637026-92c0ef6d6222?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
     ],
