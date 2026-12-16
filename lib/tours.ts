@@ -3917,6 +3917,18 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (Unsplash licence) and Pexels (Pexels licence): both
+    // free to use without attribution.
+    heroImages: [
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1613131145282-9476375618e1?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1698658989153-a60a73549b4a?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1719461208440-ae18bcc471bb?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1705823637026-92c0ef6d6222?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1728012046416-a04bcd94b832?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/8280835/pexels-photo-8280835.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("Fourteen days from the north to the Mekong: Hanoi, Ha Long Bay, Phong Nha caves, Hue, Hoi An and Saigon.", "Mười bốn ngày từ Bắc vào Nam: Hà Nội, Vịnh Hạ Long, hang động Phong Nha, Huế, Hội An và Sài Gòn."),
     description: [
       loc("The Odyssey follows Vietnam from end to end, at a pace that lets each place sink in. You start in Hanoi and finish in the Mekong Delta, with the caves of Phong Nha and the imperial city of Hue in between.", "Hành trình đi dọc Việt Nam từ đầu đến cuối, với nhịp độ để mỗi nơi đọng lại. Bạn bắt đầu ở Hà Nội và kết thúc ở miền Tây, ở giữa là hang động Phong Nha và cố đô Huế."),
