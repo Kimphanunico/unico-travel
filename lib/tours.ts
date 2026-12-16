@@ -6416,6 +6416,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
+    heroImages: [
+      "https://images.unsplash.com/photo-1566706546199-a93ba33ce9f7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1624937195771-358add2e0d9d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1653959864991-c828b72c82a8?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1650347648000-b9a0581a147f?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1549757678-87688a7402a2?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1672858818088-73d0996c569e?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Eight days across two countries: Saigon's history and food, a day in the Mekong Delta, then a flight to Cambodia for Angkor Wat, a floating village and the capital, Phnom Penh.", "Tám ngày qua hai đất nước: lịch sử và ẩm thực Sài Gòn, một ngày ở đồng bằng sông Cửu Long, rồi bay sang Campuchia xem Angkor Wat, làng nổi và thủ đô Phnom Penh."),
     description: [
       loc("The Mekong River links Vietnam and Cambodia, and this program follows it from its delta to its temples. You begin in Saigon, a fast, warm city that carries its past openly, and end in Phnom Penh, where the river bends past the royal palace.", "Sông Mê Kông nối Việt Nam và Campuchia, và chương trình đi theo nó từ đồng bằng đến các đền đài. Bạn bắt đầu ở Sài Gòn, thành phố nhanh và ấm, mang quá khứ của mình một cách cởi mở, và kết thúc ở Phnom Penh, nơi dòng sông uốn qua cung điện hoàng gia."),
