@@ -6070,13 +6070,13 @@ export const tours: Tour[] = [
     heroImages: [
       "https://images.pexels.com/photos/34523696/pexels-photo-34523696.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.unsplash.com/photo-1583316175701-0bc5f25a0a44?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1748591646636-ad5132fed078?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1699670425934-b30d13e63fea?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/1368554/pexels-photo-1368554.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/30868432/pexels-photo-30868432.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/36321114/pexels-photo-36321114.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.unsplash.com/photo-1751810000353-2c664492be53?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1718942900361-d01a1ee8d077?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/36913126/pexels-photo-36913126.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32914304/pexels-photo-32914304.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.unsplash.com/photo-1705823637026-92c0ef6d6222?auto=format&fit=max&w=1600&q=80",
-      "/images/tours/ha-long-cruise-sunset.jpg",
+      "https://images.unsplash.com/photo-1566784728921-a4f99a0f15b4?auto=format&fit=max&w=1600&q=80",
     ],
     summary: loc("Eleven days eating your way up the country: a Vespa food tour in Saigon, the Mekong's fruit and canals, Hoi An's lanterns and coconut village, a Hue cooking class and a cyclo food tour, then Hanoi and a night on Ha Long Bay.", "Mười một ngày ăn dọc đất nước: tour ẩm thực bằng Vespa ở Sài Gòn, trái cây và kênh rạch Mê Kông, đèn lồng và làng dừa Hội An, lớp nấu ăn và tour ẩm thực xích lô ở Huế, rồi Hà Nội và một đêm trên Vịnh Hạ Long."),
     description: [
