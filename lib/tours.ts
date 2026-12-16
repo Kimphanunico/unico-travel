@@ -104,15 +104,14 @@ export const tours: Tour[] = [
     days: 9,
     price: "$1,890",
     groupSize: loc("6 - 12 travelers", "6 - 12 khách"),
-    // Da Nang, Hoi An and Hanoi photos from Unsplash; Ha Long photos from Pexels
-    // (both free to use without attribution).
+    // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
     heroImages: [
-      "https://images.unsplash.com/photo-1674296067534-0f9769040781?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1558002890-c0b30998d1e6?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1585926449367-64689895b3fe?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1728012046416-a04bcd94b832?auto=format&fit=max&w=1600&q=80",
-      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1674296067534-0f9769040781?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1675111066042-9baa4c343157?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1701397955118-79059690ef50?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1613131145282-9476375618e1?auto=format&fit=max&w=1600&q=80",
     ],
     gradient: "gradient-ocean",
@@ -2274,15 +2273,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
-    // First two photos supplied by Unico. The rest are from Pexels (free licence,
-    // no attribution required): Vietnam Hidden Light, Nico Batiancela and Stijn
-    // Dijkstra.
+    // First two photos supplied by Unico. The rest are from Unsplash (free licence,
+    // no attribution required).
     heroImages: [
       "/images/tours/ha-long-cruise-sunset.jpg",
       "/images/tours/ha-long-cruise-kayak.jpg",
-      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/37634257/pexels-photo-37634257.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1675111066042-9baa4c343157?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1643029891412-92f9a81a8c16?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1697850084120-4896a446a04d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
     ],
     summary: loc("A night on the water: kayak into a quiet cove, watch the sunset from the top deck and wake to sunrise over the limestone islands.", "Một đêm trên vịnh: chèo kayak vào vùng nước yên tĩnh, ngắm hoàng hôn trên boong và thức dậy cùng bình minh giữa những đảo đá vôi."),
     description: [
@@ -2474,8 +2473,8 @@ export const tours: Tour[] = [
       "https://images.pexels.com/photos/32381205/pexels-photo-32381205.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "/images/tours/ninh-binh-trang-an-river.jpg",
-      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1675111066042-9baa4c343157?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
     ],
     summary: loc("The classic north in four days: Hanoi's Old Quarter, the limestone valleys of Ninh Binh and a night on Ha Long Bay.", "Miền Bắc kinh điển trong bốn ngày: Phố Cổ Hà Nội, thung lũng đá vôi Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
@@ -3365,8 +3364,8 @@ export const tours: Tour[] = [
       "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "/images/tours/ninh-binh-trang-an-boat.jpg",
       "/images/tours/ha-long-cruise-sunset.jpg",
-      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1675111066042-9baa4c343157?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
     ],
     summary: loc("Eight days across the north: Sapa's rice terraces, Ninh Binh's valleys and a night on Ha Long Bay.", "Tám ngày khắp miền Bắc: ruộng bậc thang Sa Pa, thung lũng Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
@@ -3639,7 +3638,7 @@ export const tours: Tour[] = [
       "https://images.unsplash.com/photo-1613131145282-9476375618e1?auto=format&fit=max&w=1600&q=80",
       "/images/tours/ninh-binh-trang-an-boat.jpg",
       "/images/tours/ha-long-cruise-sunset.jpg",
-      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
     ],
     summary: loc("Our signature ten days from south to north: Saigon, Hoi An, Hanoi, Ninh Binh and a night on Ha Long Bay.", "Mười ngày đặc trưng của Unico từ Nam ra Bắc: Sài Gòn, Hội An, Hà Nội, Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
