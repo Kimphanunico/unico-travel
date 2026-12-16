@@ -6197,6 +6197,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
+    heroImages: [
+      "https://images.unsplash.com/photo-1678099006439-dba9e4d3f9f5?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1626608017817-211d7c48177d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1609424360486-c5b2636741d1?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1617857995575-d102f16fd3e7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1533002832-1721d16b4bb9?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Five days from cool pine hills to warm sea: two days in Da Lat for gardens, waterfalls and coffee, then a drive down to Nha Trang for its Cham towers and a day among the islands of the bay.", "Năm ngày từ đồi thông mát lạnh xuống biển ấm: hai ngày ở Đà Lạt với vườn hoa, thác nước và cà phê, rồi xuống Nha Trang với tháp Chàm và một ngày giữa các đảo trong vịnh."),
     description: [
       loc("Da Lat sits at 1,500 metres, with French-era villas, pine forests and a spring-like climate all year, which is why Vietnamese couples come here to honeymoon. Nha Trang, four hours down the mountain, is the opposite: warm water, a long beach and boats to the islands.", "Đà Lạt nằm ở độ cao 1.500 mét, với những biệt thự thời Pháp, rừng thông và khí hậu như mùa xuân quanh năm, nên các cặp đôi Việt Nam thường đến đây đi trăng mật. Nha Trang, bốn giờ xuống núi, thì ngược lại: nước ấm, bãi biển dài và thuyền ra đảo."),
