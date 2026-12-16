@@ -104,6 +104,17 @@ export const tours: Tour[] = [
     days: 9,
     price: "$1,890",
     groupSize: loc("6 - 12 travelers", "6 - 12 khách"),
+    // Da Nang, Hoi An and Hanoi photos from Unsplash; Ha Long photos from Pexels
+    // (both free to use without attribution).
+    heroImages: [
+      "https://images.unsplash.com/photo-1674296067534-0f9769040781?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1558002890-c0b30998d1e6?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1585926449367-64689895b3fe?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1728012046416-a04bcd94b832?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1613131145282-9476375618e1?auto=format&fit=max&w=1600&q=80",
+    ],
     gradient: "gradient-ocean",
     summary: loc(
       "Lantern-lit old towns, limestone karsts, and some of the best coastal cuisine in Southeast Asia.",
