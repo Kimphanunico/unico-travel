@@ -3346,13 +3346,14 @@ export const tours: Tour[] = [
     gradient: "gradient-snow",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
     // Sapa photos from Unsplash; Hanoi and Ha Long photos from Pexels (both free
-    // to use without attribution). The Trang An photo was supplied by Unico.
+    // to use without attribution). The Trang An and cruise photos were supplied by Unico.
     heroImages: [
       "https://images.unsplash.com/photo-1570366583862-f91883984fde?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1694152363060-cc26bde73872?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1732098407342-6b6a05e3da3d?auto=format&fit=max&w=1600&q=80",
       "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "/images/tours/ninh-binh-trang-an-boat.jpg",
+      "/images/tours/ha-long-cruise-sunset.jpg",
       "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
     ],
