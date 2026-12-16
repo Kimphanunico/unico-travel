@@ -5970,6 +5970,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
+    heroImages: [
+      "https://images.unsplash.com/photo-1583316175701-0bc5f25a0a44?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1509072619873-adb3dc289b50?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1778057522012-0071acdce1dc?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1624937195771-358add2e0d9d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1585926449367-64689895b3fe?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1705823637026-92c0ef6d6222?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Eleven days eating your way up the country: a Vespa food tour in Saigon, the Mekong's fruit and canals, Hoi An's lanterns and coconut village, a Hue cooking class and a cyclo food tour, then Hanoi and a night on Ha Long Bay.", "Mười một ngày ăn dọc đất nước: tour ẩm thực bằng Vespa ở Sài Gòn, trái cây và kênh rạch Mê Kông, đèn lồng và làng dừa Hội An, lớp nấu ăn và tour ẩm thực xích lô ở Huế, rồi Hà Nội và một đêm trên Vịnh Hạ Long."),
     description: [
       loc("Vietnam is a country you taste before you understand it. Every region cooks differently: Saigon is sweet and fast, Hue is delicate and royal, Hanoi is balanced and quiet, and this program follows that map from south to north with food at the centre of each day.", "Việt Nam là đất nước bạn nếm trước khi hiểu. Mỗi vùng nấu theo một cách: Sài Gòn ngọt và nhanh, Huế tinh tế và cung đình, Hà Nội cân bằng và trầm, và chương trình đi theo tấm bản đồ đó từ Nam ra Bắc với ẩm thực là trung tâm của mỗi ngày."),
