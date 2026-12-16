@@ -3629,6 +3629,18 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Saigon, Hoi An and Hanoi photos from Unsplash; Ha Long aerial from Pexels
+    // (both free to use without attribution). The Trang An and cruise photos were
+    // supplied by Unico.
+    heroImages: [
+      "https://images.unsplash.com/photo-1585926449367-64689895b3fe?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1728012046416-a04bcd94b832?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1613131145282-9476375618e1?auto=format&fit=max&w=1600&q=80",
+      "/images/tours/ninh-binh-trang-an-boat.jpg",
+      "/images/tours/ha-long-cruise-sunset.jpg",
+      "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("Our signature ten days from south to north: Saigon, Hoi An, Hanoi, Ninh Binh and a night on Ha Long Bay.", "Mười ngày đặc trưng của Unico từ Nam ra Bắc: Sài Gòn, Hội An, Hà Nội, Ninh Bình và một đêm trên Vịnh Hạ Long."),
     description: [
       loc("This is the journey we recommend to first-time visitors. It runs from south to north, so you end on the high of Ha Long Bay.", "Đây là hành trình chúng tôi gợi ý cho khách lần đầu đến Việt Nam. Chương trình đi từ Nam ra Bắc, để bạn kết thúc ở Vịnh Hạ Long."),
