@@ -800,6 +800,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.pexels.com/photos/17560958/pexels-photo-17560958.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/37784333/pexels-photo-37784333.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/28706871/pexels-photo-28706871.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/35848404/pexels-photo-35848404.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/35138173/pexels-photo-35138173.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("A rowboat along the Yen stream, a mountain trail to the Perfume Pagoda caves and a quiet lunch at the foot of the hill, all in one day from Hanoi.", "Chèo đò trên suối Yến, leo núi đến động Hương Tích và bữa trưa yên tĩnh dưới chân núi, tất cả trong một ngày từ Hà Nội."),
     description: [
       loc("The Perfume Pagoda is one of the most important pilgrimage sites in northern Vietnam, and the way there is half the pleasure. You glide up the Yen stream in a small rowboat, with limestone hills rising on either side and the oar's slow rhythm setting the pace.", "Chùa Hương là một trong những nơi hành hương quan trọng nhất miền Bắc, và chặng đường đến đó đã là một nửa niềm vui. Bạn thong thả đi đò trên suối Yến, hai bên là núi đá vôi, nhịp chèo chậm rãi định ra nhịp của cả chuyến đi."),
@@ -882,6 +891,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1675699589583-4fda60e50e52?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1626668045638-bac2ecbd73c6?auto=format&fit=max&w=1600&q=80",
+      "/images/tours/ninh-binh-trang-an-boat.jpg",
+      "https://images.unsplash.com/photo-1619855010417-fc1341e7cd7b?auto=format&fit=max&w=1600&q=80",
+      "/images/tours/ninh-binh-trang-an-river.jpg",
+      "https://images.unsplash.com/photo-1575986767230-8a0306af33ea?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Vietnam's largest pagoda in the morning, a sampan through the caves of Trang An in the afternoon, from a hotel pick-up in Hanoi.", "Ngôi chùa lớn nhất Việt Nam vào buổi sáng, chiều đi thuyền qua các hang động Tràng An, có xe đón tại khách sạn ở Hà Nội."),
     description: [
       loc("Ninh Binh offers two very different sides in a single day. Bai Dinh is huge and ceremonial, a temple complex with long galleries of Arhat statues and the largest bronze Buddha in the country.", "Ninh Bình cho bạn hai gương mặt rất khác nhau trong một ngày. Bái Đính rộng lớn và trang nghiêm, là quần thể chùa với những hành lang tượng La Hán dài và pho tượng Phật đồng lớn nhất cả nước."),
@@ -964,6 +983,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1575986767340-5d17ae767ab0?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1678686780742-a7d4df70ec01?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1578564780301-bf5c828b6d69?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1699832219599-2a348fc03ce1?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1777789448380-9119e7517fc3?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Vietnam's first royal capital, a rower's trip beneath the cliffs of Tam Coc and a cycle ride to Bich Dong Pagoda.", "Kinh đô đầu tiên của Việt Nam, chuyến đò dưới vách đá Tam Cốc và đạp xe đến chùa Bích Động."),
     description: [
       loc("Hoa Lu was the capital of Vietnam in the tenth century, and two small temples there honour the kings who founded it. It is a short, quiet visit that explains why this region matters.", "Hoa Lư là kinh đô của Việt Nam vào thế kỷ thứ mười, và hai ngôi đền nhỏ ở đây thờ các vị vua đã lập nên kinh đô. Đây là chuyến thăm ngắn, yên tĩnh, giúp bạn hiểu vì sao vùng đất này quan trọng."),
@@ -1046,6 +1074,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1599708153386-62bf3f035c78?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/38127389/pexels-photo-38127389.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32381205/pexels-photo-32381205.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1718942900361-d01a1ee8d077?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("A full day in the capital: the Ho Chi Minh complex, the Temple of Literature, the Museum of Ethnology and a cyclo ride through the Old Quarter.", "Một ngày trọn vẹn ở thủ đô: quần thể Hồ Chí Minh, Văn Miếu, Bảo tàng Dân tộc học và chuyến xích lô qua Phố Cổ."),
     description: [
       loc("Hanoi rewards a slow day. You begin with the quiet grounds around Ho Chi Minh's stilt house and the One Pillar Pagoda, then move on to the Temple of Literature, where students once came to sit the royal exams.", "Hà Nội xứng đáng với một ngày thong thả. Bạn bắt đầu với khuôn viên yên tĩnh quanh nhà sàn Bác Hồ và chùa Một Cột, rồi đến Văn Miếu, nơi các sĩ tử xưa từng đến dự thi."),
@@ -1128,6 +1165,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-snow",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.pexels.com/photos/39325575/pexels-photo-39325575.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/5235168/pexels-photo-5235168.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/33267582/pexels-photo-33267582.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/1437618/pexels-photo-1437618.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/41016196/pexels-photo-41016196.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1553851935-53ad98305ad1?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Ride pillion with a local rider through the Old Quarter, across Long Bien Bridge and into the green gardens along the Red River.", "Ngồi sau xe máy cùng tài xế địa phương qua Phố Cổ, cầu Long Biên và những vườn xanh ven sông Hồng."),
     description: [
       loc("Hanoi is easiest to understand from a motorbike, in the middle of the traffic that defines it. Your rider and guide start with a safety briefing, then take you through back alleys, past the Opera House and out across the old Long Bien Bridge.", "Hà Nội dễ hiểu nhất khi ngồi trên xe máy, ngay giữa dòng xe cộ làm nên thành phố. Tài xế và hướng dẫn viên bắt đầu bằng phần hướng dẫn an toàn, rồi đưa bạn qua những ngõ nhỏ, ngang Nhà hát Lớn và qua cầu Long Biên cũ."),
@@ -1210,6 +1257,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1719836731185-0ff5ad81d1fb?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1741138327956-dfa75763b50d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1582473789185-aa541f2c5cc6?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1693282815001-0471e68d3bc0?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1696993545245-2d1ed1c6a727?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("A cable car to the clouds, the Golden Bridge held up by two stone hands and a French-style village on the mountain, with a private car from Da Nang or Hoi An.", "Cáp treo lên tầng mây, Cầu Vàng nâng bởi đôi bàn tay đá và ngôi làng kiểu Pháp trên núi, có xe riêng đón từ Đà Nẵng hoặc Hội An."),
     description: [
       loc("Ba Na Hills sits at around 1,500 metres, where the air is cooler and the mist moves through the gardens. The cable car ride up is already part of the show, with the sea and the coast falling away below.", "Bà Nà Hills nằm ở độ cao khoảng 1.500 mét, nơi không khí mát hơn và sương mù trôi qua những khu vườn. Chuyến cáp treo lên núi đã là một phần của trải nghiệm, với biển và bờ biển lùi dần bên dưới."),
@@ -1292,6 +1348,14 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1674296067534-0f9769040781?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1558002890-c0b30998d1e6?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1700796502868-463e9b8eb52f?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1719836731185-0ff5ad81d1fb?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("The Cham Museum, the Marble Mountains, the Son Tra Peninsula and a swim at My Khe beach in one relaxed day.", "Bảo tàng Chăm, Ngũ Hành Sơn, bán đảo Sơn Trà và buổi tắm biển Mỹ Khê trong một ngày thư thả."),
     description: [
       loc("Da Nang is a young city with an old story. The Cham Museum holds the best collection of sandstone sculpture from the Cham kingdom, and the Marble Mountains next door have caves, pagodas and small shrines carved into the rock.", "Đà Nẵng là thành phố trẻ với câu chuyện cổ. Bảo tàng Chăm giữ bộ sưu tập điêu khắc sa thạch tiêu biểu nhất của vương quốc Chăm, và Ngũ Hành Sơn ngay bên cạnh có hang động, chùa và miếu nhỏ khắc vào đá."),
@@ -1374,6 +1438,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1728012046416-a04bcd94b832?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1701397955118-79059690ef50?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1778809848221-effdbae7037d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1563354860-799d15199ac3?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/33501206/pexels-photo-33501206.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1585926449367-64689895b3fe?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Merchant houses, the Japanese Covered Bridge, a lantern workshop and a boat trip to a pottery village, all in one day in Hoi An.", "Nhà cổ, Chùa Cầu, xưởng làm đèn lồng và chuyến thuyền đến làng gốm, tất cả trong một ngày ở Hội An."),
     description: [
       loc("Hoi An was one of Southeast Asia's busiest trading ports, and the old town still shows it. Your guide takes you through merchant houses, the Fujian assembly hall and the Japanese Covered Bridge, which is around 400 years old.", "Hội An từng là một trong những thương cảng nhộn nhịp nhất Đông Nam Á, và phố cổ vẫn còn dấu vết đó. Hướng dẫn viên đưa bạn qua những nhà cổ, hội quán Phúc Kiến và Chùa Cầu, có tuổi đời khoảng 400 năm."),
@@ -1456,6 +1530,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1682135604357-f64f7311e5c2?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1714575515505-5fc741e7fc4b?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1771348763473-2263cbf2ed94?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1775795640743-9bf3ba65c9e9?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1750316025900-a40f88744828?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Cycle through rice fields to a vegetable village, row a basket boat in the coconut forest and cook lunch with a local family.", "Đạp xe qua cánh đồng lúa đến làng rau, chèo thuyền thúng trong rừng dừa và nấu bữa trưa cùng một gia đình địa phương."),
     description: [
       loc("This is Hoi An away from the tourist streets. You cycle out of the old town on quiet country roads, past rice fields and small villages, to Tra Que, where families grow herbs and vegetables without chemicals.", "Đây là Hội An ngoài những con phố du lịch. Bạn đạp xe rời phố cổ trên những con đường quê yên tĩnh, qua cánh đồng lúa và các làng nhỏ, đến Trà Quế, nơi các gia đình trồng rau và rau thơm không dùng hóa chất."),
@@ -1538,6 +1621,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1699670425934-b30d13e63fea?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1751810000353-2c664492be53?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/33022451/pexels-photo-33022451.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32914304/pexels-photo-32914304.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1583316175701-0bc5f25a0a44?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Shop in the market, cruise to a cooking school by the river and eat the dishes you cook, all before the early afternoon.", "Đi chợ, đi thuyền đến trường nấu ăn bên sông và thưởng thức những món bạn tự nấu, tất cả trước đầu giờ chiều."),
     description: [
       loc("The morning starts at the market, where your guide explains the herbs, noodles and river fish that make up Hoi An's cooking. You buy a few ingredients and talk to the sellers.", "Buổi sáng bắt đầu ở chợ, nơi hướng dẫn viên giải thích các loại rau thơm, mì và cá sông làm nên món ăn Hội An. Bạn mua vài nguyên liệu và trò chuyện với người bán."),
@@ -1620,6 +1712,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private or shared group", "Nhóm riêng hoặc ghép đoàn"),
     gradient: "gradient-snow",
     tourType: loc("Private or group tour", "Tour riêng hoặc tour ghép đoàn"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1624937195771-358add2e0d9d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1543411789-1a67a2ac05c6?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1589562337460-9d825d2cd5a2?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/14434745/pexels-photo-14434745.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/8280835/pexels-photo-8280835.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("A day on the water in the Mekong Delta: canals, coconut workshops, village lanes and a sampan under the coconut palms, from Saigon.", "Một ngày trên sông nước miền Tây: kênh rạch, xưởng dừa, đường làng và chuyến xuồng dưới tán dừa nước, khởi hành từ Sài Gòn."),
     description: [
       loc("The Mekong Delta is only a morning's drive from Saigon, but the pace is a world away. At Ben Tre, the province known for coconuts, you leave the road behind and travel by small boat along the canals.", "Đồng bằng sông Cửu Long chỉ cách Sài Gòn một buổi sáng đi xe, nhưng nhịp sống hoàn toàn khác. Ở Bến Tre, vùng đất của dừa, bạn rời đường bộ và đi thuyền nhỏ dọc các con kênh."),
@@ -1702,6 +1803,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+      "https://images.pexels.com/photos/5435082/pexels-photo-5435082.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1748591646636-ad5132fed078?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1591866605101-67aa6d498cce?auto=format&fit=max&w=1600&q=80",
+      "/images/tours/vespa-tour-saigon-street.jpg",
+    ],
     summary: loc("From the Reunification Palace and French colonial landmarks to Cholon's temples, a full day through Saigon's past and present.", "Từ Dinh Độc Lập và các công trình thời Pháp đến những ngôi chùa ở Chợ Lớn, một ngày trọn vẹn qua quá khứ và hiện tại của Sài Gòn."),
     description: [
       loc("Saigon is fast, loud and layered. The morning covers the main historic sights: the Reunification Palace, the War Remnants Museum, the red-brick Notre-Dame Cathedral and the Central Post Office.", "Sài Gòn nhanh, ồn ào và nhiều lớp. Buổi sáng đi qua các di tích lịch sử chính: Dinh Độc Lập, Bảo tàng Chứng tích Chiến tranh, Nhà thờ Đức Bà gạch đỏ và Bưu điện Trung tâm."),
@@ -1784,6 +1894,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.pexels.com/photos/5531163/pexels-photo-5531163.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31832778/pexels-photo-31832778.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/5435082/pexels-photo-5435082.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1748591646636-ad5132fed078?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("The Cu Chi Tunnels in the morning, then Saigon's main landmarks in the afternoon, finishing at Ben Thanh Market.", "Địa đạo Củ Chi vào buổi sáng, rồi những địa danh chính của Sài Gòn vào buổi chiều, kết thúc ở chợ Bến Thành."),
     description: [
       loc("The Cu Chi Tunnels are a network of narrow underground passages built during the war, with living quarters, kitchens and field hospitals hidden below the forest. You watch a short film, crawl through a section of tunnel and see the traps and bomb craters above ground.", "Địa đạo Củ Chi là mạng lưới đường hầm hẹp được đào trong chiến tranh, có nơi ở, bếp và bệnh xá dã chiến ẩn dưới rừng. Bạn xem một đoạn phim ngắn, chui qua một đoạn hầm và xem các bẫy cùng hố bom trên mặt đất."),
@@ -1866,6 +1985,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.pexels.com/photos/5531163/pexels-photo-5531163.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31832778/pexels-photo-31832778.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/5435082/pexels-photo-5435082.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.unsplash.com/photo-1748591646636-ad5132fed078?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("The Cu Chi Tunnels in the morning, the War Remnants Museum after lunch, and Saigon's French-colonial landmarks to finish.", "Địa đạo Củ Chi vào buổi sáng, Bảo tàng Chứng tích Chiến tranh sau bữa trưa, và những công trình thời Pháp của Sài Gòn để khép lại ngày."),
     description: [
       loc("Leave the city behind and drive about 70 km to the Cu Chi Tunnels, a hand-dug network of more than 200 km that once sheltered a whole community underground. Your guide walks you along shaded forest trails, points out the hidden trapdoors and shows how meeting rooms, sleeping quarters and kitchens were tucked beneath the ground.", "Rời thành phố và đi khoảng 70 km đến Địa đạo Củ Chi, mạng lưới dài hơn 200 km được đào hoàn toàn bằng tay, từng che chở cả một cộng đồng dưới lòng đất. Hướng dẫn viên đưa bạn đi dọc các lối mòn rợp bóng cây, chỉ những nắp hầm ngụy trang khéo léo và cho thấy phòng họp, chỗ ngủ và nhà bếp được giấu dưới mặt đất ra sao."),
@@ -1950,6 +2078,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.pexels.com/photos/28797294/pexels-photo-28797294.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/36596191/pexels-photo-36596191.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/36596176/pexels-photo-36596176.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/38337809/pexels-photo-38337809.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/5531163/pexels-photo-5531163.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31832778/pexels-photo-31832778.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("The colourful Cao Dai Holy See in Tay Ninh and the underground tunnels of Cu Chi, from Saigon in one day.", "Tòa Thánh Cao Đài nhiều màu sắc ở Tây Ninh và những đường hầm Củ Chi, trong một ngày từ Sài Gòn."),
     description: [
       loc("Cao Dai is a religion born in Vietnam that draws on Buddhism, Taoism, Confucianism and Christianity. Its Holy See in Tay Ninh is a bright, ornate building, and visitors can watch the midday ceremony from the upper gallery.", "Đạo Cao Đài ra đời tại Việt Nam, kết hợp Phật giáo, Lão giáo, Nho giáo và Thiên Chúa giáo. Tòa Thánh ở Tây Ninh là công trình rực rỡ, nhiều chi tiết, và du khách có thể xem lễ buổi trưa từ tầng lầu."),
@@ -2032,6 +2170,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.pexels.com/photos/14021572/pexels-photo-14021572.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/14021582/pexels-photo-14021582.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/33651305/pexels-photo-33651305.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/14434745/pexels-photo-14434745.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/39027002/pexels-photo-39027002.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/27824918/pexels-photo-27824918.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    ],
     summary: loc("A day in the Can Gio mangrove forest: a canoe ride, Monkey Island, the Vam Sat forest, a bat swamp and a bird sanctuary.", "Một ngày trong rừng ngập mặn Cần Giờ: đi ca nô, đảo Khỉ, rừng Vàm Sát, đầm dơi và vườn chim."),
     description: [
       loc("Can Gio is Saigon's green lung, a biosphere reserve of mangrove forest only about two hours from the city. It is the easiest way to get out of the traffic and see a very different side of southern Vietnam.", "Cần Giờ là lá phổi xanh của Sài Gòn, một khu dự trữ sinh quyển rừng ngập mặn chỉ cách thành phố khoảng hai giờ. Đây là cách dễ nhất để thoát khỏi dòng xe cộ và thấy một gương mặt rất khác của miền Nam."),
@@ -2114,6 +2262,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-dusk",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "/images/tours/vespa-tour-saigon-street.jpg",
+      "/images/tours/vespa-tour-orange-convoy.jpg",
+      "https://images.unsplash.com/photo-1748591646636-ad5132fed078?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1591866605101-67aa6d498cce?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("An evening on the back of a motorbike through Saigon's streets, with five food stops from pancakes to crab noodle soup.", "Một buổi tối ngồi sau xe máy qua các con phố Sài Gòn, với năm điểm dừng ẩm thực từ bánh xèo đến bánh canh ghẹ."),
     description: [
       loc("Saigon at night is best seen at street level. Your guide and rider collect you from your hotel in the early evening and ride you into the busiest part of the day, when the whole city seems to be out on two wheels.", "Sài Gòn về đêm đẹp nhất khi nhìn ở tầm mặt phố. Hướng dẫn viên và tài xế đón bạn từ khách sạn vào đầu giờ tối và đưa bạn vào giờ cao điểm nhất, khi cả thành phố như đang ra đường bằng hai bánh."),
@@ -2195,6 +2352,15 @@ export const tours: Tour[] = [
     groupSize: loc("Small shared group", "Nhóm nhỏ ghép đoàn"),
     gradient: "gradient-snow",
     tourType: loc("SIC tour", "Tour ghép đoàn (SIC)"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1533002832-1721d16b4bb9?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1627613263750-08049d862e04?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1588178197976-5818ee7fb0fc?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1708487864802-a85aa984c93a?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1783522712366-35b7df5d0347?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("A day on a wooden junk around the islands of Nha Trang Bay, with swimming, snorkelling, a fishing village and lunch on board.", "Một ngày trên du thuyền gỗ quanh các đảo vịnh Nha Trang, với bơi lội, lặn ngắm san hô, làng chài và bữa trưa trên tàu."),
     description: [
       loc("Nha Trang Bay has some of the clearest water on Vietnam's coast, and a junk is the most relaxed way to see it. This is a shared (SIC) cruise, so the price is lower and the day is easy to book.", "Vịnh Nha Trang có làn nước trong bậc nhất bờ biển Việt Nam, và đi du thuyền là cách thư giãn nhất để ngắm. Đây là tour ghép đoàn (SIC), nên giá thấp hơn và dễ đặt."),
@@ -2276,6 +2442,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash and Pexels (free to use, no attribution needed); a few are
+    // ones supplied by Unico or partner Vespa Adventures.
+    heroImages: [
+      "https://images.unsplash.com/photo-1588178197976-5818ee7fb0fc?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1708487864802-a85aa984c93a?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1783522712366-35b7df5d0347?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1533002832-1721d16b4bb9?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("A private day among the islands of Nha Trang Bay: an aquarium, snorkelling at Mun Island, beach time and a fishing village, at your own pace.", "Một ngày riêng giữa các đảo vịnh Nha Trang: thủy cung, lặn ngắm san hô ở đảo Mun, thời gian ở bãi biển và làng chài, theo nhịp của riêng bạn."),
     description: [
       loc("This is a private version of the Nha Trang island day, so you decide how much time to spend on each stop. We can shift towards snorkelling, beach time or a slower lunch, depending on who is travelling.", "Đây là phiên bản riêng của chuyến đảo Nha Trang, nên bạn quyết định dành bao nhiêu thời gian cho mỗi điểm. Chúng tôi có thể thiên về lặn ngắm san hô, nghỉ ở bãi biển hay bữa trưa thong thả, tùy theo nhóm khách."),
