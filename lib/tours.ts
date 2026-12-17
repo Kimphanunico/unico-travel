@@ -4004,8 +4004,8 @@ export const tours: Tour[] = [
     // Photos from Unsplash (Unsplash licence) and Pexels (Pexels licence): both
     // free to use without attribution.
     heroImages: [
-      "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=max&w=1600&q=80",
-      "https://images.unsplash.com/photo-1613131145282-9476375618e1?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1772717083265-2d93b89f0b7f?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1599708153386-62bf3f035c78?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1698658989153-a60a73549b4a?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1719461208440-ae18bcc471bb?auto=format&fit=max&w=1600&q=80",
       "https://images.unsplash.com/photo-1705823637026-92c0ef6d6222?auto=format&fit=max&w=1600&q=80",
