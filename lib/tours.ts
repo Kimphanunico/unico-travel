@@ -595,6 +595,14 @@ export const tours: Tour[] = [
     price: "$1,280",
     groupSize: loc("Private, any size", "Riêng tư, mọi quy mô"),
     gradient: "gradient-sand",
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1504639650150-bf773680d8c3?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1706583733600-08e942012484?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1551432434-d5f2bdc62ce9?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1638402828376-5762cb098099?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc(
       "Sunrise at Angkor Wat, jungle-swallowed temples, and the living history of Phnom Penh.",
       "Bình minh tại Angkor Wat, những ngôi đền chìm trong rừng và lịch sử sống động của Phnom Penh."
@@ -4708,6 +4716,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1566706546199-a93ba33ce9f7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1594036608441-98d9377276da?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1768904532098-7ac5bcee6b65?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1704103259506-6c0ca4d6dca4?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1653959956536-0fe87d1c0ac4?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Three days for the best of Angkor: the stone faces of the Bayon, the roots of Ta Prohm, Angkor Wat in the afternoon light and a boat ride through a floating village on Tonle Sap Lake, with a private car and guide.", "Ba ngày cho những điều đẹp nhất của Angkor: những gương mặt đá của Bayon, rễ cây cổ thụ ở Ta Prohm, Angkor Wat trong ánh chiều và chuyến thuyền qua làng nổi trên Biển Hồ, có xe và hướng dẫn viên riêng."),
     description: [
       loc("Angkor is the largest religious monument complex in the world, and three days is enough to see its heart without rushing. This program keeps things simple: one full day in the temples, one morning on the lake and an evening to wander Siem Reap on foot.", "Angkor là quần thể tôn giáo lớn nhất thế giới, và ba ngày là đủ để thấy trọn phần cốt lõi mà không phải vội vã. Chương trình giữ mọi thứ đơn giản: một ngày trọn vẹn giữa các đền đài, một buổi sáng trên hồ và một buổi tối thong thả dạo bộ ở Siem Reap."),
@@ -4892,6 +4909,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sunset",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1638402828376-5762cb098099?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1504639650150-bf773680d8c3?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1551432434-d5f2bdc62ce9?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1551280589-ff6c48d11bb4?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1598411578432-dd694885be3e?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1704103258899-78a73254775a?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Four days around Siem Reap: the great temples of Angkor, the carved pink sandstone of Banteay Srei, a floating village on Tonle Sap Lake and a monk blessing at a village pagoda.", "Bốn ngày quanh Siem Reap: những đền đài lớn của Angkor, các chạm khắc đá sa thạch hồng ở Banteay Srei, làng nổi trên Biển Hồ và lễ cầu phúc của nhà sư tại một ngôi chùa làng."),
     description: [
       loc("This program is for travelers who want Angkor with a little more room to breathe. The temples are spread over four days, so mornings begin at a gentle hour and the afternoons leave space for the lake and the town.", "Chương trình dành cho những ai muốn khám phá Angkor với nhịp thong thả hơn. Các ngôi đền được dàn trải qua bốn ngày, nên buổi sáng bắt đầu ở một giờ nhẹ nhàng và buổi chiều còn chỗ cho hồ nước và thị trấn."),
@@ -5083,6 +5109,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-sand",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1566706546199-a93ba33ce9f7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1494213768004-d3d0a588de7c?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1704103259506-6c0ca4d6dca4?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1663075039775-c4c05356b8fe?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1706583733600-08e942012484?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Five days across both sides of Cambodia: the temples of Angkor and Tonle Sap Lake in Siem Reap, then the Royal Palace, riverfront and museums of Phnom Penh, with a private guide throughout.", "Năm ngày qua hai gương mặt của Campuchia: đền đài Angkor và Biển Hồ ở Siem Reap, rồi Hoàng cung, bờ sông và các bảo tàng của Phnom Penh, có hướng dẫn viên riêng suốt chuyến đi."),
     description: [
       loc("If you only have five days, this is the way to see Cambodia whole. Three days in Siem Reap give you the great temples and the lake, and two in Phnom Penh give you the capital: its palaces, its markets and the story of the country in the last century.", "Nếu chỉ có năm ngày, đây là cách để thấy trọn Campuchia. Ba ngày ở Siem Reap cho bạn các đền đài lớn và hồ nước, hai ngày ở Phnom Penh cho bạn thủ đô: cung điện, chợ búa và câu chuyện của đất nước trong thế kỷ vừa qua."),
@@ -5281,6 +5316,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1768904532098-7ac5bcee6b65?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1549463601-da058868e20d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1656554848715-dc195c7484bb?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1740724873371-0c05a17fa819?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1632496515914-da284239a1fd?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1653959956536-0fe87d1c0ac4?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Five days of temples, bicycles, waterfalls and village life around Siem Reap, paced for families, with a private car and a guide who knows how to keep children interested.", "Năm ngày đền đài, xe đạp, thác nước và cuộc sống làng quê quanh Siem Reap, nhịp độ dành cho gia đình, có xe riêng và hướng dẫn viên biết cách giữ trẻ em hứng thú."),
     description: [
       loc("Temples can be a lot for children, so this program breaks them up. Each day has one big sight and something to do with your hands, your feet or the water: a bicycle ride, a swim under a waterfall, a boat through a flooded forest and a cooking class.", "Đền đài có thể quá nhiều với trẻ em, nên chương trình chia nhỏ chúng ra. Mỗi ngày có một điểm lớn và một hoạt động dùng tay, chân hoặc nước: đạp xe, tắm dưới thác, đi thuyền qua rừng ngập và học nấu ăn."),
@@ -5479,6 +5523,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1656554848715-dc195c7484bb?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1697142431837-22ca3108768d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1757157037871-ddc9b616f605?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1704103258899-78a73254775a?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1632496515914-da284239a1fd?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1566706546199-a93ba33ce9f7?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("A week away from the usual route: a mountain homestay on Phnom Kulen, nights in floating houses on Tonle Sap Lake, kayaking through flooded forest and the Prek Toal bird sanctuary, with Angkor still on the program.", "Một tuần rời khỏi lộ trình quen thuộc: homestay trên núi Phnom Kulen, những đêm trong nhà nổi trên Biển Hồ, chèo kayak qua rừng ngập và khu bảo tồn chim Prek Toal, và Angkor vẫn nằm trong chương trình."),
     description: [
       loc("Most visitors see Angkor and leave. This program spends its first days on what surrounds it: a sacred mountain, a great lake and the people who live between them. It is slower and simpler, and many travelers say it is the part they remember best.", "Phần lớn du khách xem Angkor rồi rời đi. Chương trình này dành những ngày đầu cho những gì xung quanh: một ngọn núi thiêng, một hồ nước lớn và những người sống giữa chúng. Nhịp độ chậm và giản dị hơn, và nhiều du khách nói đây là phần họ nhớ nhất."),
@@ -5703,6 +5757,15 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-forest",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1571579544731-ed0957f498da?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1707038346336-ce6789bce61d?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1654524830367-e32cbf109daa?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1540525080980-b97c4be3c779?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1638402828376-5762cb098099?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1663075039775-c4c05356b8fe?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Eleven days in a loop around Cambodia: the Mekong and its river dolphins, the pre-Angkor ruins of Sambor Prei Kuk, Angkor itself, the remote temple of Banteay Chhmar and the quiet town of Battambang.", "Mười một ngày vòng quanh Campuchia: sông Mekong và cá heo nước ngọt, tàn tích tiền Angkor ở Sambor Prei Kuk, chính Angkor, ngôi đền hẻo lánh Banteay Chhmar và thị trấn yên bình Battambang."),
     description: [
       loc("This is Cambodia for people who have heard of Angkor and want to see the country around it. The loop starts in Phnom Penh, heads up the Mekong to Kratie and Koh Trong, crosses to the pre-Angkor temples at Sambor Prei Kuk, reaches Siem Reap, and returns via Battambang.", "Đây là Campuchia dành cho những ai đã nghe về Angkor và muốn thấy đất nước quanh nó. Vòng đi bắt đầu từ Phnom Penh, ngược sông Mekong đến Kratie và Koh Trong, sang các ngôi đền tiền Angkor ở Sambor Prei Kuk, đến Siem Reap, rồi quay về qua Battambang."),
@@ -5969,6 +6032,16 @@ export const tours: Tour[] = [
     groupSize: loc("Private group", "Nhóm riêng"),
     gradient: "gradient-ocean",
     tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1504639650150-bf773680d8c3?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1566706546199-a93ba33ce9f7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1663075039775-c4c05356b8fe?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1571579544731-ed0957f498da?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1651510689604-4d2d85daa479?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1674017062593-8d4e8e5f5be7?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1661487906939-aea1f059b84f?auto=format&fit=max&w=1600&q=80",
+    ],
     summary: loc("Two weeks across Cambodia from the capital to the coast: Phnom Penh, Battambang, the temples of Angkor over four days, the pre-Angkor ruins of Sambor Prei Kuk, and three days of rest on the beach at Sihanoukville.", "Hai tuần xuyên Campuchia từ thủ đô đến bờ biển: Phnom Penh, Battambang, các đền Angkor trong bốn ngày, tàn tích tiền Angkor ở Sambor Prei Kuk và ba ngày nghỉ ngơi trên bãi biển Sihanoukville."),
     description: [
       loc("This is the full Cambodia trip for travelers with time. It begins with the royal city of Phnom Penh, moves north to the colonial town of Battambang, and then spends four days in and around Angkor, long enough to see the great temples and the outer ones without rushing.", "Đây là chuyến đi Campuchia trọn vẹn cho những ai có thời gian. Chuyến đi bắt đầu ở kinh đô Phnom Penh, đi lên phía bắc đến thị trấn thuộc địa Battambang, rồi dành bốn ngày trong và quanh Angkor, đủ lâu để xem các đền lớn lẫn các đền xa mà không vội."),
