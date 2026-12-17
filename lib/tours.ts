@@ -6069,8 +6069,8 @@ export const tours: Tour[] = [
     // Photos from Unsplash (Unsplash licence: free to use, no attribution required).
     // Photos 1, 2, 4, 6 and 7 are from partner Vespa Adventures (used with permission).
     heroImages: [
-      "https://vespaadv.sgp1.cdn.digitaloceanspaces.com/banner/17631/conversions/72491098-web.webp",
-      "https://vespaadventures.com/themes/trizen/images/home/slider-1.jpg",
+      "/images/tours/vespa-tour-saigon-street.jpg",
+      "/images/tours/vespa-tour-orange-convoy.jpg",
       "https://images.pexels.com/photos/34523696/pexels-photo-34523696.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "https://vespaadv.sgp1.cdn.digitaloceanspaces.com/banner/17613/conversions/16844338-web.webp",
       "https://images.pexels.com/photos/36321114/pexels-photo-36321114.jpeg?auto=compress&cs=tinysrgb&w=1600",
