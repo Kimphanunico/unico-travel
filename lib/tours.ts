@@ -4702,6 +4702,458 @@ export const tours: Tour[] = [
       },
     ],
   },
+
+  {
+    slug: "phu-quoc-beach-escape",
+    title: loc("Phu Quoc Beach Escape", "Phú Quốc Nghỉ Dưỡng Biển"),
+    subtitle: loc("Private island holiday, 1 night north, 2 nights south", "Kỳ nghỉ riêng trên đảo, 1 đêm Bắc đảo, 2 đêm Nam đảo"),
+    location: loc("Phu Quoc Island, Vietnam", "Đảo Phú Quốc, Việt Nam"),
+    category: loc("Coastal", "Ven biển"),
+    country: "vietnam",
+    serviceType: "tailor-made",
+    duration: loc("4 days / 3 nights", "4 ngày / 3 đêm"),
+    days: 4,
+    price: "Contact Us",
+    groupSize: loc("Private group", "Nhóm riêng"),
+    gradient: "gradient-ocean",
+    tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1732243395944-cb3ff9311091?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1698809807960-758cf416e96e?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1693282814784-649be45a459b?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1693282815546-f7eeb0fa909b?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1779513694945-ca77ad0c3eaa?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1758657281824-239a1bfb3c92?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1572572216428-91def7b78278?auto=format&fit=max&w=1600&q=80",
+    ],
+    summary: loc("A slow beach holiday on Vietnam's Pearl Island: one night on the quiet north coast, two nights in the south near Sunset Town, with private transfers and every day left free for you to fill as you like.", "Một kỳ nghỉ biển thong thả trên đảo Ngọc: một đêm ở bờ biển yên tĩnh phía Bắc, hai đêm ở phía Nam gần Sunset Town, có xe riêng đưa đón và mọi ngày để trống cho bạn tự sắp xếp."),
+    description: [
+      loc("Phu Quoc is the kind of place where the plan is not to have one. The island has long white beaches, warm clear water, and a coastline that changes character as you travel along it. This holiday is built around that: two very different stays, private transfers between them, and as much free time as you want.", "Phú Quốc là nơi mà kế hoạch tốt nhất là không có kế hoạch. Hòn đảo có những bãi cát trắng dài, nước biển ấm trong và đường bờ biển đổi sắc theo từng đoạn. Kỳ nghỉ này được xây dựng quanh điều đó: hai nơi lưu trú rất khác nhau, xe riêng đưa đón giữa hai nơi và thật nhiều thời gian rảnh."),
+      loc("You begin on the north coast, where beaches are quiet, resorts sit among trees and the evenings are slow. Then you move south, closer to Sunset Town, the cable car to Hon Thom and the island's busiest sunset spots, so you can swap peace for a little more to do if you feel like it.", "Bạn bắt đầu ở bờ biển phía Bắc, nơi bãi biển vắng, khu nghỉ dưỡng nằm giữa tán cây và buổi tối trôi chậm. Sau đó bạn di chuyển xuống phía Nam, gần Sunset Town, cáp treo Hòn Thơm và những điểm ngắm hoàng hôn nhộn nhịp nhất đảo, để đổi sự yên tĩnh lấy thêm chút hoạt động nếu bạn muốn."),
+      loc("Nothing here is fixed except the transfers. Add a snorkelling day, a cable car ride, a safari park or a cooking class whenever you like, and we will book it for you. As a private holiday, the hotels, areas and pace can be changed to suit your group.", "Không có gì cố định ngoài các chuyến đưa đón. Bạn có thể thêm một ngày lặn ngắm san hô, chuyến cáp treo, công viên safari hay lớp nấu ăn bất cứ lúc nào, và chúng tôi sẽ đặt cho bạn. Là kỳ nghỉ riêng, khách sạn, khu vực và nhịp độ đều có thể thay đổi theo nhóm của bạn."),
+    ],
+    highlights: [
+      loc("Private airport transfers on arrival and departure", "Xe riêng đưa đón sân bay khi đến và khi về"),
+      loc("One night on the quiet north coast, two nights in the south", "Một đêm ở bờ biển yên tĩnh phía Bắc, hai đêm ở phía Nam"),
+      loc("Private transfer between the two stays, with scenic stops on request", "Xe riêng giữa hai nơi lưu trú, có điểm dừng ngắm cảnh theo yêu cầu"),
+      loc("Free days for the beach, pool and spa, with no fixed schedule", "Những ngày tự do cho biển, hồ bơi và spa, không lịch trình cố định"),
+      loc("Easy to add: snorkelling, cable car, Sunset Town, safari park", "Dễ thêm vào: lặn ngắm san hô, cáp treo, Sunset Town, công viên safari"),
+    ],
+    itinerary: [
+      {
+        day: loc("Day 1", "Ngày 1"),
+        title: loc("Arrival in Phu Quoc – North Island", "Đến Phú Quốc – Bắc đảo"),
+        description: loc("Your driver meets you at Phu Quoc International Airport and takes you by private car to your resort on the north coast, a drive of about 40 minutes. Check in whenever your room is ready, and spend the afternoon however you like: the beach is a short walk away, and the pool is usually the first stop after a flight. As the sun goes down, the north coast is at its quietest, and a long dinner by the water is the best way to start. Dinner is not included, so you can eat where you like, and your hotel will recommend places for seafood. Overnight in the north of Phu Quoc.", "Tài xế đón bạn tại sân bay quốc tế Phú Quốc và đưa bạn bằng xe riêng đến khu nghỉ dưỡng ở bờ biển phía Bắc, quãng đường khoảng 40 phút. Bạn nhận phòng khi phòng sẵn sàng và dành buổi chiều tùy ý: bãi biển chỉ cách vài bước chân, và hồ bơi thường là điểm dừng đầu tiên sau chuyến bay. Khi mặt trời lặn, bờ biển phía Bắc yên tĩnh nhất, và một bữa tối dài bên mặt nước là cách tuyệt vời để mở đầu. Bữa tối không bao gồm, nên bạn tự chọn nơi ăn, và khách sạn sẽ gợi ý các quán hải sản. Nghỉ đêm tại Bắc đảo Phú Quốc."),
+        activityLine: loc("Overnight: North Island", "Nghỉ đêm: Bắc đảo"),
+      },
+      {
+        day: loc("Day 2", "Ngày 2"),
+        title: loc("North Island – South Island (Breakfast)", "Bắc đảo – Nam đảo (Bữa sáng)"),
+        description: loc("Breakfast is at the hotel, and the morning is yours: a swim, a walk along the sand or a last coffee by the water. Check out at 12:00. Your driver then takes you south by private car, about an hour and a half, along the island's west coast. If you wish, we can add a stop on the way, such as a pepper farm, a fish sauce house or Sao Beach. You arrive at your hotel in the south in the afternoon. In the evening, Sunset Town is close: the clock tower, the colourful streets and the Kiss Bridge, whose two arms reach over the sea at sunset, are worth the walk, and there is a lively night market nearby. Overnight in the south of Phu Quoc.", "Bữa sáng tại khách sạn, và buổi sáng là của bạn: bơi, đi dạo trên cát hoặc một ly cà phê cuối cùng bên mặt nước. Trả phòng lúc 12:00. Sau đó tài xế đưa bạn xuống phía Nam bằng xe riêng, khoảng một tiếng rưỡi, dọc bờ biển phía Tây của đảo. Nếu bạn muốn, chúng tôi có thể thêm một điểm dừng trên đường, như vườn tiêu, cơ sở làm nước mắm hoặc Bãi Sao. Bạn đến khách sạn ở phía Nam vào buổi chiều. Buổi tối, Sunset Town ở rất gần: tháp đồng hồ, những con phố đầy màu sắc và Cầu Hôn, hai nhánh vươn ra biển lúc hoàng hôn, rất đáng để đi dạo, và gần đó có chợ đêm sôi động. Nghỉ đêm tại Nam đảo Phú Quốc."),
+        activityLine: loc("Overnight: South Island", "Nghỉ đêm: Nam đảo"),
+      },
+      {
+        day: loc("Day 3", "Ngày 3"),
+        title: loc("A free day in the south (Breakfast)", "Một ngày tự do ở phía Nam (Bữa sáng)"),
+        description: loc("Today there is nothing on the schedule. Many guests spend it on the sand, by the pool or at the spa. If you want to do something, the south is the island's busiest corner for good reason: ride the Hon Thom cable car, one of the longest over the sea in the world, take a boat trip to snorkel around the An Thoi islands, or visit Sao Beach, known for its soft white sand and calm water. Your trip designer can book any of these as private or shared tours and arrange the transport. Let us know a few days ahead. Overnight in the south of Phu Quoc.", "Hôm nay không có lịch trình nào. Nhiều khách dành ngày này trên bãi cát, bên hồ bơi hoặc ở spa. Nếu muốn làm gì đó, phía Nam là góc nhộn nhịp nhất đảo vì lý do chính đáng: đi cáp treo Hòn Thơm, một trong những tuyến cáp vượt biển dài nhất thế giới, đi thuyền lặn ngắm san hô quanh quần đảo An Thới, hoặc đến Bãi Sao với cát trắng mịn và nước êm. Người thiết kế hành trình có thể đặt các hoạt động này dưới dạng tour riêng hoặc ghép và sắp xếp xe đưa đón. Bạn chỉ cần báo trước vài ngày. Nghỉ đêm tại Nam đảo Phú Quốc."),
+        activityLine: loc("Overnight: South Island", "Nghỉ đêm: Nam đảo"),
+      },
+      {
+        day: loc("Day 4", "Ngày 4"),
+        title: loc("Departure (Breakfast)", "Tiễn khách (Bữa sáng)"),
+        description: loc("Enjoy a last breakfast and a slow morning by the pool or on the beach. Check out at 12:00, or later if your flight is in the evening and the hotel allows. Your driver takes you to Phu Quoc International Airport, about 35 minutes from the south, in time for your flight. End of services.", "Thưởng thức bữa sáng cuối cùng và một buổi sáng thong thả bên hồ bơi hoặc trên bãi biển. Trả phòng lúc 12:00, hoặc muộn hơn nếu chuyến bay của bạn vào buổi tối và khách sạn cho phép. Tài xế đưa bạn đến sân bay quốc tế Phú Quốc, khoảng 35 phút từ phía Nam, kịp giờ bay. Kết thúc dịch vụ."),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
+      },
+    ],
+    includes: [
+      loc("3 nights' accommodation: 1 night on the north island, 2 nights on the south island", "3 đêm lưu trú: 1 đêm ở Bắc đảo, 2 đêm ở Nam đảo"),
+      loc("Daily breakfast at the hotel (3 breakfasts)", "Bữa sáng hằng ngày tại khách sạn (3 bữa sáng)"),
+      loc("Private air-conditioned vehicle with driver for airport transfers and the transfer between the two stays", "Xe riêng có máy lạnh kèm tài xế cho đưa đón sân bay và chuyến di chuyển giữa hai nơi lưu trú"),
+      loc("Support from your trip designer before and during your stay", "Hỗ trợ từ người thiết kế hành trình trước và trong kỳ nghỉ"),
+    ],
+    excludes: [
+      loc("International and domestic flights", "Vé máy bay quốc tế và nội địa"),
+      loc("Lunches and dinners, drinks and personal expenses", "Bữa trưa, bữa tối, đồ uống và chi tiêu cá nhân"),
+      loc("Optional excursions and entrance fees (cable car, snorkelling, safari park and others), available on request", "Hoạt động và vé tham quan tùy chọn (cáp treo, lặn ngắm san hô, công viên safari và các hoạt động khác), có thể đặt theo yêu cầu"),
+      loc("Tips for the driver", "Tiền tip cho tài xế"),
+      loc("Travel insurance", "Bảo hiểm du lịch"),
+      loc("Public holiday and peak season surcharges, where they apply", "Phụ thu ngày lễ và mùa cao điểm, nếu có"),
+    ],
+    routeStops: [
+      loc("Phu Quoc North Island", "Bắc đảo Phú Quốc"),
+      loc("Phu Quoc South Island", "Nam đảo Phú Quốc"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Airport to the North Island", "Sân bay đến Bắc đảo"),
+        stops: [loc("Phu Quoc Airport", "Sân bay Phú Quốc"), loc("North Island", "Bắc đảo")],
+        gradient: "gradient-ocean",
+        accent: "#3b6b80",
+        transport: "car",
+        travelTime: loc("40 min drive", "40 phút lái xe"),
+        description: loc("A short private drive to the quiet north coast.", "Một chặng xe riêng ngắn đến bờ biển yên tĩnh phía Bắc."),
+      },
+      {
+        title: loc("North Island to the South Island", "Bắc đảo đến Nam đảo"),
+        stops: [loc("North Island", "Bắc đảo"), loc("South Island", "Nam đảo")],
+        gradient: "gradient-sunset",
+        accent: "#c1622d",
+        transport: "car",
+        travelTime: loc("1.5 hr drive", "1,5 giờ lái xe"),
+        description: loc("Down the west coast, with stops on request.", "Xuôi theo bờ biển phía Tây, có điểm dừng theo yêu cầu."),
+      },
+      {
+        title: loc("South Island to the airport", "Nam đảo đến sân bay"),
+        stops: [loc("South Island", "Nam đảo"), loc("Phu Quoc Airport", "Sân bay Phú Quốc")],
+        gradient: "gradient-sand",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("35 min drive", "35 phút lái xe"),
+        description: loc("A relaxed drive back in time for your flight.", "Một chặng xe thong thả, kịp giờ bay."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (3 nights)", "Khách sạn (3 đêm)"),
+        details: [
+          loc("1 night on the north island and 2 nights on the south island", "1 đêm ở Bắc đảo và 2 đêm ở Nam đảo"),
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Airport pick-up and drop-off", "Đón và tiễn sân bay"),
+          loc("Private transfer from the north to the south of the island", "Xe riêng từ Bắc đảo xuống Nam đảo"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Driver, trip designer support", "Tài xế, hỗ trợ từ người thiết kế hành trình"),
+        details: [
+          loc("Private driver for transfers", "Tài xế riêng cho các chặng đưa đón"),
+          loc("No guide or vehicle during free time", "Không có hướng dẫn viên và xe trong thời gian tự do"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("3 breakfasts", "3 bữa sáng"),
+        details: [
+          loc("Daily breakfast at the hotel", "Bữa sáng hằng ngày tại khách sạn"),
+          loc("Other meals are yours to choose", "Các bữa khác bạn tự chọn"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Free time, optional excursions", "Thời gian tự do, hoạt động tùy chọn"),
+        details: [
+          loc("Beach, pool and spa days", "Những ngày biển, hồ bơi và spa"),
+          loc("Cable car, snorkelling and Sunset Town can be added", "Có thể thêm cáp treo, lặn ngắm san hô và Sunset Town"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Booking and support", "Đặt chỗ và hỗ trợ"),
+        details: [
+          loc("Booking of optional excursions on request", "Đặt hoạt động tùy chọn theo yêu cầu"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Phu Quoc North Island", "Bắc đảo Phú Quốc"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Phu Quoc South Island", "Nam đảo Phú Quốc"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Phu Quoc North Island", "Bắc đảo Phú Quốc"), hotel: loc("", ""), roomType: loc("", "") },
+          { city: loc("Phu Quoc South Island", "Nam đảo Phú Quốc"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
+      {
+        question: loc("Do I need a visa for Phu Quoc?", "Tôi có cần visa đến Phú Quốc không?"),
+        answer: loc("Many visitors can stay on Phu Quoc without a visa for up to 30 days if they arrive on a direct international flight, with a passport valid for at least 6 months and an onward ticket. Rules change, so please check the current requirements for your passport before you book.", "Nhiều du khách có thể ở Phú Quốc không cần visa tối đa 30 ngày nếu đến bằng chuyến bay quốc tế thẳng, hộ chiếu còn hạn ít nhất 6 tháng và có vé đi tiếp. Quy định có thể thay đổi, nên bạn hãy kiểm tra yêu cầu hiện hành cho hộ chiếu của mình trước khi đặt."),
+      },
+      {
+        question: loc("When is the best time to visit?", "Thời điểm nào đi đẹp nhất?"),
+        answer: loc("The island is at its best from November to April, with dry weather and calm seas. May to October is greener and quieter, but expect afternoon showers and rougher water for boat trips.", "Đảo đẹp nhất từ tháng 11 đến tháng 4, trời khô ráo và biển êm. Từ tháng 5 đến tháng 10 cây cối xanh hơn và vắng hơn, nhưng thường có mưa chiều và biển động hơn cho các chuyến đi thuyền."),
+      },
+    ],
+  },
+
+  {
+    slug: "phu-quoc-family-escape",
+    title: loc("Phu Quoc Family Escape", "Phú Quốc Gia Đình"),
+    subtitle: loc("Private 4-day family holiday on Phu Quoc", "Kỳ nghỉ gia đình riêng 4 ngày ở Phú Quốc"),
+    location: loc("Phu Quoc Island, Vietnam", "Đảo Phú Quốc, Việt Nam"),
+    category: loc("Family", "Gia đình"),
+    country: "vietnam",
+    serviceType: "tailor-made",
+    duration: loc("4 days / 3 nights", "4 ngày / 3 đêm"),
+    days: 4,
+    price: "Contact Us",
+    groupSize: loc("Private group", "Nhóm riêng"),
+    gradient: "gradient-sunset",
+    tourType: loc("Private and tailored tour", "Riêng tư và thiết kế theo yêu cầu"),
+    // Photos from Unsplash (free to use, no attribution needed).
+    heroImages: [
+      "https://images.unsplash.com/photo-1779513694945-ca77ad0c3eaa?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1758737922322-b806a5c431a3?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1732243395944-cb3ff9311091?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1609597254239-d9ace3c0b39c?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1758657281824-239a1bfb3c92?auto=format&fit=max&w=1600&q=80",
+      "https://images.unsplash.com/photo-1693294603830-f44c9511d643?auto=format&fit=max&w=1600&q=80",
+    ],
+    summary: loc("Four days for the whole family on Phu Quoc: Sao Beach and Sunset Town, a cable car ride to Hon Thom, a day at Vinpearl Safari and VinWonders, with a private car and English-speaking guide.", "Bốn ngày cho cả gia đình ở Phú Quốc: Bãi Sao và Sunset Town, cáp treo ra Hòn Thơm, một ngày tại Vinpearl Safari và VinWonders, có xe riêng và hướng dẫn viên tiếng Anh."),
+    description: [
+      loc("Phu Quoc suits families because it offers something for every age without long journeys. The beaches are gentle, the attractions are close together, and each day has one big highlight so no one is rushed. This program is planned around parents and children travelling together, with a private car and a guide who knows how to keep a day moving.", "Phú Quốc hợp với gia đình vì có hoạt động cho mọi lứa tuổi mà không phải di chuyển xa. Bãi biển êm, các điểm tham quan gần nhau, và mỗi ngày có một điểm nhấn lớn để không ai bị vội. Chương trình được thiết kế cho bố mẹ và con cái đi cùng nhau, với xe riêng và hướng dẫn viên biết cách giữ nhịp cho một ngày vui."),
+      loc("The first day is a gentle start: a visit to the rock temple of Dinh Cau, a swim at Sao Beach and sunset at Sunset Town, where the Kiss Bridge reaches out over the sea. On the second day the family rides one of the longest sea-crossing cable cars in the world to Hon Thom Island, for water slides, a beach and lunch by the sea. The third is the big day out: Vinpearl Safari in the morning and VinWonders in the afternoon, ending with an evening show.", "Ngày đầu là một khởi đầu nhẹ nhàng: thăm đền đá Dinh Cậu, tắm biển ở Bãi Sao và ngắm hoàng hôn ở Sunset Town, nơi Cầu Hôn vươn ra biển. Ngày thứ hai, cả nhà đi một trong những tuyến cáp treo vượt biển dài nhất thế giới ra đảo Hòn Thơm, với cầu trượt nước, bãi biển và bữa trưa bên biển. Ngày thứ ba là ngày vui lớn: Vinpearl Safari buổi sáng và VinWonders buổi chiều, kết thúc bằng một chương trình buổi tối."),
+      loc("As a private program, it can be adapted to your family: a slower pace for small children, a different mix of attractions, or an extra beach day. Child rates and room types are set out in your quotation.", "Là chương trình riêng, bạn có thể điều chỉnh theo gia đình mình: nhịp chậm hơn cho trẻ nhỏ, kết hợp điểm tham quan khác hoặc thêm một ngày biển. Giá trẻ em và loại phòng được ghi rõ trong báo giá của bạn."),
+    ],
+    highlights: [
+      loc("Private vehicle and English-speaking guide for sightseeing days", "Xe riêng và hướng dẫn viên tiếng Anh cho các ngày tham quan"),
+      loc("Sao Beach and sunset at Sunset Town and the Kiss Bridge", "Bãi Sao và hoàng hôn ở Sunset Town, Cầu Hôn"),
+      loc("Hon Thom cable car, one of the longest over the sea in the world", "Cáp treo Hòn Thơm, một trong những tuyến cáp vượt biển dài nhất thế giới"),
+      loc("Aquatopia Water Park and a buffet lunch on Hon Thom Island", "Công viên nước Aquatopia và bữa trưa buffet trên đảo Hòn Thơm"),
+      loc("Vinpearl Safari and VinWonders in one day, with the turtle-shaped aquarium", "Vinpearl Safari và VinWonders trong một ngày, kèm thủy cung hình rùa"),
+    ],
+    itinerary: [
+      {
+        day: loc("Day 1", "Ngày 1"),
+        title: loc("Arrival – Dinh Cau – Sao Beach – Sunset Town (Lunch, Dinner)", "Đến Phú Quốc – Dinh Cậu – Bãi Sao – Sunset Town (Bữa trưa, Bữa tối)"),
+        description: loc("Your guide and private driver meet you at Phu Quoc International Airport; a morning arrival is best. First stop is Dinh Cau, the rock temple that has watched over the island's fishermen for generations. After lunch in Duong Dong town, you check in at your hotel. In the afternoon, you head south to the peaceful hillside Su Muon Pagoda, then swim and relax at Sao Beach, known for its soft white sand and calm, clear water. Late in the day you reach Sunset Town to follow the sun: the clock tower, colourful stairways and Mediterranean-style streets, and the Kiss Bridge, whose two arms almost touch over the sea (entrance ticket included). After dinner, the VUI-Fest Bazaar has street shows and fireworks. The Kiss of the Sea show is optional, at your own cost. Overnight in Phu Quoc.", "Hướng dẫn viên và tài xế riêng đón bạn tại sân bay quốc tế Phú Quốc; nên đến vào buổi sáng. Điểm dừng đầu tiên là Dinh Cậu, ngôi đền đá đã dõi theo ngư dân trên đảo qua nhiều thế hệ. Sau bữa trưa ở thị trấn Dương Đông, bạn nhận phòng khách sạn. Buổi chiều, bạn đi xuống phía Nam đến chùa Sư Muôn yên bình trên sườn đồi, rồi tắm biển và nghỉ ngơi ở Bãi Sao, nổi tiếng với cát trắng mịn và nước êm, trong. Cuối ngày bạn đến Sunset Town để đuổi theo mặt trời: tháp đồng hồ, những bậc thang đầy màu sắc, phố phường kiểu Địa Trung Hải, và Cầu Hôn với hai nhánh gần như chạm nhau trên biển (đã gồm vé vào cửa). Sau bữa tối, VUI-Fest Bazaar có biểu diễn đường phố và pháo hoa. Chương trình Kiss of the Sea là tùy chọn, chi phí riêng. Nghỉ đêm tại Phú Quốc."),
+        activityLine: loc("Overnight: Phu Quoc", "Nghỉ đêm: Phú Quốc"),
+      },
+      {
+        day: loc("Day 2", "Ngày 2"),
+        title: loc("Phu Quoc – Hon Thom Island (Breakfast, Lunch, Dinner)", "Phú Quốc – Đảo Hòn Thơm (Bữa sáng, Bữa trưa, Bữa tối)"),
+        description: loc("After breakfast, you drive south to the An Thoi cable car station and ride the Hon Thom cable car, one of the longest sea-crossing cable cars in the world at 7,899.9 m. It glides over fishing boats and the islands of the An Thoi archipelago, and children tend to press their faces to the glass the whole way. You spend the day at Sun World Hon Thom: splash down the slides of Aquatopia Water Park, explore Exotica Village and enjoy the beach. A buffet lunch is served at Mango Restaurant on the island. You return to the main island in the afternoon for a rest. Dinner is at a local restaurant, and the evening is free. Overnight in Phu Quoc.", "Sau bữa sáng, bạn đi xuống phía Nam đến ga cáp treo An Thới và đi cáp treo Hòn Thơm, một trong những tuyến cáp vượt biển dài nhất thế giới với 7.899,9 m. Cáp treo lướt qua những chiếc thuyền đánh cá và các đảo của quần đảo An Thới, và trẻ nhỏ thường áp mặt vào kính suốt chặng. Bạn dành cả ngày ở Sun World Hòn Thơm: trượt xuống các cầu trượt của công viên nước Aquatopia, khám phá Exotica Village và thư giãn trên bãi biển. Bữa trưa buffet tại nhà hàng Mango trên đảo. Buổi chiều bạn trở về đảo chính để nghỉ ngơi. Bữa tối tại một nhà hàng địa phương, và buổi tối bạn tự do. Nghỉ đêm tại Phú Quốc."),
+        activityLine: loc("Overnight: Phu Quoc", "Nghỉ đêm: Phú Quốc"),
+      },
+      {
+        day: loc("Day 3", "Ngày 3"),
+        title: loc("Vinpearl Safari – VinWonders (Breakfast, Lunch, Dinner)", "Vinpearl Safari – VinWonders (Bữa sáng, Bữa trưa, Bữa tối)"),
+        description: loc("Today you head to the north of the island for a full day out. The morning is at Vinpearl Safari, Vietnam's first semi-wild safari park, home to more than 130 rare species. Watch the animal shows and ride the safari bus for a close look at giraffes, zebras and rhinos. After lunch, you continue to VinWonders, with zones inspired by 12 great civilisations of the world, a large water park and thrilling rides. Do not miss the giant turtle-shaped aquarium, where a huge acrylic window opens onto the underwater world. In the evening, you watch Once, a large outdoor show, then have dinner before returning to the hotel. Overnight in Phu Quoc.", "Hôm nay bạn đi lên phía Bắc đảo cho một ngày vui trọn vẹn. Buổi sáng ở Vinpearl Safari, công viên bán hoang dã đầu tiên của Việt Nam với hơn 130 loài quý hiếm. Bạn xem các màn trình diễn thú và đi xe buýt safari để nhìn gần hươu cao cổ, ngựa vằn và tê giác. Sau bữa trưa, bạn tiếp tục đến VinWonders, với các khu lấy cảm hứng từ 12 nền văn minh vĩ đại của thế giới, một công viên nước lớn và các trò chơi cảm giác mạnh. Đừng bỏ lỡ thủy cung khổng lồ hình con rùa, nơi một ô kính acrylic lớn mở ra thế giới dưới nước. Buổi tối, bạn xem Once, một chương trình ngoài trời quy mô lớn, rồi ăn tối trước khi về khách sạn. Nghỉ đêm tại Phú Quốc."),
+        activityLine: loc("Overnight: Phu Quoc", "Nghỉ đêm: Phú Quốc"),
+      },
+      {
+        day: loc("Day 4", "Ngày 4"),
+        title: loc("Departure (Breakfast)", "Tiễn khách (Bữa sáng)"),
+        description: loc("Enjoy a free morning to swim, relax by the pool or pick up some last souvenirs. There is no guide or vehicle during free time. Check out at 12:00, then your guide and driver take you to Phu Quoc International Airport for your flight home. Depending on your flight time, a short stop at Grand World for last photos can be arranged. End of services.", "Bạn có buổi sáng tự do để bơi, thư giãn bên hồ bơi hoặc mua thêm quà lưu niệm. Trong thời gian tự do không có hướng dẫn viên và xe. Trả phòng lúc 12:00, sau đó hướng dẫn viên và tài xế đưa bạn ra sân bay quốc tế Phú Quốc cho chuyến bay về. Tùy giờ bay, có thể sắp xếp một điểm dừng ngắn ở Grand World để chụp ảnh lưu niệm. Kết thúc dịch vụ."),
+        activityLine: loc("End of services", "Kết thúc dịch vụ"),
+      },
+    ],
+    includes: [
+      loc("3 nights' accommodation in Phu Quoc, family or triple rooms, subject to availability", "3 đêm lưu trú tại Phú Quốc, phòng gia đình hoặc phòng ba người, tùy tình trạng phòng"),
+      loc("Meals as listed: 3 breakfasts, 3 lunches and 3 dinners", "Các bữa ăn như ghi: 3 bữa sáng, 3 bữa trưa và 3 bữa tối"),
+      loc("Private air-conditioned vehicle with driver for airport transfers and sightseeing", "Xe riêng có máy lạnh kèm tài xế cho đưa đón sân bay và tham quan"),
+      loc("English-speaking guide as per itinerary", "Hướng dẫn viên tiếng Anh theo lịch trình"),
+      loc("Entrance fees: Kiss Bridge, Hon Thom cable car (round trip) with Aquatopia Water Park and buffet lunch, Vinpearl Safari and VinWonders 1-day combo ticket", "Vé tham quan: Cầu Hôn, cáp treo Hòn Thơm (khứ hồi) kèm công viên nước Aquatopia và bữa trưa buffet, vé combo 1 ngày Vinpearl Safari và VinWonders"),
+      loc("Bottled water on touring days", "Nước đóng chai trong các ngày tham quan"),
+    ],
+    excludes: [
+      loc("International and domestic flights, and airport taxes", "Vé máy bay quốc tế và nội địa, thuế sân bay"),
+      loc("Kiss of the Sea show (optional)", "Chương trình Kiss of the Sea (tùy chọn)"),
+      loc("Meals and drinks not listed in the itinerary", "Bữa ăn và đồ uống không ghi trong lịch trình"),
+      loc("Early check-in and late check-out at the hotel", "Nhận phòng sớm và trả phòng muộn tại khách sạn"),
+      loc("Tips for guide and driver", "Tiền tip cho hướng dẫn viên và tài xế"),
+      loc("Travel insurance and personal expenses", "Bảo hiểm du lịch và chi tiêu cá nhân"),
+    ],
+    routeStops: [
+      loc("Phu Quoc", "Phú Quốc"),
+      loc("Hon Thom Island", "Đảo Hòn Thơm"),
+    ],
+    gallerySegments: [
+      {
+        title: loc("Phu Quoc to Hon Thom Island", "Phú Quốc đến đảo Hòn Thơm"),
+        stops: [loc("An Thoi Station", "Ga An Thới"), loc("Hon Thom Island", "Đảo Hòn Thơm")],
+        gradient: "gradient-ocean",
+        accent: "#3b6b80",
+        transport: "car",
+        travelTime: loc("About 25 min by cable car", "Khoảng 25 phút đi cáp treo"),
+        description: loc("Across the sea by cable car, one of the longest in the world.", "Băng qua biển bằng cáp treo, một trong những tuyến dài nhất thế giới."),
+      },
+      {
+        title: loc("Hotel to the North Island", "Khách sạn lên Bắc đảo"),
+        stops: [loc("Hotel", "Khách sạn"), loc("Vinpearl Safari and VinWonders", "Vinpearl Safari và VinWonders")],
+        gradient: "gradient-forest",
+        accent: "#445340",
+        transport: "car",
+        travelTime: loc("About 35 min drive", "Khoảng 35 phút lái xe"),
+        description: loc("A short private drive for the big day out.", "Một chặng xe riêng ngắn cho ngày vui lớn."),
+      },
+    ],
+    inclusionsGrid: [
+      {
+        icon: "bed",
+        category: loc("Accommodation", "Chỗ nghỉ"),
+        summary: loc("Hotel (3 nights)", "Khách sạn (3 đêm)"),
+        details: [
+          loc("Family or triple rooms, subject to availability", "Phòng gia đình hoặc phòng ba người, tùy tình trạng phòng"),
+          loc("Hotels as specified in your quotation", "Khách sạn theo bảng báo giá của bạn"),
+        ],
+      },
+      {
+        icon: "car",
+        category: loc("Transport", "Di chuyển"),
+        summary: loc("Private vehicle", "Xe riêng"),
+        details: [
+          loc("Private air-conditioned vehicle with driver", "Xe riêng có máy lạnh kèm tài xế"),
+          loc("Airport pick-up and drop-off", "Đón và tiễn sân bay"),
+        ],
+      },
+      {
+        icon: "users",
+        category: loc("Team", "Đội ngũ"),
+        summary: loc("Private guide, driver", "Hướng dẫn viên và tài xế riêng"),
+        details: [
+          loc("English-speaking guide as per itinerary", "Hướng dẫn viên tiếng Anh theo lịch trình"),
+          loc("No guide or vehicle during free time", "Không có hướng dẫn viên và xe trong thời gian tự do"),
+        ],
+      },
+      {
+        icon: "utensils",
+        category: loc("Meals", "Bữa ăn"),
+        summary: loc("3 breakfasts, 3 lunches, 3 dinners", "3 bữa sáng, 3 bữa trưa, 3 bữa tối"),
+        details: [
+          loc("Meals as marked on each day of the itinerary", "Các bữa ăn như ghi trong từng ngày của lịch trình"),
+          loc("Special diets on request", "Chế độ ăn đặc biệt theo yêu cầu"),
+        ],
+      },
+      {
+        icon: "camera",
+        category: loc("Experiences", "Trải nghiệm"),
+        summary: loc("Curated family experiences", "Trải nghiệm chọn lọc cho gia đình"),
+        details: [
+          loc("Sao Beach and Sunset Town", "Bãi Sao và Sunset Town"),
+          loc("Hon Thom cable car and Aquatopia Water Park", "Cáp treo Hòn Thơm và công viên nước Aquatopia"),
+          loc("Vinpearl Safari and VinWonders", "Vinpearl Safari và VinWonders"),
+        ],
+      },
+      {
+        icon: "shield",
+        category: loc("Services", "Dịch vụ hỗ trợ"),
+        summary: loc("Entrance fees, water, support", "Vé tham quan, nước uống, hỗ trợ"),
+        details: [
+          loc("Entrance fees for the sights listed", "Vé tham quan các điểm trong chương trình"),
+          loc("Bottled water on touring days", "Nước đóng chai trong các ngày tham quan"),
+          loc("Support from your trip designer", "Hỗ trợ từ người thiết kế hành trình của bạn"),
+        ],
+      },
+    ],
+    hotels: [
+      {
+        tierLabel: loc("Superior Category / 4-star Hotel", "Hạng tiêu chuẩn cao / Khách sạn 4 sao"),
+        hotels: [
+          { city: loc("Phu Quoc", "Phú Quốc"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+      {
+        tierLabel: loc("Deluxe Category / 5-star Hotel", "Hạng sang / Khách sạn 5 sao"),
+        hotels: [
+          { city: loc("Phu Quoc", "Phú Quốc"), hotel: loc("", ""), roomType: loc("", "") },
+        ],
+      },
+    ],
+    hotelsNote: loc("Hotels and room types are confirmed by your trip designer with your quotation, based on your travel dates and availability.", "Khách sạn và loại phòng được người thiết kế hành trình xác nhận cùng báo giá, tùy theo ngày đi và tình trạng phòng."),
+    faqs: [
+      {
+        question: loc("How do I reserve this tour?", "Làm sao để đặt tour này?"),
+        answer: loc(
+          "Send an enquiry through our contact form with your preferred dates and number of travelers. A trip designer will follow up within 1-2 business days with a tailored quote.",
+          "Gửi yêu cầu qua form liên hệ kèm ngày dự kiến và số lượng khách. Người thiết kế hành trình sẽ phản hồi trong 1-2 ngày làm việc kèm báo giá phù hợp với bạn."
+        ),
+      },
+      {
+        question: loc("Can the itinerary be customized?", "Tôi có thể tùy chỉnh lịch trình không?"),
+        answer: loc(
+          "Yes. This itinerary is a starting point. We can adjust the pace, upgrade hotels, or add extra days in any of the destinations.",
+          "Được. Lịch trình này chỉ là điểm khởi đầu. Chúng tôi có thể điều chỉnh nhịp độ, nâng cấp khách sạn, hoặc thêm ngày ở bất kỳ điểm đến nào."
+        ),
+      },
+      {
+        question: loc("How much deposit is required?", "Cần đặt cọc bao nhiêu?"),
+        answer: loc(
+          "A 30% deposit confirms your booking, with the balance due 30 days before departure.",
+          "Đặt cọc 30% để xác nhận đặt chỗ, phần còn lại thanh toán trước ngày khởi hành 30 ngày."
+        ),
+      },
+      {
+        question: loc("What is the cancellation policy?", "Chính sách hủy tour ra sao?"),
+        answer: loc(
+          "Cancellations more than 30 days before departure receive a full refund minus the deposit. Details vary by season, your trip designer will confirm the exact terms with your quote.",
+          "Hủy trước ngày khởi hành hơn 30 ngày sẽ được hoàn tiền toàn bộ trừ tiền cọc. Điều khoản cụ thể tùy mùa, người thiết kế hành trình sẽ xác nhận chi tiết cùng báo giá của bạn."
+        ),
+      },
+      {
+        question: loc("What if my flight is delayed?", "Nếu chuyến bay của tôi bị trễ thì sao?"),
+        answer: loc(
+          "Let your guide know as soon as possible. We build buffer time into every itinerary and will adjust the first day's plan around your new arrival time.",
+          "Báo ngay cho hướng dẫn viên khi có thể. Mỗi lịch trình đều có thời gian dự phòng, chúng tôi sẽ điều chỉnh kế hoạch ngày đầu theo giờ đến mới của bạn."
+        ),
+      },
+      {
+        question: loc("How are children charged?", "Trẻ em tính giá thế nào?"),
+        answer: loc("Children under 2 sharing the parents' bed are free. Rates for older children depend on age and whether an extra bed is needed, and your trip designer sets them out in your quotation.", "Trẻ dưới 2 tuổi ngủ chung giường với bố mẹ được miễn phí. Giá cho trẻ lớn hơn tùy theo độ tuổi và việc có cần giường phụ hay không, và người thiết kế hành trình sẽ ghi rõ trong báo giá của bạn."),
+      },
+      {
+        question: loc("Is the program suitable for young children?", "Chương trình có phù hợp với trẻ nhỏ không?"),
+        answer: loc("Yes. Each day has one main highlight, so the pace is easy. If you have very young children, we can shorten the theme park day or add a rest at the hotel.", "Có. Mỗi ngày có một điểm nhấn chính nên nhịp độ khá nhẹ nhàng. Nếu bạn có trẻ rất nhỏ, chúng tôi có thể rút ngắn ngày công viên giải trí hoặc thêm thời gian nghỉ ở khách sạn."),
+      },
+    ],
+  },
   {
     slug: "angkor-express",
     title: loc("Angkor Express", "Angkor Express"),
