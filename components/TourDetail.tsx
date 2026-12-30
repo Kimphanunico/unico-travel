@@ -311,7 +311,7 @@ export default function TourDetail({ tour }: { tour: Tour }) {
                             {pick(day.activityLine, locale)}
                           </p>
                         )}
-                        <p className="mt-2 text-sm leading-relaxed text-ink/65">
+                        <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-ink/65">
                           {pick(day.description, locale)}
                         </p>
                       </div>
